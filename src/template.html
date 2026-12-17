@@ -238,7 +238,7 @@ svg text.num{font-family:"Geist Mono",monospace;font-weight:600;fill:var(--ink)}
   <button class="btn" id="n-strip" style="align-self:start"></button>
   <div class="row" id="n-kinds"></div>
   <label class="sl"><span>Lot to pay for<output id="o-pay"></output></span><input type="range" id="s-pay" min="0" max="100" value="64"></label>
-  <div class="stats"><div class="stat hot"><b id="n-big"></b><span>payments this large in a month</span></div><div class="stat"><b id="n-share"></b><span>of a month of payments</span></div></div>
+  <div class="stats"><div class="stat hot"><b id="n-big"></b><span>real payments are this large</span></div><div class="stat"><b id="n-share"></b><span>of the month's real payment value</span></div></div>
  </div>
  <div class="stage" id="st-chain"><canvas></canvas><div class="big"><b id="n-left"></b><span id="n-what"></span></div></div>
 </section>
@@ -508,7 +508,7 @@ const now=()=>kb.map(b=>+isOn(b));
 const show=(k,on)=>fade(now().map((v,i)=>i===k?+on:v));
 $('n-strip').onclick=()=>{const s=nextStep();fade(s?now().map((v,i)=>s[1].includes(i)?0:v):[1,1,1,1,1,1])};
 const p2v=v=>{const x=50*Math.pow(600,v/100);return x<1000?Math.round(x/10)*10:Math.round(x/100)*100};
-function pay(v){state.pay=v;$('o-pay').textContent='$'+num(v);let n=0;for(let i=0;i<T.v.length;i++)if(T.k[i]==='0'&&T.v[i]/100>=Math.log10(v)-.005)n++;state.big=n;$('n-big').textContent=num(n);const s=v/D.paid;$('n-share').textContent=s<.01?'<1%':pct(s);drawChain()}
+function pay(v){state.pay=v;$('o-pay').textContent='$'+num(v);const n=D.real.filter(x=>x>=v).length;state.big=n;$('n-big').textContent=`${num(n)} of ${D.pays}`;const s=v/D.paid;$('n-share').textContent=s<.01?'<1%':pct(s);drawChain()}
 slide('s-pay',v=>pay(p2v(v)));
 
 /* ---------- 7. plan ---------- */
@@ -519,7 +519,7 @@ function plan(){const sum=lapsed.slice(0,Math.min(28,state.calls)).reduce((a,b)=
   ['globe','exports',`Send proof of origin with ${crop1(state.crop).toLowerCase()}`,`Start with ${eu.slice(0,2).map(e=>D.names[e[0]]).join(' and ')}`,pct(share),'goes to the EU'],
   ['radio','sensors',`Put up ${sp.length} weather station${sp.length>1?'s':''}`,'None of the farms has one within 25 km today',`${on} of ${farms.length}`,'farms covered'],
   ['bell','sensors','Switch on the sensor alarm',`Under ${th}% for ${hoursText(hr)}, with ${a.wrong.length} false alarm${a.wrong.length===1?'':'s'}`,late==null?'Missed':late+' h','to catch a fault'],
-  ['link','chain',`Pay farmers in tokens, up to ${'$'+num(Math.min(1000,state.pay))}`,'Whole lots need more tokens in circulation first',num(T.v.reduce((c,v,i)=>c+(T.k[i]==='0'&&v/100<Math.log10(Math.min(1000,state.pay))),0)),'real payments a month'],
+  ['link','chain',`Pay farmers in tokens, up to ${'$'+num(Math.min(1000,state.pay))}`,'Whole lots need more tokens in circulation first',`${D.real.filter(x=>x<=Math.min(1000,state.pay)).length} of ${D.pays}`,'real payments are this small'],
   ['shield','chain','Show full wallet addresses in the app',`Copycat addresses hit ${D.scams.wallets_targeted} wallets this month`,num(D.scams.transfers),'scam transfers']]}
 function showPlan(){$('todo').innerHTML=plan().map(([i,v,t,s,b,u])=>`<li><span class="ic">${icon(i)}</span><div><h2>${t}</h2><p>${s}</p></div><div style="text-align:right"><b>${b}</b><p>${u}</p></div><a class="btn ghost" href="#${v}" aria-label="Open: ${t}">Open</a></li>`).join('')}
 $('copy').onclick=async()=>{const t=plan().map((r,i)=>`${i+1}. ${r[2]}. ${r[3]}. ${r[4]} ${r[5]}.`).join('\n');try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied'}catch{$('copy').textContent='Copy is blocked here'}setTimeout(()=>$('copy').textContent='Copy the plan',1800)};

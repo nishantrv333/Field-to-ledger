@@ -48,6 +48,7 @@ kinds = ["Payment", "Bot network", "Trading", "Issued or redeemed", "Copycat sca
 tx = q("SELECT epoch(ts)::BIGINT // 60, usd, transfer_type FROM transfer_types ORDER BY ts, log_index")
 t0 = tx[0][0]
 import math  # noqa: E402
+real = sorted(round(u, 2) for _, u, k in tx if k == "Payment")
 chain = dict(t=[b[0] - a[0] for a, b in zip([tx[0]] + tx, tx)], v=[round(math.log10(max(u, 0.001)) * 100) for _, u, _ in tx], k="".join(str(min(kinds.index(k), 5)) for *_, k in tx), start=t0 * 60)
 
 t = R["q_settlement_test"][0]
@@ -59,7 +60,7 @@ data = dict(
     past=past, fresh=new, lots=[[round(a * 100) for a in (r[0] for r in lots)], [r[1] for r in lots], [round(r[2]) for r in lots], "".join(str(r[3]) for r in lots)],
     model={k: R["model"][k] for k in ("level", "b_score", "b_o90", "b_size", "band_low", "band_high", "median_error", "holdout_error")},
     crops=crops, trade=trade, names={k: names[k] for k in sorted(used)}, eu=sorted(eu & used),
-    soil=dict(h0=h0, lines=soil, fault=fault), chain=chain, kinds=kinds, pays=t["wallet_30d_transfers"], paid=round(t["wallet_30d_usd"]), bot=R["q_bot"][0], scams=R["q_copycat"][0], supply=round(t["idrx_in_circulation_usd"]),
+    soil=dict(h0=h0, lines=soil, fault=fault), chain=chain, real=real, kinds=kinds, pays=t["wallet_30d_transfers"], paid=round(t["wallet_30d_usd"]), bot=R["q_bot"][0], scams=R["q_copycat"][0], supply=round(t["idrx_in_circulation_usd"]),
     checks=dict(n=len(checks), ok=sum(c["result"] == "PASS" for c in checks)),
     sources=[S("Cup of Excellence", "https://allianceforcoffeeexcellence.org/competition-auction-results/", f"{R['counts']['lots']:,} coffee lots, {R['counts']['auctions']} auctions, 2021 to 2026"),
              S("UN Comtrade", "https://comtradeplus.un.org/", "Indonesian exports of 8 crops, 2021 to 2025"),
