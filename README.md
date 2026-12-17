@@ -2,7 +2,7 @@
 
 **Trade, farm sensor and on-chain data in one interactive dashboard.** Real public data on Indonesian coffee, eight export crops, soil sensors and a rupiah stablecoin.
 
-**[Open the dashboard](https://nishantrv333.github.io/field-to-ledger/)**
+**[Open the dashboard](https://nishantrv333.github.io/Field-to-ledger/)**
 
 [![build](https://github.com/nishantrv333/field-to-ledger/actions/workflows/build.yml/badge.svg)](https://github.com/nishantrv333/field-to-ledger/actions/workflows/build.yml)
 
