@@ -1,0 +1,2368 @@
+period,hs_code,crop,partner_code,partner,partner_iso3,is_eu,fob_usd,net_kg
+2021,090111,Coffee,0,World,W00,false,849373173.728,384510576.548
+2021,090111,Coffee,8,Albania,ALB,false,121028.0,57620.0
+2021,090111,Coffee,12,Algeria,DZA,false,6497365.48,3918070.0
+2021,090111,Coffee,36,Australia,AUS,false,12579821.239,4756157.35
+2021,090111,Coffee,40,Austria,AUT,true,48.0,16.0
+2021,090111,Coffee,51,Armenia,ARM,false,657781.0,331201.56
+2021,090111,Coffee,56,Belgium,BEL,true,44829142.54,14434030.0
+2021,090111,Coffee,96,Brunei Darussalam,BRN,false,253.025,13.24
+2021,090111,Coffee,100,Bulgaria,BGR,true,999909.0,594000.0
+2021,090111,Coffee,116,Cambodia,KHM,false,66023.0,15011.6
+2021,090111,Coffee,124,Canada,CAN,false,16356574.784,3759830.0
+2021,090111,Coffee,144,Sri Lanka,LKA,false,1275.7,153.0
+2021,090111,Coffee,156,China,CHN,false,12536843.2,4209033.96
+2021,090111,Coffee,203,Czechia,CZE,true,11316.25,1567.0
+2021,090111,Coffee,208,Denmark,DNK,true,149330.0,41300.0
+2021,090111,Coffee,218,Ecuador,ECU,false,5455517.6,3144003.0
+2021,090111,Coffee,233,Estonia,EST,true,224353.2,130200.0
+2021,090111,Coffee,246,Finland,FIN,true,178135.0,56401.0
+2021,090111,Coffee,251,France,FRA,true,11621680.523,5993432.8
+2021,090111,Coffee,268,Georgia,GEO,false,23339096.02,13398000.0
+2021,090111,Coffee,275,State of Palestine,PSE,false,31912.96,19161.3
+2021,090111,Coffee,276,Germany,DEU,true,30399245.508,13334818.64
+2021,090111,Coffee,300,Greece,GRC,true,3863119.58,2125800.0
+2021,090111,Coffee,344,"China, Hong Kong SAR",HKG,false,2412502.642,1162251.25
+2021,090111,Coffee,348,Hungary,HUN,true,700.0,260.0
+2021,090111,Coffee,352,Iceland,ISL,false,59800.0,13000.0
+2021,090111,Coffee,364,Iran,IRN,false,2240427.628,1131840.5
+2021,090111,Coffee,372,Ireland,IRL,true,1458929.64,327480.93
+2021,090111,Coffee,376,Israel,ISR,false,714974.251,230445.0
+2021,090111,Coffee,380,Italy,ITA,true,42662891.12,24590035.8
+2021,090111,Coffee,392,Japan,JPN,false,65434124.959,27297003.266
+2021,090111,Coffee,398,Kazakhstan,KAZ,false,161.0,3.74
+2021,090111,Coffee,400,Jordan,JOR,false,40563.44,4808.2
+2021,090111,Coffee,410,Rep. of Korea,KOR,false,8417907.125,2137484.5
+2021,090111,Coffee,414,Kuwait,KWT,false,36410.0,6062.0
+2021,090111,Coffee,422,Lebanon,LBN,false,298890.38,172801.0
+2021,090111,Coffee,428,Latvia,LVA,true,576880.13,211920.0
+2021,090111,Coffee,446,"China, Macao SAR",MAC,false,101875.2,38400.0
+2021,090111,Coffee,458,Malaysia,MYS,false,49100433.449,29059118.69
+2021,090111,Coffee,484,Mexico,MEX,false,705446.4,172800.0
+2021,090111,Coffee,490,"Other Asia, nes",S19,false,12048032.34,3952511.66
+2021,090111,Coffee,504,Morocco,MAR,false,21019104.7,12164101.06
+2021,090111,Coffee,512,Oman,OMN,false,41769.0,19202.5
+2021,090111,Coffee,528,Netherlands,NLD,true,7239496.223,2243492.3
+2021,090111,Coffee,554,New Zealand,NZL,false,1850791.67,424962.35
+2021,090111,Coffee,566,Nigeria,NGA,false,75.348,10.92
+2021,090111,Coffee,579,Norway,NOR,false,1158483.72,260427.7
+2021,090111,Coffee,586,Pakistan,PAK,false,358.92,45.0
+2021,090111,Coffee,608,Philippines,PHL,false,4443692.134,2662754.5
+2021,090111,Coffee,616,Poland,POL,true,287668.413,166480.3
+2021,090111,Coffee,620,Portugal,PRT,true,2315883.91,1324800.5
+2021,090111,Coffee,626,Timor-Leste,TLS,false,4182.551,1625.0
+2021,090111,Coffee,634,Qatar,QAT,false,57707.925,9536.0
+2021,090111,Coffee,642,Romania,ROU,true,953180.926,509411.25
+2021,090111,Coffee,643,Russian Federation,RUS,false,14719272.48,8605249.2
+2021,090111,Coffee,682,Saudi Arabia,SAU,false,2230083.05,434030.37
+2021,090111,Coffee,699,India,IND,false,32054202.204,22109620.0
+2021,090111,Coffee,702,Singapore,SGP,false,9575087.702,5376992.402
+2021,090111,Coffee,704,Viet Nam,VNM,false,10106995.98,6714493.2
+2021,090111,Coffee,710,South Africa,ZAF,false,740352.0,172800.0
+2021,090111,Coffee,724,Spain,ESP,true,57536373.85,33041880.0
+2021,090111,Coffee,752,Sweden,SWE,true,444732.15,114011.0
+2021,090111,Coffee,757,Switzerland,CHE,false,11325.584,737.25
+2021,090111,Coffee,764,Thailand,THA,false,7286724.72,4576624.4
+2021,090111,Coffee,784,United Arab Emirates,ARE,false,8284203.711,3699444.6
+2021,090111,Coffee,792,Türkiye,TUR,false,885455.92,421101.0
+2021,090111,Coffee,804,Ukraine,UKR,false,323610.01,153845.5
+2021,090111,Coffee,818,Egypt,EGY,false,89082656.311,48521297.96
+2021,090111,Coffee,826,United Kingdom,GBR,false,25719852.471,12259549.6
+2021,090111,Coffee,842,USA,USA,false,194769128.832,57694003.7
+2021,0904,Pepper,0,World,W00,false,174870695.411,39653921.077
+2021,0904,Pepper,36,Australia,AUS,false,209316.763,50151.08
+2021,0904,Pepper,50,Bangladesh,BGD,false,130705.0,92100.0
+2021,0904,Pepper,56,Belgium,BEL,true,119133.6,30500.0
+2021,0904,Pepper,96,Brunei Darussalam,BRN,false,24083.45,1519.26
+2021,0904,Pepper,116,Cambodia,KHM,false,3203.26,9893.38
+2021,0904,Pepper,124,Canada,CAN,false,217201.33,42015.88
+2021,0904,Pepper,144,Sri Lanka,LKA,false,1125.0,250.0
+2021,0904,Pepper,156,China,CHN,false,18915975.185,4934168.8
+2021,0904,Pepper,214,Dominican Rep.,DOM,false,112063.37,27000.0
+2021,0904,Pepper,231,Ethiopia,ETH,false,49515.7,10700.0
+2021,0904,Pepper,246,Finland,FIN,true,229750.0,75000.0
+2021,0904,Pepper,251,France,FRA,true,7053302.579,1645590.3
+2021,0904,Pepper,262,Djibouti,DJI,false,99097.05,24000.2
+2021,0904,Pepper,276,Germany,DEU,true,10199720.028,1797156.0
+2021,0904,Pepper,300,Greece,GRC,true,133900.0,34000.0
+2021,0904,Pepper,344,"China, Hong Kong SAR",HKG,false,2022849.215,486364.67
+2021,0904,Pepper,348,Hungary,HUN,true,760.0,100.0
+2021,0904,Pepper,368,Iraq,IRQ,false,26000.0,4000.0
+2021,0904,Pepper,376,Israel,ISR,false,47996.3,16500.0
+2021,0904,Pepper,380,Italy,ITA,true,580784.805,99870.0
+2021,0904,Pepper,392,Japan,JPN,false,9960059.363,1647600.12
+2021,0904,Pepper,410,Rep. of Korea,KOR,false,794852.0,167872.34
+2021,0904,Pepper,458,Malaysia,MYS,false,4613303.788,916448.9
+2021,0904,Pepper,480,Mauritius,MUS,false,7351.0,1135.0
+2021,0904,Pepper,484,Mexico,MEX,false,254343.75,63375.0
+2021,0904,Pepper,490,"Other Asia, nes",S19,false,5784394.905,1094892.73
+2021,0904,Pepper,504,Morocco,MAR,false,125260.0,29000.0
+2021,0904,Pepper,524,Nepal,NPL,false,2346680.587,406560.0
+2021,0904,Pepper,528,Netherlands,NLD,true,10285892.624,1859190.39
+2021,0904,Pepper,554,New Zealand,NZL,false,118.311,108.52
+2021,0904,Pepper,566,Nigeria,NGA,false,3300550.0,778000.0
+2021,0904,Pepper,579,Norway,NOR,false,367.66,19.2
+2021,0904,Pepper,586,Pakistan,PAK,false,902772.82,303717.0
+2021,0904,Pepper,608,Philippines,PHL,false,290503.097,62573.337
+2021,0904,Pepper,616,Poland,POL,true,180350.0,50000.0
+2021,0904,Pepper,626,Timor-Leste,TLS,false,45409.464,49216.09
+2021,0904,Pepper,634,Qatar,QAT,false,189.05,26.0
+2021,0904,Pepper,642,Romania,ROU,true,60.0,10.0
+2021,0904,Pepper,643,Russian Federation,RUS,false,699418.0,205300.2
+2021,0904,Pepper,682,Saudi Arabia,SAU,false,3348130.0,829666.1
+2021,0904,Pepper,686,Senegal,SEN,false,173.176,32.0
+2021,0904,Pepper,699,India,IND,false,23433330.787,5413306.0
+2021,0904,Pepper,702,Singapore,SGP,false,5204989.481,1018857.53
+2021,0904,Pepper,704,Viet Nam,VNM,false,32229452.999,8285205.0
+2021,0904,Pepper,724,Spain,ESP,true,406888.9,116500.0
+2021,0904,Pepper,729,Sudan,SDN,false,276723.3,46950.0
+2021,0904,Pepper,757,Switzerland,CHE,false,5817.842,467.3
+2021,0904,Pepper,764,Thailand,THA,false,4355668.156,1177004.6
+2021,0904,Pepper,768,Togo,TGO,false,14611.8,3677.8
+2021,0904,Pepper,784,United Arab Emirates,ARE,false,757846.648,160191.63
+2021,0904,Pepper,788,Tunisia,TUN,false,28600.0,26000.0
+2021,0904,Pepper,792,Türkiye,TUR,false,76701.59,57470.0
+2021,0904,Pepper,818,Egypt,EGY,false,146816.0,62000.0
+2021,0904,Pepper,826,United Kingdom,GBR,false,871292.252,146755.42
+2021,0904,Pepper,842,USA,USA,false,23945293.426,5293913.3
+2021,0905,Vanilla,0,World,W00,false,39930463.345,
+2021,0905,Vanilla,36,Australia,AUS,false,79664.399,1450.042
+2021,0905,Vanilla,56,Belgium,BEL,true,7565.445,139.0
+2021,0905,Vanilla,76,Brazil,BRA,false,7500.0,
+2021,0905,Vanilla,96,Brunei Darussalam,BRN,false,2768.4,5.4
+2021,0905,Vanilla,124,Canada,CAN,false,370802.91,3460.0
+2021,0905,Vanilla,144,Sri Lanka,LKA,false,50.0,18.0
+2021,0905,Vanilla,156,China,CHN,false,178287.288,1733.83
+2021,0905,Vanilla,203,Czechia,CZE,true,38491.0,459.5
+2021,0905,Vanilla,208,Denmark,DNK,true,94920.0,392.32
+2021,0905,Vanilla,251,France,FRA,true,283886.924,1610.45
+2021,0905,Vanilla,276,Germany,DEU,true,6598179.564,43773.93
+2021,0905,Vanilla,300,Greece,GRC,true,6850.0,41.5
+2021,0905,Vanilla,344,"China, Hong Kong SAR",HKG,false,123876.439,1185.0
+2021,0905,Vanilla,348,Hungary,HUN,true,9281.777,58.0
+2021,0905,Vanilla,372,Ireland,IRL,true,1326.0,7.5
+2021,0905,Vanilla,376,Israel,ISR,false,21750.0,120.0
+2021,0905,Vanilla,380,Italy,ITA,true,4060.506,18.0
+2021,0905,Vanilla,392,Japan,JPN,false,64373.405,291.25
+2021,0905,Vanilla,410,Rep. of Korea,KOR,false,154095.801,988.7
+2021,0905,Vanilla,414,Kuwait,KWT,false,5355.0,50.0
+2021,0905,Vanilla,417,Kyrgyzstan,KGZ,false,676.8,20.0
+2021,0905,Vanilla,428,Latvia,LVA,true,208000.0,1500.0
+2021,0905,Vanilla,458,Malaysia,MYS,false,11155.488,69.14
+2021,0905,Vanilla,490,"Other Asia, nes",S19,false,16920.0,157.0
+2021,0905,Vanilla,528,Netherlands,NLD,true,921790.003,8160.34
+2021,0905,Vanilla,540,New Caledonia,NCL,false,8550.0,50.0
+2021,0905,Vanilla,554,New Zealand,NZL,false,34050.0,463.0
+2021,0905,Vanilla,579,Norway,NOR,false,32191.0,145.0
+2021,0905,Vanilla,604,Peru,PER,false,78500.0,500.0
+2021,0905,Vanilla,608,Philippines,PHL,false,628.159,3.395
+2021,0905,Vanilla,616,Poland,POL,true,873203.09,4892.0
+2021,0905,Vanilla,626,Timor-Leste,TLS,false,2170.76,78.0
+2021,0905,Vanilla,642,Romania,ROU,true,3388.0,16.0
+2021,0905,Vanilla,643,Russian Federation,RUS,false,103355.4,990.32
+2021,0905,Vanilla,682,Saudi Arabia,SAU,false,1075.0,5.0
+2021,0905,Vanilla,699,India,IND,false,2000.0,50.0
+2021,0905,Vanilla,702,Singapore,SGP,false,920315.445,10968.32
+2021,0905,Vanilla,704,Viet Nam,VNM,false,200.0,5.0
+2021,0905,Vanilla,724,Spain,ESP,true,542546.0,2060.0
+2021,0905,Vanilla,757,Switzerland,CHE,false,12247.146,58.7
+2021,0905,Vanilla,764,Thailand,THA,false,6740.217,28.6
+2021,0905,Vanilla,784,United Arab Emirates,ARE,false,6875.3,30.8
+2021,0905,Vanilla,792,Türkiye,TUR,false,18090.0,201.0
+2021,0905,Vanilla,826,United Kingdom,GBR,false,33657.878,435.45
+2021,0905,Vanilla,842,USA,USA,false,28039052.801,258962.13
+2021,0906,Cinnamon,0,World,W00,false,160687633.125,32561955.199
+2021,0906,Cinnamon,12,Algeria,DZA,false,573500.0,100000.0
+2021,0906,Cinnamon,32,Argentina,ARG,false,15000.0,4000.0
+2021,0906,Cinnamon,36,Australia,AUS,false,1515499.138,331895.6
+2021,0906,Cinnamon,50,Bangladesh,BGD,false,97620.0,5810.0
+2021,0906,Cinnamon,51,Armenia,ARM,false,16200.0,3000.0
+2021,0906,Cinnamon,56,Belgium,BEL,true,395178.33,101610.0
+2021,0906,Cinnamon,76,Brazil,BRA,false,4255589.94,870720.0
+2021,0906,Cinnamon,96,Brunei Darussalam,BRN,false,206.3,19.0
+2021,0906,Cinnamon,124,Canada,CAN,false,1686296.82,335503.8
+2021,0906,Cinnamon,156,China,CHN,false,1513461.716,265439.802
+2021,0906,Cinnamon,170,Colombia,COL,false,16350.0,3500.0
+2021,0906,Cinnamon,188,Costa Rica,CRI,false,113750.0,22000.0
+2021,0906,Cinnamon,191,Croatia,HRV,true,85250.0,26000.0
+2021,0906,Cinnamon,208,Denmark,DNK,true,4542.64,456.0
+2021,0906,Cinnamon,214,Dominican Rep.,DOM,false,320380.65,66500.0
+2021,0906,Cinnamon,233,Estonia,EST,true,831046.8,112000.0
+2021,0906,Cinnamon,246,Finland,FIN,true,101110.0,25000.0
+2021,0906,Cinnamon,251,France,FRA,true,2928770.933,608053.4
+2021,0906,Cinnamon,276,Germany,DEU,true,4562649.648,895860.5
+2021,0906,Cinnamon,300,Greece,GRC,true,579234.1,102260.0
+2021,0906,Cinnamon,320,Guatemala,GTM,false,45217.0,8000.0
+2021,0906,Cinnamon,328,Guyana,GUY,false,154038.9,30250.0
+2021,0906,Cinnamon,344,"China, Hong Kong SAR",HKG,false,29847.572,4560.32
+2021,0906,Cinnamon,348,Hungary,HUN,true,25273.8,3500.0
+2021,0906,Cinnamon,364,Iran,IRN,false,727685.0,92000.0
+2021,0906,Cinnamon,376,Israel,ISR,false,704217.0,117000.0
+2021,0906,Cinnamon,380,Italy,ITA,true,308061.653,63000.0
+2021,0906,Cinnamon,392,Japan,JPN,false,44984.811,6789.92
+2021,0906,Cinnamon,398,Kazakhstan,KAZ,false,41095.0,15500.0
+2021,0906,Cinnamon,410,Rep. of Korea,KOR,false,19311.0,2890.4
+2021,0906,Cinnamon,414,Kuwait,KWT,false,80000.0,11000.0
+2021,0906,Cinnamon,422,Lebanon,LBN,false,4600.0,2000.0
+2021,0906,Cinnamon,428,Latvia,LVA,true,341209.69,89000.0
+2021,0906,Cinnamon,458,Malaysia,MYS,false,3882550.207,750569.72
+2021,0906,Cinnamon,480,Mauritius,MUS,false,2580.0,300.0
+2021,0906,Cinnamon,484,Mexico,MEX,false,215560.5,36175.0
+2021,0906,Cinnamon,490,"Other Asia, nes",S19,false,13011.76,22430.04
+2021,0906,Cinnamon,504,Morocco,MAR,false,76488.0,12000.0
+2021,0906,Cinnamon,528,Netherlands,NLD,true,12094094.527,2547379.8
+2021,0906,Cinnamon,554,New Zealand,NZL,false,20540.0,2500.0
+2021,0906,Cinnamon,579,Norway,NOR,false,384075.72,69000.0
+2021,0906,Cinnamon,591,Panama,PAN,false,143413.63,25020.0
+2021,0906,Cinnamon,608,Philippines,PHL,false,523101.25,82581.0
+2021,0906,Cinnamon,616,Poland,POL,true,714578.11,143000.0
+2021,0906,Cinnamon,620,Portugal,PRT,true,911224.15,155350.0
+2021,0906,Cinnamon,626,Timor-Leste,TLS,false,43.892,3.75
+2021,0906,Cinnamon,634,Qatar,QAT,false,28.68,5.0
+2021,0906,Cinnamon,642,Romania,ROU,true,3300.0,2000.0
+2021,0906,Cinnamon,643,Russian Federation,RUS,false,1581148.41,295500.9
+2021,0906,Cinnamon,682,Saudi Arabia,SAU,false,18110.0,2550.0
+2021,0906,Cinnamon,688,Serbia,SRB,false,39950.0,13000.0
+2021,0906,Cinnamon,699,India,IND,false,5755043.0,998269.8
+2021,0906,Cinnamon,702,Singapore,SGP,false,494966.303,84439.77
+2021,0906,Cinnamon,704,Viet Nam,VNM,false,13336565.61,3396182.0
+2021,0906,Cinnamon,724,Spain,ESP,true,317891.88,72675.0
+2021,0906,Cinnamon,740,Suriname,SUR,false,3495.0,700.0
+2021,0906,Cinnamon,752,Sweden,SWE,true,2463540.97,414175.0
+2021,0906,Cinnamon,757,Switzerland,CHE,false,320.651,6.8
+2021,0906,Cinnamon,764,Thailand,THA,false,4379068.783,721863.46
+2021,0906,Cinnamon,768,Togo,TGO,false,27198.5,3575.6
+2021,0906,Cinnamon,784,United Arab Emirates,ARE,false,358518.639,111369.037
+2021,0906,Cinnamon,792,Türkiye,TUR,false,754362.77,102100.0
+2021,0906,Cinnamon,804,Ukraine,UKR,false,302542.182,59000.0
+2021,0906,Cinnamon,826,United Kingdom,GBR,false,1054807.604,201893.2
+2021,0906,Cinnamon,842,USA,USA,false,88514933.956,17880221.58
+2021,0906,Cinnamon,858,Uruguay,URY,false,70700.0,13000.0
+2021,0906,Cinnamon,862,Venezuela,VEN,false,92700.0,18000.0
+2021,0907,Cloves,0,World,W00,false,96054005.22,20138868.66
+2021,0907,Cloves,4,Afghanistan,AFG,false,146270.75,25000.0
+2021,0907,Cloves,12,Algeria,DZA,false,252650.0,57000.0
+2021,0907,Cloves,32,Argentina,ARG,false,60261.86,14300.0
+2021,0907,Cloves,36,Australia,AUS,false,648339.29,92800.0
+2021,0907,Cloves,48,Bahrain,BHR,false,24000.0,7500.0
+2021,0907,Cloves,50,Bangladesh,BGD,false,7712016.28,1325365.0
+2021,0907,Cloves,56,Belgium,BEL,true,70121.75,10200.0
+2021,0907,Cloves,76,Brazil,BRA,false,256607.33,37005.0
+2021,0907,Cloves,104,Myanmar,MMR,false,377277.0,76760.0
+2021,0907,Cloves,124,Canada,CAN,false,288318.83,79291.52
+2021,0907,Cloves,152,Chile,CHL,false,112600.0,21000.0
+2021,0907,Cloves,156,China,CHN,false,1809417.924,1347233.7
+2021,0907,Cloves,170,Colombia,COL,false,215700.0,27000.0
+2021,0907,Cloves,208,Denmark,DNK,true,2381.74,480.0
+2021,0907,Cloves,214,Dominican Rep.,DOM,false,752900.0,128000.0
+2021,0907,Cloves,231,Ethiopia,ETH,false,58050.0,21500.0
+2021,0907,Cloves,233,Estonia,EST,true,75850.0,10000.0
+2021,0907,Cloves,251,France,FRA,true,1590739.288,163689.5
+2021,0907,Cloves,262,Djibouti,DJI,false,673824.9,160620.2
+2021,0907,Cloves,276,Germany,DEU,true,189395.42,70520.18
+2021,0907,Cloves,332,Haiti,HTI,false,712108.75,129825.0
+2021,0907,Cloves,344,"China, Hong Kong SAR",HKG,false,70572.25,44010.8
+2021,0907,Cloves,348,Hungary,HUN,true,8820.1,2200.0
+2021,0907,Cloves,364,Iran,IRN,false,389749.8,137070.0
+2021,0907,Cloves,368,Iraq,IRQ,false,363397.05,119600.0
+2021,0907,Cloves,376,Israel,ISR,false,367042.21,125110.0
+2021,0907,Cloves,380,Italy,ITA,true,91823.12,20850.0
+2021,0907,Cloves,392,Japan,JPN,false,367887.73,59196.11
+2021,0907,Cloves,398,Kazakhstan,KAZ,false,82175.0,11500.0
+2021,0907,Cloves,400,Jordan,JOR,false,211375.49,131940.0
+2021,0907,Cloves,404,Kenya,KEN,false,121400.0,23500.0
+2021,0907,Cloves,410,Rep. of Korea,KOR,false,326878.18,84752.0
+2021,0907,Cloves,414,Kuwait,KWT,false,337469.38,42900.0
+2021,0907,Cloves,422,Lebanon,LBN,false,20675.0,7930.0
+2021,0907,Cloves,434,Libya,LBY,false,160435.0,37000.0
+2021,0907,Cloves,458,Malaysia,MYS,false,1207375.489,228345.4
+2021,0907,Cloves,480,Mauritius,MUS,false,1425.0,150.0
+2021,0907,Cloves,484,Mexico,MEX,false,42195.0,5500.0
+2021,0907,Cloves,490,"Other Asia, nes",S19,false,293636.88,109315.0
+2021,0907,Cloves,504,Morocco,MAR,false,630175.25,108090.0
+2021,0907,Cloves,512,Oman,OMN,false,147228.0,29500.0
+2021,0907,Cloves,524,Nepal,NPL,false,464621.713,117240.0
+2021,0907,Cloves,528,Netherlands,NLD,true,798074.155,423439.44
+2021,0907,Cloves,554,New Zealand,NZL,false,7337.5,1250.0
+2021,0907,Cloves,566,Nigeria,NGA,false,18800.0,2000.0
+2021,0907,Cloves,586,Pakistan,PAK,false,6201733.43,1307549.0
+2021,0907,Cloves,604,Peru,PER,false,1577379.75,242470.0
+2021,0907,Cloves,626,Timor-Leste,TLS,false,63.715,2.75
+2021,0907,Cloves,634,Qatar,QAT,false,123500.0,23600.0
+2021,0907,Cloves,642,Romania,ROU,true,16750.0,3000.0
+2021,0907,Cloves,643,Russian Federation,RUS,false,653252.0,93500.4
+2021,0907,Cloves,682,Saudi Arabia,SAU,false,5999144.62,923230.0
+2021,0907,Cloves,686,Senegal,SEN,false,1987.2,545.0
+2021,0907,Cloves,699,India,IND,false,28046359.554,5738471.0
+2021,0907,Cloves,702,Singapore,SGP,false,9450843.448,1563233.4
+2021,0907,Cloves,704,Viet Nam,VNM,false,1217770.849,505075.0
+2021,0907,Cloves,705,Slovenia,SVN,true,624.75,510.0
+2021,0907,Cloves,710,South Africa,ZAF,false,5175.0,9000.0
+2021,0907,Cloves,724,Spain,ESP,true,190628.47,45445.0
+2021,0907,Cloves,729,Sudan,SDN,false,714649.12,140780.0
+2021,0907,Cloves,757,Switzerland,CHE,false,197.324,3.8
+2021,0907,Cloves,760,Syria,SYR,false,184721.8,140300.0
+2021,0907,Cloves,764,Thailand,THA,false,299668.045,74170.0
+2021,0907,Cloves,768,Togo,TGO,false,9492.7,1689.8
+2021,0907,Cloves,784,United Arab Emirates,ARE,false,12898061.95,2310303.0
+2021,0907,Cloves,788,Tunisia,TUN,false,47000.0,10000.0
+2021,0907,Cloves,792,Türkiye,TUR,false,510716.33,128240.0
+2021,0907,Cloves,804,Ukraine,UKR,false,189458.33,28430.0
+2021,0907,Cloves,818,Egypt,EGY,false,1135926.18,508980.0
+2021,0907,Cloves,826,United Kingdom,GBR,false,467418.54,96200.0
+2021,0907,Cloves,842,USA,USA,false,3279951.706,525961.66
+2021,0907,Cloves,887,Yemen,YEM,false,272130.0,40700.0
+2021,0908,"Nutmeg, mace, cardamom",0,World,W00,false,274905619.992,36951360.523
+2021,0908,"Nutmeg, mace, cardamom",12,Algeria,DZA,false,130375.0,26075.0
+2021,0908,"Nutmeg, mace, cardamom",24,Angola,AGO,false,5250.0,5000.0
+2021,0908,"Nutmeg, mace, cardamom",32,Argentina,ARG,false,1443996.8,264681.0
+2021,0908,"Nutmeg, mace, cardamom",36,Australia,AUS,false,800194.85,108381.0
+2021,0908,"Nutmeg, mace, cardamom",48,Bahrain,BHR,false,6300.0,4200.0
+2021,0908,"Nutmeg, mace, cardamom",50,Bangladesh,BGD,false,4507345.5,317040.0
+2021,0908,"Nutmeg, mace, cardamom",56,Belgium,BEL,true,1643192.32,135795.0
+2021,0908,"Nutmeg, mace, cardamom",76,Brazil,BRA,false,1146941.17,164350.0
+2021,0908,"Nutmeg, mace, cardamom",104,Myanmar,MMR,false,206744.0,26880.0
+2021,0908,"Nutmeg, mace, cardamom",124,Canada,CAN,false,798260.77,97312.9
+2021,0908,"Nutmeg, mace, cardamom",152,Chile,CHL,false,194200.0,28000.0
+2021,0908,"Nutmeg, mace, cardamom",156,China,CHN,false,118824884.883,20131482.475
+2021,0908,"Nutmeg, mace, cardamom",170,Colombia,COL,false,56500.0,10000.0
+2021,0908,"Nutmeg, mace, cardamom",204,Benin,BEN,false,120000.0,88000.0
+2021,0908,"Nutmeg, mace, cardamom",208,Denmark,DNK,true,67871.62,6000.0
+2021,0908,"Nutmeg, mace, cardamom",214,Dominican Rep.,DOM,false,652851.78,82000.0
+2021,0908,"Nutmeg, mace, cardamom",231,Ethiopia,ETH,false,6750.0,4500.0
+2021,0908,"Nutmeg, mace, cardamom",233,Estonia,EST,true,169700.0,19000.0
+2021,0908,"Nutmeg, mace, cardamom",251,France,FRA,true,1347764.432,149684.7
+2021,0908,"Nutmeg, mace, cardamom",262,Djibouti,DJI,false,223389.84,72300.05
+2021,0908,"Nutmeg, mace, cardamom",276,Germany,DEU,true,10658675.626,1140965.0
+2021,0908,"Nutmeg, mace, cardamom",300,Greece,GRC,true,69000.0,9000.0
+2021,0908,"Nutmeg, mace, cardamom",344,"China, Hong Kong SAR",HKG,false,505026.134,132627.6
+2021,0908,"Nutmeg, mace, cardamom",364,Iran,IRN,false,616662.8,124625.0
+2021,0908,"Nutmeg, mace, cardamom",368,Iraq,IRQ,false,249196.0,61000.0
+2021,0908,"Nutmeg, mace, cardamom",376,Israel,ISR,false,247703.93,23400.0
+2021,0908,"Nutmeg, mace, cardamom",380,Italy,ITA,true,5978934.97,771080.0
+2021,0908,"Nutmeg, mace, cardamom",388,Jamaica,JAM,false,201900.0,30000.0
+2021,0908,"Nutmeg, mace, cardamom",392,Japan,JPN,false,7017088.105,532456.03
+2021,0908,"Nutmeg, mace, cardamom",398,Kazakhstan,KAZ,false,51875.0,15500.0
+2021,0908,"Nutmeg, mace, cardamom",400,Jordan,JOR,false,98947.06,16000.0
+2021,0908,"Nutmeg, mace, cardamom",410,Rep. of Korea,KOR,false,1783949.77,130862.5
+2021,0908,"Nutmeg, mace, cardamom",414,Kuwait,KWT,false,698.74,110.0
+2021,0908,"Nutmeg, mace, cardamom",422,Lebanon,LBN,false,48000.0,8000.0
+2021,0908,"Nutmeg, mace, cardamom",428,Latvia,LVA,true,39506.72,19330.0
+2021,0908,"Nutmeg, mace, cardamom",458,Malaysia,MYS,false,1166279.86,202595.54
+2021,0908,"Nutmeg, mace, cardamom",480,Mauritius,MUS,false,4115.6,172.28
+2021,0908,"Nutmeg, mace, cardamom",484,Mexico,MEX,false,390680.8,65000.0
+2021,0908,"Nutmeg, mace, cardamom",490,"Other Asia, nes",S19,false,883505.61,121194.55
+2021,0908,"Nutmeg, mace, cardamom",504,Morocco,MAR,false,1749525.74,114060.0
+2021,0908,"Nutmeg, mace, cardamom",524,Nepal,NPL,false,654873.387,69690.0
+2021,0908,"Nutmeg, mace, cardamom",528,Netherlands,NLD,true,19456584.82,1862977.28
+2021,0908,"Nutmeg, mace, cardamom",554,New Zealand,NZL,false,2385.0,300.0
+2021,0908,"Nutmeg, mace, cardamom",566,Nigeria,NGA,false,283194.0,38785.0
+2021,0908,"Nutmeg, mace, cardamom",586,Pakistan,PAK,false,5920368.47,904400.0
+2021,0908,"Nutmeg, mace, cardamom",604,Peru,PER,false,288501.5,30500.0
+2021,0908,"Nutmeg, mace, cardamom",608,Philippines,PHL,false,294807.579,49551.638
+2021,0908,"Nutmeg, mace, cardamom",616,Poland,POL,true,70800.0,8000.0
+2021,0908,"Nutmeg, mace, cardamom",626,Timor-Leste,TLS,false,3097.527,1226.0
+2021,0908,"Nutmeg, mace, cardamom",634,Qatar,QAT,false,60460.5,13235.0
+2021,0908,"Nutmeg, mace, cardamom",642,Romania,ROU,true,8520.0,9025.0
+2021,0908,"Nutmeg, mace, cardamom",643,Russian Federation,RUS,false,671954.54,127200.8
+2021,0908,"Nutmeg, mace, cardamom",682,Saudi Arabia,SAU,false,1900.0,200.0
+2021,0908,"Nutmeg, mace, cardamom",699,India,IND,false,37154514.373,2644094.0
+2021,0908,"Nutmeg, mace, cardamom",702,Singapore,SGP,false,1893237.581,220843.47
+2021,0908,"Nutmeg, mace, cardamom",704,Viet Nam,VNM,false,20246127.74,2877811.0
+2021,0908,"Nutmeg, mace, cardamom",724,Spain,ESP,true,2358931.0,264300.0
+2021,0908,"Nutmeg, mace, cardamom",757,Switzerland,CHE,false,163.571,3.2
+2021,0908,"Nutmeg, mace, cardamom",760,Syria,SYR,false,89550.0,22000.0
+2021,0908,"Nutmeg, mace, cardamom",764,Thailand,THA,false,2865161.097,191881.6
+2021,0908,"Nutmeg, mace, cardamom",784,United Arab Emirates,ARE,false,1258690.86,234870.0
+2021,0908,"Nutmeg, mace, cardamom",792,Türkiye,TUR,false,352747.99,68720.0
+2021,0908,"Nutmeg, mace, cardamom",804,Ukraine,UKR,false,322775.67,59000.0
+2021,0908,"Nutmeg, mace, cardamom",818,Egypt,EGY,false,813493.84,222035.0
+2021,0908,"Nutmeg, mace, cardamom",826,United Kingdom,GBR,false,3157500.175,254629.05
+2021,0908,"Nutmeg, mace, cardamom",834,United Rep. of Tanzania,TZA,false,14400.0,1600.0
+2021,0908,"Nutmeg, mace, cardamom",842,USA,USA,false,12348015.342,1472321.86
+2021,0908,"Nutmeg, mace, cardamom",858,Uruguay,URY,false,134878.0,20000.0
+2021,0908,"Nutmeg, mace, cardamom",887,Yemen,YEM,false,64200.0,23500.0
+2021,0910,"Ginger, turmeric, other spices",0,World,W00,false,17389697.172,15276911.837
+2021,0910,"Ginger, turmeric, other spices",32,Argentina,ARG,false,105386.89,48525.0
+2021,0910,"Ginger, turmeric, other spices",36,Australia,AUS,false,359450.817,52194.76
+2021,0910,"Ginger, turmeric, other spices",48,Bahrain,BHR,false,673.75,209.0
+2021,0910,"Ginger, turmeric, other spices",50,Bangladesh,BGD,false,11406.0,6250.0
+2021,0910,"Ginger, turmeric, other spices",56,Belgium,BEL,true,4.5,3.0
+2021,0910,"Ginger, turmeric, other spices",96,Brunei Darussalam,BRN,false,12347.2,725.08
+2021,0910,"Ginger, turmeric, other spices",124,Canada,CAN,false,4631.445,600.6
+2021,0910,"Ginger, turmeric, other spices",144,Sri Lanka,LKA,false,7350.0,6000.0
+2021,0910,"Ginger, turmeric, other spices",156,China,CHN,false,85569.553,25513.0
+2021,0910,"Ginger, turmeric, other spices",203,Czechia,CZE,true,10000.0,250.0
+2021,0910,"Ginger, turmeric, other spices",208,Denmark,DNK,true,7.2,5.0
+2021,0910,"Ginger, turmeric, other spices",251,France,FRA,true,214401.729,32690.501
+2021,0910,"Ginger, turmeric, other spices",276,Germany,DEU,true,554172.312,129517.0
+2021,0910,"Ginger, turmeric, other spices",300,Greece,GRC,true,9561.6,3840.0
+2021,0910,"Ginger, turmeric, other spices",344,"China, Hong Kong SAR",HKG,false,174276.358,53001.43
+2021,0910,"Ginger, turmeric, other spices",364,Iran,IRN,false,199496.3,145110.0
+2021,0910,"Ginger, turmeric, other spices",368,Iraq,IRQ,false,154316.78,121275.0
+2021,0910,"Ginger, turmeric, other spices",380,Italy,ITA,true,600.88,560.0
+2021,0910,"Ginger, turmeric, other spices",392,Japan,JPN,false,615481.77,73682.27
+2021,0910,"Ginger, turmeric, other spices",398,Kazakhstan,KAZ,false,46407.144,2465.0
+2021,0910,"Ginger, turmeric, other spices",410,Rep. of Korea,KOR,false,195600.176,82227.0
+2021,0910,"Ginger, turmeric, other spices",414,Kuwait,KWT,false,37351.157,5419.75
+2021,0910,"Ginger, turmeric, other spices",422,Lebanon,LBN,false,2852.0,1560.0
+2021,0910,"Ginger, turmeric, other spices",434,Libya,LBY,false,3985.0,3000.0
+2021,0910,"Ginger, turmeric, other spices",440,Lithuania,LTU,true,150.4,27.0
+2021,0910,"Ginger, turmeric, other spices",458,Malaysia,MYS,false,1987630.254,3382285.68
+2021,0910,"Ginger, turmeric, other spices",480,Mauritius,MUS,false,1080.0,400.0
+2021,0910,"Ginger, turmeric, other spices",490,"Other Asia, nes",S19,false,423068.536,503114.51
+2021,0910,"Ginger, turmeric, other spices",504,Morocco,MAR,false,6921.5,3842.0
+2021,0910,"Ginger, turmeric, other spices",512,Oman,OMN,false,39.6,8.0
+2021,0910,"Ginger, turmeric, other spices",524,Nepal,NPL,false,7750.0,500.0
+2021,0910,"Ginger, turmeric, other spices",528,Netherlands,NLD,true,488293.887,159077.9
+2021,0910,"Ginger, turmeric, other spices",554,New Zealand,NZL,false,1248.51,132.58
+2021,0910,"Ginger, turmeric, other spices",579,Norway,NOR,false,2027.07,124.8
+2021,0910,"Ginger, turmeric, other spices",586,Pakistan,PAK,false,290700.125,365518.0
+2021,0910,"Ginger, turmeric, other spices",604,Peru,PER,false,56700.0,54000.0
+2021,0910,"Ginger, turmeric, other spices",608,Philippines,PHL,false,35287.049,14065.936
+2021,0910,"Ginger, turmeric, other spices",616,Poland,POL,true,74391.088,31000.0
+2021,0910,"Ginger, turmeric, other spices",620,Portugal,PRT,true,1285.242,150.0
+2021,0910,"Ginger, turmeric, other spices",626,Timor-Leste,TLS,false,415.636,233.75
+2021,0910,"Ginger, turmeric, other spices",634,Qatar,QAT,false,4538.15,2582.0
+2021,0910,"Ginger, turmeric, other spices",642,Romania,ROU,true,549.9,120.1
+2021,0910,"Ginger, turmeric, other spices",643,Russian Federation,RUS,false,17681.576,3749.52
+2021,0910,"Ginger, turmeric, other spices",682,Saudi Arabia,SAU,false,39842.646,28151.54
+2021,0910,"Ginger, turmeric, other spices",688,Serbia,SRB,false,22817.4,2046.55
+2021,0910,"Ginger, turmeric, other spices",699,India,IND,false,7771838.373,7923579.5
+2021,0910,"Ginger, turmeric, other spices",702,Singapore,SGP,false,965020.058,267711.39
+2021,0910,"Ginger, turmeric, other spices",704,Viet Nam,VNM,false,411935.184,392194.92
+2021,0910,"Ginger, turmeric, other spices",724,Spain,ESP,true,5.9,7.2
+2021,0910,"Ginger, turmeric, other spices",757,Switzerland,CHE,false,2622.66,536.7
+2021,0910,"Ginger, turmeric, other spices",764,Thailand,THA,false,250069.191,320980.48
+2021,0910,"Ginger, turmeric, other spices",784,United Arab Emirates,ARE,false,198103.355,159737.02
+2021,0910,"Ginger, turmeric, other spices",792,Türkiye,TUR,false,5.7,5.2
+2021,0910,"Ginger, turmeric, other spices",804,Ukraine,UKR,false,62603.88,10000.0
+2021,0910,"Ginger, turmeric, other spices",818,Egypt,EGY,false,367884.6,305920.0
+2021,0910,"Ginger, turmeric, other spices",826,United Kingdom,GBR,false,461261.822,145159.2
+2021,0910,"Ginger, turmeric, other spices",842,USA,USA,false,627230.319,401326.97
+2021,0910,"Ginger, turmeric, other spices",858,Uruguay,URY,false,3367.0,4000.0
+2021,1801,Cocoa beans,0,World,W00,false,56290212.291,22280086.5
+2021,1801,Cocoa beans,40,Austria,AUT,true,2613.883,115.38
+2021,1801,Cocoa beans,56,Belgium,BEL,true,112037.0,53200.0
+2021,1801,Cocoa beans,156,China,CHN,false,10.445,2.4
+2021,1801,Cocoa beans,251,France,FRA,true,1368.84,66.0
+2021,1801,Cocoa beans,276,Germany,DEU,true,82273.707,14311.08
+2021,1801,Cocoa beans,380,Italy,ITA,true,4.91,2.0
+2021,1801,Cocoa beans,392,Japan,JPN,false,127854.837,38647.75
+2021,1801,Cocoa beans,410,Rep. of Korea,KOR,false,8.724,2.5
+2021,1801,Cocoa beans,458,Malaysia,MYS,false,54969847.066,21868091.0
+2021,1801,Cocoa beans,528,Netherlands,NLD,true,64765.24,13509.0
+2021,1801,Cocoa beans,554,New Zealand,NZL,false,1265.9,368.0
+2021,1801,Cocoa beans,608,Philippines,PHL,false,657500.0,250000.0
+2021,1801,Cocoa beans,682,Saudi Arabia,SAU,false,1440.0,320.0
+2021,1801,Cocoa beans,702,Singapore,SGP,false,29652.049,3945.79
+2021,1801,Cocoa beans,784,United Arab Emirates,ARE,false,2567.3,988.0
+2021,1801,Cocoa beans,826,United Kingdom,GBR,false,44.2,17.0
+2021,1801,Cocoa beans,842,USA,USA,false,236958.19,36500.6
+2022,090111,Coffee,0,World,W00,false,1135516238.827,433780770.527
+2022,090111,Coffee,8,Albania,ALB,false,1800.0,20.0
+2022,090111,Coffee,12,Algeria,DZA,false,25723049.04,13142480.0
+2022,090111,Coffee,32,Argentina,ARG,false,247984.8,120000.0
+2022,090111,Coffee,36,Australia,AUS,false,8713367.424,1873940.12
+2022,090111,Coffee,50,Bangladesh,BGD,false,1345.0,150.0
+2022,090111,Coffee,51,Armenia,ARM,false,1607194.22,710400.0
+2022,090111,Coffee,56,Belgium,BEL,true,64899898.158,22179750.0
+2022,090111,Coffee,96,Brunei Darussalam,BRN,false,10584.937,1455.3
+2022,090111,Coffee,100,Bulgaria,BGR,true,1030046.37,518400.0
+2022,090111,Coffee,116,Cambodia,KHM,false,255892.6,32950.802
+2022,090111,Coffee,124,Canada,CAN,false,15601261.101,2295500.0
+2022,090111,Coffee,132,Cabo Verde,CPV,false,78355.2,38400.0
+2022,090111,Coffee,144,Sri Lanka,LKA,false,3807.0,450.0
+2022,090111,Coffee,156,China,CHN,false,30724692.429,9670948.01
+2022,090111,Coffee,191,Croatia,HRV,true,2825.0,300.0
+2022,090111,Coffee,203,Czechia,CZE,true,40888.635,7032.8
+2022,090111,Coffee,208,Denmark,DNK,true,163402.731,19290.0
+2022,090111,Coffee,214,Dominican Rep.,DOM,false,148036.8,81600.0
+2022,090111,Coffee,218,Ecuador,ECU,false,5534127.17,2985252.0
+2022,090111,Coffee,233,Estonia,EST,true,111745.15,57600.0
+2022,090111,Coffee,251,France,FRA,true,2649586.63,874739.1
+2022,090111,Coffee,268,Georgia,GEO,false,31199899.02,15902601.0
+2022,090111,Coffee,276,Germany,DEU,true,80938951.438,36976445.0
+2022,090111,Coffee,300,Greece,GRC,true,5743519.11,2963400.0
+2022,090111,Coffee,344,"China, Hong Kong SAR",HKG,false,3182091.898,1071411.01
+2022,090111,Coffee,364,Iran,IRN,false,3749069.189,1588840.0
+2022,090111,Coffee,372,Ireland,IRL,true,1936505.71,288000.0
+2022,090111,Coffee,376,Israel,ISR,false,694801.24,155100.0
+2022,090111,Coffee,380,Italy,ITA,true,48985215.326,24006170.0
+2022,090111,Coffee,392,Japan,JPN,false,59087283.609,18813392.9
+2022,090111,Coffee,400,Jordan,JOR,false,1550437.11,695400.0
+2022,090111,Coffee,410,Rep. of Korea,KOR,false,13636305.46,3565048.0
+2022,090111,Coffee,414,Kuwait,KWT,false,63885.0,10100.0
+2022,090111,Coffee,422,Lebanon,LBN,false,2140895.24,1171200.0
+2022,090111,Coffee,428,Latvia,LVA,true,305941.52,46620.0
+2022,090111,Coffee,446,"China, Macao SAR",MAC,false,268204.8,134400.0
+2022,090111,Coffee,458,Malaysia,MYS,false,53134157.101,26085389.29
+2022,090111,Coffee,484,Mexico,MEX,false,5057205.7,2461900.0
+2022,090111,Coffee,490,"Other Asia, nes",S19,false,16343015.01,4266769.318
+2022,090111,Coffee,504,Morocco,MAR,false,18212614.86,9230400.0
+2022,090111,Coffee,512,Oman,OMN,false,87450.2,36100.0
+2022,090111,Coffee,528,Netherlands,NLD,true,11178090.524,3597833.77
+2022,090111,Coffee,548,Vanuatu,VUT,false,400.0,2.15
+2022,090111,Coffee,554,New Zealand,NZL,false,2032445.809,351600.0
+2022,090111,Coffee,579,Norway,NOR,false,1024882.17,180600.0
+2022,090111,Coffee,586,Pakistan,PAK,false,6250.0,2500.0
+2022,090111,Coffee,608,Philippines,PHL,false,5534549.98,2321061.0
+2022,090111,Coffee,616,Poland,POL,true,1628575.592,879848.0
+2022,090111,Coffee,620,Portugal,PRT,true,4281073.072,2025470.0
+2022,090111,Coffee,626,Timor-Leste,TLS,false,3052.23,701.6
+2022,090111,Coffee,634,Qatar,QAT,false,32940.0,3180.0
+2022,090111,Coffee,642,Romania,ROU,true,648680.0,340000.0
+2022,090111,Coffee,643,Russian Federation,RUS,false,44167429.44,22694200.0
+2022,090111,Coffee,682,Saudi Arabia,SAU,false,3816036.96,788050.07
+2022,090111,Coffee,688,Serbia,SRB,false,91488.17,39000.0
+2022,090111,Coffee,699,India,IND,false,71653363.584,43596850.0
+2022,090111,Coffee,702,Singapore,SGP,false,20744948.169,6571637.052
+2022,090111,Coffee,703,Slovakia,SVK,true,15600.0,2000.0
+2022,090111,Coffee,704,Viet Nam,VNM,false,17096094.64,9674270.0
+2022,090111,Coffee,705,Slovenia,SVN,true,39150.53,19200.0
+2022,090111,Coffee,706,Somalia,SOM,false,33516.0,19200.0
+2022,090111,Coffee,710,South Africa,ZAF,false,1240334.4,211201.0
+2022,090111,Coffee,724,Spain,ESP,true,34911156.966,17366000.0
+2022,090111,Coffee,752,Sweden,SWE,true,1175466.4,400800.0
+2022,090111,Coffee,757,Switzerland,CHE,false,7971.05,351.55
+2022,090111,Coffee,764,Thailand,THA,false,748272.467,259346.2
+2022,090111,Coffee,784,United Arab Emirates,ARE,false,9089868.71,3490600.35
+2022,090111,Coffee,792,Türkiye,TUR,false,1671344.278,794841.5
+2022,090111,Coffee,804,Ukraine,UKR,false,229728.2,54608.0
+2022,090111,Coffee,818,Egypt,EGY,false,81732313.639,37428360.0
+2022,090111,Coffee,826,United Kingdom,GBR,false,48259680.13,20778000.0
+2022,090111,Coffee,842,USA,USA,false,268554196.781,55810113.635
+2022,0904,Pepper,0,World,W00,false,150318760.637,30666178.654
+2022,0904,Pepper,36,Australia,AUS,false,43803.13,8047.28
+2022,0904,Pepper,50,Bangladesh,BGD,false,59398.86,62475.0
+2022,0904,Pepper,56,Belgium,BEL,true,25928.214,4501.5
+2022,0904,Pepper,104,Myanmar,MMR,false,3150.0,2100.0
+2022,0904,Pepper,116,Cambodia,KHM,false,5400.0,276.0
+2022,0904,Pepper,124,Canada,CAN,false,4755.09,501.96
+2022,0904,Pepper,156,China,CHN,false,21248205.382,4785728.2
+2022,0904,Pepper,214,Dominican Rep.,DOM,false,50200.0,14000.0
+2022,0904,Pepper,231,Ethiopia,ETH,false,30960.13,5125.0
+2022,0904,Pepper,251,France,FRA,true,5685802.099,1475375.7
+2022,0904,Pepper,262,Djibouti,DJI,false,164259.3,27850.0
+2022,0904,Pepper,276,Germany,DEU,true,5922343.738,894129.0
+2022,0904,Pepper,300,Greece,GRC,true,234268.41,50000.0
+2022,0904,Pepper,344,"China, Hong Kong SAR",HKG,false,600845.395,98897.7
+2022,0904,Pepper,348,Hungary,HUN,true,272595.0,46375.0
+2022,0904,Pepper,364,Iran,IRN,false,71055.0,15370.0
+2022,0904,Pepper,376,Israel,ISR,false,22167.34,3600.0
+2022,0904,Pepper,380,Italy,ITA,true,237410.2,24055.0
+2022,0904,Pepper,388,Jamaica,JAM,false,155700.0,25000.0
+2022,0904,Pepper,392,Japan,JPN,false,12488366.031,1842668.1
+2022,0904,Pepper,398,Kazakhstan,KAZ,false,1500.0,100.0
+2022,0904,Pepper,400,Jordan,JOR,false,6000.0,1000.0
+2022,0904,Pepper,410,Rep. of Korea,KOR,false,1346924.626,311502.0
+2022,0904,Pepper,422,Lebanon,LBN,false,8000.0,2000.0
+2022,0904,Pepper,458,Malaysia,MYS,false,3624637.439,521308.19
+2022,0904,Pepper,480,Mauritius,MUS,false,6555.5,1130.0
+2022,0904,Pepper,484,Mexico,MEX,false,22820.0,4000.0
+2022,0904,Pepper,490,"Other Asia, nes",S19,false,6934197.128,1192264.528
+2022,0904,Pepper,504,Morocco,MAR,false,56271.04,7500.0
+2022,0904,Pepper,524,Nepal,NPL,false,531066.91,100100.0
+2022,0904,Pepper,528,Netherlands,NLD,true,5021378.75,742900.856
+2022,0904,Pepper,554,New Zealand,NZL,false,98.642,22.736
+2022,0904,Pepper,566,Nigeria,NGA,false,1046658.75,245250.0
+2022,0904,Pepper,586,Pakistan,PAK,false,566763.58,207180.0
+2022,0904,Pepper,598,Papua New Guinea,PNG,false,125.0,27.6
+2022,0904,Pepper,608,Philippines,PHL,false,227798.657,35488.924
+2022,0904,Pepper,616,Poland,POL,true,656250.0,150000.0
+2022,0904,Pepper,626,Timor-Leste,TLS,false,79366.194,87224.16
+2022,0904,Pepper,643,Russian Federation,RUS,false,249275.63,62426.5
+2022,0904,Pepper,682,Saudi Arabia,SAU,false,814803.65,171843.79
+2022,0904,Pepper,699,India,IND,false,17664076.89,3833830.98
+2022,0904,Pepper,702,Singapore,SGP,false,3614177.042,832184.46
+2022,0904,Pepper,704,Viet Nam,VNM,false,28649021.13,5735042.0
+2022,0904,Pepper,710,South Africa,ZAF,false,7500.0,1000.0
+2022,0904,Pepper,724,Spain,ESP,true,10696.84,3314.4
+2022,0904,Pepper,729,Sudan,SDN,false,176820.0,30000.0
+2022,0904,Pepper,757,Switzerland,CHE,false,1816.247,51.06
+2022,0904,Pepper,764,Thailand,THA,false,4866621.71,952100.0
+2022,0904,Pepper,784,United Arab Emirates,ARE,false,856188.04,191061.43
+2022,0904,Pepper,792,Türkiye,TUR,false,61573.68,54000.0
+2022,0904,Pepper,818,Egypt,EGY,false,2830.0,400.0
+2022,0904,Pepper,826,United Kingdom,GBR,false,932389.27,153183.0
+2022,0904,Pepper,842,USA,USA,false,24947944.973,5650666.6
+2022,0905,Vanilla,0,World,W00,false,22953630.119,230173.595
+2022,0905,Vanilla,36,Australia,AUS,false,220861.406,5500.09
+2022,0905,Vanilla,48,Bahrain,BHR,false,1611.64,9.0
+2022,0905,Vanilla,56,Belgium,BEL,true,12622.486,87.21
+2022,0905,Vanilla,76,Brazil,BRA,false,6900.0,30.0
+2022,0905,Vanilla,124,Canada,CAN,false,574565.0,3732.0
+2022,0905,Vanilla,156,China,CHN,false,377391.545,7452.75
+2022,0905,Vanilla,203,Czechia,CZE,true,23289.272,149.0
+2022,0905,Vanilla,208,Denmark,DNK,true,103050.0,580.0
+2022,0905,Vanilla,251,France,FRA,true,423064.082,2611.85
+2022,0905,Vanilla,276,Germany,DEU,true,1978519.019,18501.38
+2022,0905,Vanilla,344,"China, Hong Kong SAR",HKG,false,71225.5,460.7
+2022,0905,Vanilla,348,Hungary,HUN,true,3894.0,24.0
+2022,0905,Vanilla,372,Ireland,IRL,true,2927.0,19.0
+2022,0905,Vanilla,376,Israel,ISR,false,28455.0,180.1
+2022,0905,Vanilla,380,Italy,ITA,true,1031.051,5.3
+2022,0905,Vanilla,392,Japan,JPN,false,121318.0,425.0
+2022,0905,Vanilla,410,Rep. of Korea,KOR,false,566490.0,3941.34
+2022,0905,Vanilla,428,Latvia,LVA,true,210000.0,1500.0
+2022,0905,Vanilla,458,Malaysia,MYS,false,7969.97,82.68
+2022,0905,Vanilla,462,Maldives,MDV,false,1950.0,13.0
+2022,0905,Vanilla,490,"Other Asia, nes",S19,false,28617.5,245.05
+2022,0905,Vanilla,498,Rep. of Moldova,MDA,false,2000.0,25.0
+2022,0905,Vanilla,528,Netherlands,NLD,true,1729431.2,16227.0
+2022,0905,Vanilla,540,New Caledonia,NCL,false,11840.0,106.0
+2022,0905,Vanilla,554,New Zealand,NZL,false,16197.75,100.0
+2022,0905,Vanilla,604,Peru,PER,false,102040.0,820.0
+2022,0905,Vanilla,608,Philippines,PHL,false,930.812,5.995
+2022,0905,Vanilla,616,Poland,POL,true,310185.1,2235.0
+2022,0905,Vanilla,626,Timor-Leste,TLS,false,696.0,48.2
+2022,0905,Vanilla,643,Russian Federation,RUS,false,54115.0,630.6
+2022,0905,Vanilla,682,Saudi Arabia,SAU,false,14.37,10.0
+2022,0905,Vanilla,702,Singapore,SGP,false,604067.353,12503.7
+2022,0905,Vanilla,704,Viet Nam,VNM,false,235.0,2.0
+2022,0905,Vanilla,724,Spain,ESP,true,258564.077,1199.95
+2022,0905,Vanilla,757,Switzerland,CHE,false,36734.827,193.34
+2022,0905,Vanilla,764,Thailand,THA,false,25029.275,162.0
+2022,0905,Vanilla,784,United Arab Emirates,ARE,false,1860.0,10.5
+2022,0905,Vanilla,792,Türkiye,TUR,false,109750.0,700.0
+2022,0905,Vanilla,826,United Kingdom,GBR,false,19727.6,106.0
+2022,0905,Vanilla,842,USA,USA,false,14904459.284,149538.86
+2022,0906,Cinnamon,0,World,W00,false,130799255.904,26036006.909
+2022,0906,Cinnamon,12,Algeria,DZA,false,256100.0,45000.0
+2022,0906,Cinnamon,36,Australia,AUS,false,1359685.586,296533.6
+2022,0906,Cinnamon,56,Belgium,BEL,true,353318.927,87535.0
+2022,0906,Cinnamon,76,Brazil,BRA,false,2092653.75,439660.0
+2022,0906,Cinnamon,124,Canada,CAN,false,1248172.25,247624.8
+2022,0906,Cinnamon,156,China,CHN,false,1162483.538,245073.1
+2022,0906,Cinnamon,170,Colombia,COL,false,4800.0,2000.0
+2022,0906,Cinnamon,188,Costa Rica,CRI,false,111932.6,22240.0
+2022,0906,Cinnamon,191,Croatia,HRV,true,147975.0,46000.0
+2022,0906,Cinnamon,196,Cyprus,CYP,true,48400.0,12000.0
+2022,0906,Cinnamon,214,Dominican Rep.,DOM,false,1015304.93,205150.0
+2022,0906,Cinnamon,233,Estonia,EST,true,1228837.5,177500.0
+2022,0906,Cinnamon,246,Finland,FIN,true,493295.0,125000.0
+2022,0906,Cinnamon,251,France,FRA,true,4163751.683,743273.1
+2022,0906,Cinnamon,276,Germany,DEU,true,3334282.236,620836.0
+2022,0906,Cinnamon,300,Greece,GRC,true,517987.0,88800.0
+2022,0906,Cinnamon,328,Guyana,GUY,false,380284.0,61000.0
+2022,0906,Cinnamon,344,"China, Hong Kong SAR",HKG,false,13508.571,2240.0
+2022,0906,Cinnamon,348,Hungary,HUN,true,27225.0,4500.0
+2022,0906,Cinnamon,376,Israel,ISR,false,291418.86,52000.0
+2022,0906,Cinnamon,380,Italy,ITA,true,254443.78,38012.5
+2022,0906,Cinnamon,392,Japan,JPN,false,61224.5,11091.68
+2022,0906,Cinnamon,398,Kazakhstan,KAZ,false,38630.0,15000.0
+2022,0906,Cinnamon,410,Rep. of Korea,KOR,false,13459.0,1950.48
+2022,0906,Cinnamon,414,Kuwait,KWT,false,66550.0,11000.0
+2022,0906,Cinnamon,428,Latvia,LVA,true,100493.31,20000.0
+2022,0906,Cinnamon,458,Malaysia,MYS,false,3557658.104,777707.37
+2022,0906,Cinnamon,480,Mauritius,MUS,false,4764.0,560.0
+2022,0906,Cinnamon,490,"Other Asia, nes",S19,false,3683.78,7093.75
+2022,0906,Cinnamon,504,Morocco,MAR,false,57462.0,7496.88
+2022,0906,Cinnamon,528,Netherlands,NLD,true,12284311.104,2488580.073
+2022,0906,Cinnamon,579,Norway,NOR,false,200261.0,36000.0
+2022,0906,Cinnamon,591,Panama,PAN,false,66243.82,12520.0
+2022,0906,Cinnamon,600,Paraguay,PRY,false,67375.0,11000.0
+2022,0906,Cinnamon,608,Philippines,PHL,false,307793.0,44707.95
+2022,0906,Cinnamon,616,Poland,POL,true,898098.75,151850.0
+2022,0906,Cinnamon,620,Portugal,PRT,true,1437090.0,226525.0
+2022,0906,Cinnamon,626,Timor-Leste,TLS,false,250.675,60.0
+2022,0906,Cinnamon,642,Romania,ROU,true,47900.0,20000.0
+2022,0906,Cinnamon,643,Russian Federation,RUS,false,1341693.54,287363.0
+2022,0906,Cinnamon,682,Saudi Arabia,SAU,false,12000.0,2400.0
+2022,0906,Cinnamon,699,India,IND,false,4732529.46,868005.15
+2022,0906,Cinnamon,702,Singapore,SGP,false,408614.677,72701.226
+2022,0906,Cinnamon,703,Slovakia,SVK,true,48250.0,3500.0
+2022,0906,Cinnamon,704,Viet Nam,VNM,false,6925817.24,1703100.8
+2022,0906,Cinnamon,710,South Africa,ZAF,false,12375.0,5500.0
+2022,0906,Cinnamon,724,Spain,ESP,true,119377.545,34425.0
+2022,0906,Cinnamon,740,Suriname,SUR,false,4292.5,2730.0
+2022,0906,Cinnamon,752,Sweden,SWE,true,1888471.67,299510.0
+2022,0906,Cinnamon,757,Switzerland,CHE,false,311.483,7.76
+2022,0906,Cinnamon,764,Thailand,THA,false,5415937.54,897802.16
+2022,0906,Cinnamon,784,United Arab Emirates,ARE,false,92911.45,46621.04
+2022,0906,Cinnamon,788,Tunisia,TUN,false,61300.0,10000.0
+2022,0906,Cinnamon,792,Türkiye,TUR,false,1421642.67,191640.0
+2022,0906,Cinnamon,804,Ukraine,UKR,false,75580.0,14000.0
+2022,0906,Cinnamon,818,Egypt,EGY,false,33600.0,8000.0
+2022,0906,Cinnamon,826,United Kingdom,GBR,false,951045.791,184599.0
+2022,0906,Cinnamon,842,USA,USA,false,69510247.084,13992980.49
+2022,0906,Cinnamon,858,Uruguay,URY,false,24150.0,6000.0
+2022,0907,Cloves,0,World,W00,false,56623147.37,9456290.943
+2022,0907,Cloves,4,Afghanistan,AFG,false,174603.91,25000.0
+2022,0907,Cloves,32,Argentina,ARG,false,96507.876,39020.0
+2022,0907,Cloves,36,Australia,AUS,false,326336.64,51619.32
+2022,0907,Cloves,48,Bahrain,BHR,false,210630.0,25025.0
+2022,0907,Cloves,50,Bangladesh,BGD,false,1950782.42,359810.0
+2022,0907,Cloves,56,Belgium,BEL,true,15000.0,2000.0
+2022,0907,Cloves,76,Brazil,BRA,false,424417.2,84660.0
+2022,0907,Cloves,104,Myanmar,MMR,false,539163.01,76140.0
+2022,0907,Cloves,124,Canada,CAN,false,411005.9,77463.1
+2022,0907,Cloves,152,Chile,CHL,false,111250.0,22000.0
+2022,0907,Cloves,156,China,CHN,false,3345525.356,1579412.6
+2022,0907,Cloves,170,Colombia,COL,false,26100.0,3000.0
+2022,0907,Cloves,188,Costa Rica,CRI,false,9500.0,1000.0
+2022,0907,Cloves,214,Dominican Rep.,DOM,false,321350.0,38000.0
+2022,0907,Cloves,218,Ecuador,ECU,false,101400.0,12000.0
+2022,0907,Cloves,233,Estonia,EST,true,221800.0,20000.0
+2022,0907,Cloves,251,France,FRA,true,1331112.775,105591.8
+2022,0907,Cloves,262,Djibouti,DJI,false,29176.357,38020.0
+2022,0907,Cloves,268,Georgia,GEO,false,104411.0,10520.0
+2022,0907,Cloves,276,Germany,DEU,true,69887.122,28501.17
+2022,0907,Cloves,288,Ghana,GHA,false,95750.0,12000.0
+2022,0907,Cloves,300,Greece,GRC,true,4000.0,2000.0
+2022,0907,Cloves,332,Haiti,HTI,false,932107.9,108946.0
+2022,0907,Cloves,344,"China, Hong Kong SAR",HKG,false,93825.705,12050.8
+2022,0907,Cloves,348,Hungary,HUN,true,13680.0,2200.0
+2022,0907,Cloves,364,Iran,IRN,false,395108.4,65653.0
+2022,0907,Cloves,368,Iraq,IRQ,false,24663.75,20010.0
+2022,0907,Cloves,376,Israel,ISR,false,106069.19,46175.0
+2022,0907,Cloves,380,Italy,ITA,true,212599.392,26205.3
+2022,0907,Cloves,392,Japan,JPN,false,205059.6,49748.15
+2022,0907,Cloves,398,Kazakhstan,KAZ,false,132444.918,14500.0
+2022,0907,Cloves,400,Jordan,JOR,false,404935.63,205240.0
+2022,0907,Cloves,410,Rep. of Korea,KOR,false,371674.494,39898.0
+2022,0907,Cloves,414,Kuwait,KWT,false,563721.2,62700.0
+2022,0907,Cloves,422,Lebanon,LBN,false,39600.0,5000.0
+2022,0907,Cloves,434,Libya,LBY,false,39572.0,7000.0
+2022,0907,Cloves,458,Malaysia,MYS,false,1112370.361,157640.5
+2022,0907,Cloves,480,Mauritius,MUS,false,2392.5,250.0
+2022,0907,Cloves,484,Mexico,MEX,false,476954.45,83665.0
+2022,0907,Cloves,490,"Other Asia, nes",S19,false,217499.271,49236.0
+2022,0907,Cloves,504,Morocco,MAR,false,331423.87,53940.0
+2022,0907,Cloves,512,Oman,OMN,false,150700.0,20000.0
+2022,0907,Cloves,524,Nepal,NPL,false,29425.04,17805.0
+2022,0907,Cloves,528,Netherlands,NLD,true,460056.214,94653.933
+2022,0907,Cloves,554,New Zealand,NZL,false,4050.0,450.0
+2022,0907,Cloves,566,Nigeria,NGA,false,241264.0,29000.0
+2022,0907,Cloves,586,Pakistan,PAK,false,3712900.63,623450.0
+2022,0907,Cloves,604,Peru,PER,false,1599010.0,187000.0
+2022,0907,Cloves,608,Philippines,PHL,false,14777.5,1425.0
+2022,0907,Cloves,616,Poland,POL,true,3680.0,2300.0
+2022,0907,Cloves,634,Qatar,QAT,false,158860.0,23000.0
+2022,0907,Cloves,642,Romania,ROU,true,18950.0,3000.0
+2022,0907,Cloves,643,Russian Federation,RUS,false,798292.9,94005.0
+2022,0907,Cloves,682,Saudi Arabia,SAU,false,14862906.21,1713220.0
+2022,0907,Cloves,699,India,IND,false,3536661.97,735972.0
+2022,0907,Cloves,702,Singapore,SGP,false,1694966.709,282459.92
+2022,0907,Cloves,703,Slovakia,SVK,true,116642.86,11000.0
+2022,0907,Cloves,704,Viet Nam,VNM,false,547731.25,142080.0
+2022,0907,Cloves,710,South Africa,ZAF,false,43633.35,27950.0
+2022,0907,Cloves,724,Spain,ESP,true,212391.67,4700.0
+2022,0907,Cloves,729,Sudan,SDN,false,117600.0,24500.0
+2022,0907,Cloves,760,Syria,SYR,false,55563.0,51970.0
+2022,0907,Cloves,764,Thailand,THA,false,419241.43,52505.0
+2022,0907,Cloves,784,United Arab Emirates,ARE,false,6487822.56,878611.75
+2022,0907,Cloves,788,Tunisia,TUN,false,31500.0,21000.0
+2022,0907,Cloves,792,Türkiye,TUR,false,426805.59,88350.0
+2022,0907,Cloves,818,Egypt,EGY,false,468618.73,134905.0
+2022,0907,Cloves,826,United Kingdom,GBR,false,352898.48,40660.0
+2022,0907,Cloves,842,USA,USA,false,4340500.08,514277.6
+2022,0907,Cloves,858,Uruguay,URY,false,23450.0,2500.0
+2022,0907,Cloves,887,Yemen,YEM,false,96835.0,10700.0
+2022,0908,"Nutmeg, mace, cardamom",0,World,W00,false,255098745.862,39054747.939
+2022,0908,"Nutmeg, mace, cardamom",4,Afghanistan,AFG,false,35793.75,2250.0
+2022,0908,"Nutmeg, mace, cardamom",32,Argentina,ARG,false,1205326.874,185981.0
+2022,0908,"Nutmeg, mace, cardamom",36,Australia,AUS,false,544484.818,120497.0
+2022,0908,"Nutmeg, mace, cardamom",48,Bahrain,BHR,false,84186.0,16100.0
+2022,0908,"Nutmeg, mace, cardamom",50,Bangladesh,BGD,false,2522779.99,183950.0
+2022,0908,"Nutmeg, mace, cardamom",56,Belgium,BEL,true,1408748.448,102754.0
+2022,0908,"Nutmeg, mace, cardamom",76,Brazil,BRA,false,2721877.41,373850.0
+2022,0908,"Nutmeg, mace, cardamom",100,Bulgaria,BGR,true,50000.0,5000.0
+2022,0908,"Nutmeg, mace, cardamom",104,Myanmar,MMR,false,427474.0,73630.0
+2022,0908,"Nutmeg, mace, cardamom",124,Canada,CAN,false,598868.01,69127.92
+2022,0908,"Nutmeg, mace, cardamom",152,Chile,CHL,false,80250.0,15000.0
+2022,0908,"Nutmeg, mace, cardamom",156,China,CHN,false,99563697.779,23578162.3
+2022,0908,"Nutmeg, mace, cardamom",170,Colombia,COL,false,117740.0,16000.0
+2022,0908,"Nutmeg, mace, cardamom",191,Croatia,HRV,true,4387.5,750.0
+2022,0908,"Nutmeg, mace, cardamom",214,Dominican Rep.,DOM,false,444810.0,56000.0
+2022,0908,"Nutmeg, mace, cardamom",233,Estonia,EST,true,425350.0,33500.0
+2022,0908,"Nutmeg, mace, cardamom",251,France,FRA,true,2082564.718,181116.3
+2022,0908,"Nutmeg, mace, cardamom",262,Djibouti,DJI,false,298534.418,86740.0
+2022,0908,"Nutmeg, mace, cardamom",276,Germany,DEU,true,13552438.078,1062820.0
+2022,0908,"Nutmeg, mace, cardamom",288,Ghana,GHA,false,46500.0,15500.0
+2022,0908,"Nutmeg, mace, cardamom",300,Greece,GRC,true,37600.0,4000.0
+2022,0908,"Nutmeg, mace, cardamom",344,"China, Hong Kong SAR",HKG,false,362553.524,60368.6
+2022,0908,"Nutmeg, mace, cardamom",364,Iran,IRN,false,717736.67,120947.3
+2022,0908,"Nutmeg, mace, cardamom",368,Iraq,IRQ,false,38578.0,9000.0
+2022,0908,"Nutmeg, mace, cardamom",376,Israel,ISR,false,393812.03,39850.0
+2022,0908,"Nutmeg, mace, cardamom",380,Italy,ITA,true,6270413.68,727280.0
+2022,0908,"Nutmeg, mace, cardamom",388,Jamaica,JAM,false,213400.0,30000.0
+2022,0908,"Nutmeg, mace, cardamom",392,Japan,JPN,false,10111567.16,745757.5
+2022,0908,"Nutmeg, mace, cardamom",398,Kazakhstan,KAZ,false,69245.178,10100.0
+2022,0908,"Nutmeg, mace, cardamom",400,Jordan,JOR,false,264675.15,55790.0
+2022,0908,"Nutmeg, mace, cardamom",410,Rep. of Korea,KOR,false,1515024.69,121304.8
+2022,0908,"Nutmeg, mace, cardamom",422,Lebanon,LBN,false,27600.0,5000.0
+2022,0908,"Nutmeg, mace, cardamom",428,Latvia,LVA,true,280111.2,60725.0
+2022,0908,"Nutmeg, mace, cardamom",434,Libya,LBY,false,31425.0,3000.0
+2022,0908,"Nutmeg, mace, cardamom",458,Malaysia,MYS,false,977819.557,158616.15
+2022,0908,"Nutmeg, mace, cardamom",480,Mauritius,MUS,false,7535.5,212.28
+2022,0908,"Nutmeg, mace, cardamom",484,Mexico,MEX,false,443850.0,57000.0
+2022,0908,"Nutmeg, mace, cardamom",490,"Other Asia, nes",S19,false,328068.074,43476.0
+2022,0908,"Nutmeg, mace, cardamom",504,Morocco,MAR,false,1701664.37,147690.0
+2022,0908,"Nutmeg, mace, cardamom",524,Nepal,NPL,false,201082.555,15630.0
+2022,0908,"Nutmeg, mace, cardamom",528,Netherlands,NLD,true,16820717.77,1508883.166
+2022,0908,"Nutmeg, mace, cardamom",566,Nigeria,NGA,false,254696.7,55209.0
+2022,0908,"Nutmeg, mace, cardamom",586,Pakistan,PAK,false,4388253.64,707005.9
+2022,0908,"Nutmeg, mace, cardamom",604,Peru,PER,false,144032.5,15000.0
+2022,0908,"Nutmeg, mace, cardamom",608,Philippines,PHL,false,480521.1,64565.113
+2022,0908,"Nutmeg, mace, cardamom",626,Timor-Leste,TLS,false,4166.437,1670.0
+2022,0908,"Nutmeg, mace, cardamom",634,Qatar,QAT,false,82372.0,9575.0
+2022,0908,"Nutmeg, mace, cardamom",642,Romania,ROU,true,220292.5,28300.0
+2022,0908,"Nutmeg, mace, cardamom",643,Russian Federation,RUS,false,627795.006,95500.0
+2022,0908,"Nutmeg, mace, cardamom",699,India,IND,false,34746398.41,2421276.75
+2022,0908,"Nutmeg, mace, cardamom",702,Singapore,SGP,false,727044.921,96611.17
+2022,0908,"Nutmeg, mace, cardamom",703,Slovakia,SVK,true,109357.14,10000.0
+2022,0908,"Nutmeg, mace, cardamom",704,Viet Nam,VNM,false,23129082.209,2887631.49
+2022,0908,"Nutmeg, mace, cardamom",710,South Africa,ZAF,false,62500.0,5000.0
+2022,0908,"Nutmeg, mace, cardamom",724,Spain,ESP,true,2383957.975,226620.0
+2022,0908,"Nutmeg, mace, cardamom",757,Switzerland,CHE,false,264.825,5.4
+2022,0908,"Nutmeg, mace, cardamom",760,Syria,SYR,false,53393.0,9000.0
+2022,0908,"Nutmeg, mace, cardamom",764,Thailand,THA,false,2063313.772,229898.0
+2022,0908,"Nutmeg, mace, cardamom",784,United Arab Emirates,ARE,false,2277390.72,324735.1
+2022,0908,"Nutmeg, mace, cardamom",792,Türkiye,TUR,false,652781.34,70100.0
+2022,0908,"Nutmeg, mace, cardamom",804,Ukraine,UKR,false,70500.0,10000.0
+2022,0908,"Nutmeg, mace, cardamom",818,Egypt,EGY,false,1313409.3,187325.0
+2022,0908,"Nutmeg, mace, cardamom",826,United Kingdom,GBR,false,3020554.4,304855.0
+2022,0908,"Nutmeg, mace, cardamom",842,USA,USA,false,11145593.566,1171655.7
+2022,0908,"Nutmeg, mace, cardamom",858,Uruguay,URY,false,59550.0,9500.0
+2022,0908,"Nutmeg, mace, cardamom",887,Yemen,YEM,false,51232.5,10350.0
+2022,0910,"Ginger, turmeric, other spices",0,World,W00,false,18868887.766,18748714.756
+2022,0910,"Ginger, turmeric, other spices",32,Argentina,ARG,false,207100.0,75000.0
+2022,0910,"Ginger, turmeric, other spices",36,Australia,AUS,false,291478.25,57167.2
+2022,0910,"Ginger, turmeric, other spices",48,Bahrain,BHR,false,949.88,192.5
+2022,0910,"Ginger, turmeric, other spices",50,Bangladesh,BGD,false,1158200.5,2104274.0
+2022,0910,"Ginger, turmeric, other spices",56,Belgium,BEL,true,38.058,3.0
+2022,0910,"Ginger, turmeric, other spices",76,Brazil,BRA,false,182039.25,167190.0
+2022,0910,"Ginger, turmeric, other spices",96,Brunei Darussalam,BRN,false,28362.46,1945.92
+2022,0910,"Ginger, turmeric, other spices",124,Canada,CAN,false,23042.87,5739.6
+2022,0910,"Ginger, turmeric, other spices",156,China,CHN,false,461380.374,309318.6
+2022,0910,"Ginger, turmeric, other spices",203,Czechia,CZE,true,1225.0,245.0
+2022,0910,"Ginger, turmeric, other spices",246,Finland,FIN,true,2500.0,1000.0
+2022,0910,"Ginger, turmeric, other spices",251,France,FRA,true,148889.241,45879.85
+2022,0910,"Ginger, turmeric, other spices",276,Germany,DEU,true,507983.18,110143.8
+2022,0910,"Ginger, turmeric, other spices",344,"China, Hong Kong SAR",HKG,false,135740.576,21552.2
+2022,0910,"Ginger, turmeric, other spices",364,Iran,IRN,false,360390.45,267675.0
+2022,0910,"Ginger, turmeric, other spices",368,Iraq,IRQ,false,124940.45,99275.0
+2022,0910,"Ginger, turmeric, other spices",380,Italy,ITA,true,416.0,100.0
+2022,0910,"Ginger, turmeric, other spices",392,Japan,JPN,false,880929.651,111863.39
+2022,0910,"Ginger, turmeric, other spices",400,Jordan,JOR,false,6084.15,6010.0
+2022,0910,"Ginger, turmeric, other spices",410,Rep. of Korea,KOR,false,262604.137,138692.5
+2022,0910,"Ginger, turmeric, other spices",414,Kuwait,KWT,false,18774.27,4200.0
+2022,0910,"Ginger, turmeric, other spices",417,Kyrgyzstan,KGZ,false,16336.53,3526.0
+2022,0910,"Ginger, turmeric, other spices",458,Malaysia,MYS,false,2212735.558,4497969.995
+2022,0910,"Ginger, turmeric, other spices",462,Maldives,MDV,false,2065.24,111.6
+2022,0910,"Ginger, turmeric, other spices",480,Mauritius,MUS,false,2842.5,870.0
+2022,0910,"Ginger, turmeric, other spices",490,"Other Asia, nes",S19,false,332163.153,396383.414
+2022,0910,"Ginger, turmeric, other spices",504,Morocco,MAR,false,1570.0,1000.0
+2022,0910,"Ginger, turmeric, other spices",528,Netherlands,NLD,true,235490.164,70066.65
+2022,0910,"Ginger, turmeric, other spices",554,New Zealand,NZL,false,10756.125,1524.0
+2022,0910,"Ginger, turmeric, other spices",579,Norway,NOR,false,19752.88,1221.12
+2022,0910,"Ginger, turmeric, other spices",586,Pakistan,PAK,false,411459.945,1010528.0
+2022,0910,"Ginger, turmeric, other spices",598,Papua New Guinea,PNG,false,79.425,30.0
+2022,0910,"Ginger, turmeric, other spices",608,Philippines,PHL,false,42232.275,9212.963
+2022,0910,"Ginger, turmeric, other spices",616,Poland,POL,true,53276.831,22514.0
+2022,0910,"Ginger, turmeric, other spices",626,Timor-Leste,TLS,false,3426.922,1251.55
+2022,0910,"Ginger, turmeric, other spices",634,Qatar,QAT,false,11256.77,2386.5
+2022,0910,"Ginger, turmeric, other spices",642,Romania,ROU,true,49.647,17.0
+2022,0910,"Ginger, turmeric, other spices",643,Russian Federation,RUS,false,12163.954,4430.12
+2022,0910,"Ginger, turmeric, other spices",682,Saudi Arabia,SAU,false,207442.46,73521.29
+2022,0910,"Ginger, turmeric, other spices",688,Serbia,SRB,false,25202.9,2618.3
+2022,0910,"Ginger, turmeric, other spices",699,India,IND,false,8612561.114,8168454.5
+2022,0910,"Ginger, turmeric, other spices",702,Singapore,SGP,false,656162.263,245719.28
+2022,0910,"Ginger, turmeric, other spices",704,Viet Nam,VNM,false,74667.98,59103.09
+2022,0910,"Ginger, turmeric, other spices",724,Spain,ESP,true,27053.94,19120.0
+2022,0910,"Ginger, turmeric, other spices",740,Suriname,SUR,false,9375.0,575.0
+2022,0910,"Ginger, turmeric, other spices",752,Sweden,SWE,true,12179.48,822.0
+2022,0910,"Ginger, turmeric, other spices",764,Thailand,THA,false,52062.913,87018.16
+2022,0910,"Ginger, turmeric, other spices",784,United Arab Emirates,ARE,false,190397.57,137841.01
+2022,0910,"Ginger, turmeric, other spices",792,Türkiye,TUR,false,52470.65,36650.0
+2022,0910,"Ginger, turmeric, other spices",818,Egypt,EGY,false,231712.43,196485.0
+2022,0910,"Ginger, turmeric, other spices",826,United Kingdom,GBR,false,283159.883,103720.724
+2022,0910,"Ginger, turmeric, other spices",842,USA,USA,false,263712.517,66555.93
+2022,1801,Cocoa beans,0,World,W00,false,63542403.198,24501971.045
+2022,1801,Cocoa beans,36,Australia,AUS,false,11785.0,2500.0
+2022,1801,Cocoa beans,56,Belgium,BEL,true,2.0,5.0
+2022,1801,Cocoa beans,124,Canada,CAN,false,98.98,4.5
+2022,1801,Cocoa beans,156,China,CHN,false,51153.8,12110.1
+2022,1801,Cocoa beans,251,France,FRA,true,52394.36,12682.0
+2022,1801,Cocoa beans,276,Germany,DEU,true,8701.83,806.0
+2022,1801,Cocoa beans,392,Japan,JPN,false,270720.735,55116.6
+2022,1801,Cocoa beans,458,Malaysia,MYS,false,60412547.198,23614833.0
+2022,1801,Cocoa beans,528,Netherlands,NLD,true,522263.89,149431.5
+2022,1801,Cocoa beans,554,New Zealand,NZL,false,337.5,25.0
+2022,1801,Cocoa beans,586,Pakistan,PAK,false,8.775,2.0
+2022,1801,Cocoa beans,608,Philippines,PHL,false,1221900.0,450000.0
+2022,1801,Cocoa beans,699,India,IND,false,28967.4,26334.0
+2022,1801,Cocoa beans,702,Singapore,SGP,false,6166.35,659.125
+2022,1801,Cocoa beans,704,Viet Nam,VNM,false,4.98,2.0
+2022,1801,Cocoa beans,757,Switzerland,CHE,false,6.3,4.4
+2022,1801,Cocoa beans,792,Türkiye,TUR,false,7029.16,1294.0
+2022,1801,Cocoa beans,826,United Kingdom,GBR,false,58.0,27.0
+2022,1801,Cocoa beans,842,USA,USA,false,948256.94,176134.82
+2023,090111,Coffee,0,World,W00,false,915793880.224,276242353.949
+2023,090111,Coffee,12,Algeria,DZA,false,13446607.8,5291360.0
+2023,090111,Coffee,36,Australia,AUS,false,7782483.314,1804734.27
+2023,090111,Coffee,51,Armenia,ARM,false,6136318.22,2102405.0
+2023,090111,Coffee,56,Belgium,BEL,true,19532241.92,3430880.0
+2023,090111,Coffee,96,Brunei Darussalam,BRN,false,19676.8,2668.8
+2023,090111,Coffee,100,Bulgaria,BGR,true,1210533.46,470734.68
+2023,090111,Coffee,116,Cambodia,KHM,false,131791.3,15610.26
+2023,090111,Coffee,124,Canada,CAN,false,19423459.664,2820301.73
+2023,090111,Coffee,132,Cabo Verde,CPV,false,92236.8,38400.0
+2023,090111,Coffee,156,China,CHN,false,32488242.895,9258614.7
+2023,090111,Coffee,178,Congo,COG,false,41746.7,2508.69
+2023,090111,Coffee,203,Czechia,CZE,true,91182.76,6444.72
+2023,090111,Coffee,208,Denmark,DNK,true,554398.289,70991.0
+2023,090111,Coffee,233,Estonia,EST,true,109613.76,37840.0
+2023,090111,Coffee,251,France,FRA,true,2485308.66,644597.8
+2023,090111,Coffee,258,French Polynesia,PYF,false,10.0,20.0
+2023,090111,Coffee,268,Georgia,GEO,false,29160104.64,11536420.0
+2023,090111,Coffee,276,Germany,DEU,true,32906638.249,9460439.56
+2023,090111,Coffee,296,Kiribati,KIR,false,46.049,27.0
+2023,090111,Coffee,300,Greece,GRC,true,3450516.12,1400400.0
+2023,090111,Coffee,320,Guatemala,GTM,false,1667902.01,799200.0
+2023,090111,Coffee,344,"China, Hong Kong SAR",HKG,false,2035943.776,650475.62
+2023,090111,Coffee,364,Iran,IRN,false,2493777.89,820740.0
+2023,090111,Coffee,372,Ireland,IRL,true,905550.38,134400.0
+2023,090111,Coffee,376,Israel,ISR,false,561463.01,153420.0
+2023,090111,Coffee,380,Italy,ITA,true,43801491.98,18122002.0
+2023,090111,Coffee,392,Japan,JPN,false,63029945.146,15316481.14
+2023,090111,Coffee,400,Jordan,JOR,false,961289.0,389700.0
+2023,090111,Coffee,410,Rep. of Korea,KOR,false,11096362.99,2159465.0
+2023,090111,Coffee,422,Lebanon,LBN,false,2070250.31,928500.0
+2023,090111,Coffee,428,Latvia,LVA,true,282458.89,26970.0
+2023,090111,Coffee,434,Libya,LBY,false,20130.0,8500.0
+2023,090111,Coffee,446,"China, Macao SAR",MAC,false,469424.4,159600.0
+2023,090111,Coffee,458,Malaysia,MYS,false,60536180.151,22677447.24
+2023,090111,Coffee,484,Mexico,MEX,false,2392139.24,1142800.0
+2023,090111,Coffee,490,"Other Asia, nes",S19,false,16870671.84,3961972.72
+2023,090111,Coffee,504,Morocco,MAR,false,17422162.08,6633200.0
+2023,090111,Coffee,512,Oman,OMN,false,1287.15,60.0
+2023,090111,Coffee,528,Netherlands,NLD,true,11972589.316,3795017.25
+2023,090111,Coffee,540,New Caledonia,NCL,false,16.0,1.34
+2023,090111,Coffee,554,New Zealand,NZL,false,1885208.32,284786.86
+2023,090111,Coffee,579,Norway,NOR,false,374478.0,60600.0
+2023,090111,Coffee,586,Pakistan,PAK,false,27876.0,9120.0
+2023,090111,Coffee,598,Papua New Guinea,PNG,false,119.13,41.439
+2023,090111,Coffee,608,Philippines,PHL,false,16248899.474,6385807.5
+2023,090111,Coffee,616,Poland,POL,true,1147207.56,510630.0
+2023,090111,Coffee,620,Portugal,PRT,true,6113160.94,2323800.0
+2023,090111,Coffee,626,Timor-Leste,TLS,false,137.0,97.7
+2023,090111,Coffee,634,Qatar,QAT,false,24882.988,3060.55
+2023,090111,Coffee,642,Romania,ROU,true,984654.965,372710.0
+2023,090111,Coffee,643,Russian Federation,RUS,false,17353827.63,7405800.0
+2023,090111,Coffee,682,Saudi Arabia,SAU,false,1546353.031,178180.015
+2023,090111,Coffee,699,India,IND,false,50232624.881,23811291.7
+2023,090111,Coffee,702,Singapore,SGP,false,18287256.018,5520704.25
+2023,090111,Coffee,703,Slovakia,SVK,true,25500.0,2714.0
+2023,090111,Coffee,704,Viet Nam,VNM,false,21591773.85,9765220.0
+2023,090111,Coffee,710,South Africa,ZAF,false,674962.37,96000.0
+2023,090111,Coffee,724,Spain,ESP,true,8618042.1,4288878.0
+2023,090111,Coffee,752,Sweden,SWE,true,96336.0,43200.0
+2023,090111,Coffee,757,Switzerland,CHE,false,81232.0,19660.0
+2023,090111,Coffee,764,Thailand,THA,false,27493433.926,9753465.8
+2023,090111,Coffee,784,United Arab Emirates,ARE,false,15591718.748,5032578.53
+2023,090111,Coffee,788,Tunisia,TUN,false,776924.98,306600.0
+2023,090111,Coffee,792,Türkiye,TUR,false,1930321.57,781005.0
+2023,090111,Coffee,804,Ukraine,UKR,false,142.0,63.0
+2023,090111,Coffee,818,Egypt,EGY,false,84530587.029,32047831.6
+2023,090111,Coffee,826,United Kingdom,GBR,false,17003827.32,4339044.0
+2023,090111,Coffee,842,USA,USA,false,215498019.435,36623877.325
+2023,090111,Coffee,887,Yemen,YEM,false,180.0,236.16
+2023,0904,Pepper,0,World,W00,false,117498096.113,24334112.59
+2023,0904,Pepper,36,Australia,AUS,false,67335.992,11680.887
+2023,0904,Pepper,50,Bangladesh,BGD,false,114978.6,45062.0
+2023,0904,Pepper,56,Belgium,BEL,true,9951.91,2000.0
+2023,0904,Pepper,96,Brunei Darussalam,BRN,false,11200.0,3015.0
+2023,0904,Pepper,116,Cambodia,KHM,false,10548.8,1068.68
+2023,0904,Pepper,124,Canada,CAN,false,494751.3,136239.6
+2023,0904,Pepper,156,China,CHN,false,16632812.365,4225200.8
+2023,0904,Pepper,214,Dominican Rep.,DOM,false,163747.0,36500.0
+2023,0904,Pepper,231,Ethiopia,ETH,false,60233.0,18110.0
+2023,0904,Pepper,246,Finland,FIN,true,93750.0,25000.0
+2023,0904,Pepper,251,France,FRA,true,4277171.566,832056.7
+2023,0904,Pepper,262,Djibouti,DJI,false,199623.64,41025.0
+2023,0904,Pepper,276,Germany,DEU,true,4238380.767,674135.0
+2023,0904,Pepper,300,Greece,GRC,true,152497.11,44500.0
+2023,0904,Pepper,344,"China, Hong Kong SAR",HKG,false,561098.948,101062.99
+2023,0904,Pepper,348,Hungary,HUN,true,239870.0,40900.0
+2023,0904,Pepper,376,Israel,ISR,false,11300.0,2000.0
+2023,0904,Pepper,380,Italy,ITA,true,155251.524,17950.0
+2023,0904,Pepper,392,Japan,JPN,false,10569472.09,1658983.44
+2023,0904,Pepper,400,Jordan,JOR,false,6000.0,1000.0
+2023,0904,Pepper,410,Rep. of Korea,KOR,false,89895.177,14329.83
+2023,0904,Pepper,428,Latvia,LVA,true,101380.0,25000.0
+2023,0904,Pepper,458,Malaysia,MYS,false,4102238.025,865144.5
+2023,0904,Pepper,480,Mauritius,MUS,false,12617.0,2245.0
+2023,0904,Pepper,484,Mexico,MEX,false,62326.93,11350.0
+2023,0904,Pepper,490,"Other Asia, nes",S19,false,6182947.342,1129910.472
+2023,0904,Pepper,504,Morocco,MAR,false,197777.35,37140.0
+2023,0904,Pepper,524,Nepal,NPL,false,1747991.077,314250.0
+2023,0904,Pepper,528,Netherlands,NLD,true,5009065.476,767479.79
+2023,0904,Pepper,554,New Zealand,NZL,false,623.774,23.5
+2023,0904,Pepper,566,Nigeria,NGA,false,24600.0,5000.0
+2023,0904,Pepper,586,Pakistan,PAK,false,726598.0,238581.0
+2023,0904,Pepper,598,Papua New Guinea,PNG,false,5874.87,613.7
+2023,0904,Pepper,608,Philippines,PHL,false,298065.0,60250.0
+2023,0904,Pepper,626,Timor-Leste,TLS,false,62389.063,51234.56
+2023,0904,Pepper,634,Qatar,QAT,false,900.0,100.0
+2023,0904,Pepper,643,Russian Federation,RUS,false,555540.086,154500.14
+2023,0904,Pepper,682,Saudi Arabia,SAU,false,16158.833,920.0
+2023,0904,Pepper,699,India,IND,false,17979942.43,3858533.39
+2023,0904,Pepper,702,Singapore,SGP,false,3652767.375,682220.441
+2023,0904,Pepper,704,Viet Nam,VNM,false,14637513.04,3433581.0
+2023,0904,Pepper,705,Slovenia,SVN,true,201500.0,49000.0
+2023,0904,Pepper,710,South Africa,ZAF,false,2879.7,510.0
+2023,0904,Pepper,724,Spain,ESP,true,83003.03,16500.0
+2023,0904,Pepper,757,Switzerland,CHE,false,163.638,13.0
+2023,0904,Pepper,764,Thailand,THA,false,4703593.08,885000.0
+2023,0904,Pepper,780,Trinidad and Tobago,TTO,false,2500.0,1000.0
+2023,0904,Pepper,784,United Arab Emirates,ARE,false,543848.41,109981.19
+2023,0904,Pepper,788,Tunisia,TUN,false,0.5,0.5
+2023,0904,Pepper,792,Türkiye,TUR,false,96206.0,100002.0
+2023,0904,Pepper,818,Egypt,EGY,false,53875.0,9725.0
+2023,0904,Pepper,826,United Kingdom,GBR,false,210415.7,32833.6
+2023,0904,Pepper,842,USA,USA,false,18062925.595,3559649.88
+2023,0905,Vanilla,0,World,W00,false,15157424.586,173003.651
+2023,0905,Vanilla,36,Australia,AUS,false,77561.83,1895.383
+2023,0905,Vanilla,48,Bahrain,BHR,false,4674.4,41.0
+2023,0905,Vanilla,50,Bangladesh,BGD,false,8400.0,50.0
+2023,0905,Vanilla,51,Armenia,ARM,false,9050.5,232.0
+2023,0905,Vanilla,76,Brazil,BRA,false,7293.6,38.0
+2023,0905,Vanilla,124,Canada,CAN,false,236700.0,3000.0
+2023,0905,Vanilla,156,China,CHN,false,189658.575,4578.6
+2023,0905,Vanilla,203,Czechia,CZE,true,9127.07,70.0
+2023,0905,Vanilla,208,Denmark,DNK,true,84780.201,503.2
+2023,0905,Vanilla,251,France,FRA,true,1466672.787,10628.535
+2023,0905,Vanilla,276,Germany,DEU,true,218457.44,1712.1
+2023,0905,Vanilla,348,Hungary,HUN,true,4255.0,23.15
+2023,0905,Vanilla,372,Ireland,IRL,true,2710.0,20.0
+2023,0905,Vanilla,376,Israel,ISR,false,30700.02,200.0
+2023,0905,Vanilla,380,Italy,ITA,true,17825.0,215.0
+2023,0905,Vanilla,392,Japan,JPN,false,81785.06,361.942
+2023,0905,Vanilla,410,Rep. of Korea,KOR,false,220960.091,1459.37
+2023,0905,Vanilla,428,Latvia,LVA,true,68500.0,498.0
+2023,0905,Vanilla,458,Malaysia,MYS,false,10864.6,100.55
+2023,0905,Vanilla,490,"Other Asia, nes",S19,false,3625.0,50.0
+2023,0905,Vanilla,528,Netherlands,NLD,true,962404.634,10122.3
+2023,0905,Vanilla,554,New Zealand,NZL,false,2425.0,15.0
+2023,0905,Vanilla,604,Peru,PER,false,204800.0,1600.0
+2023,0905,Vanilla,616,Poland,POL,true,464135.33,3980.0
+2023,0905,Vanilla,626,Timor-Leste,TLS,false,429.12,72.0
+2023,0905,Vanilla,634,Qatar,QAT,false,1.998,2.0
+2023,0905,Vanilla,643,Russian Federation,RUS,false,82858.869,1138.45
+2023,0905,Vanilla,682,Saudi Arabia,SAU,false,8913.25,184.066
+2023,0905,Vanilla,688,Serbia,SRB,false,1670.0,10.0
+2023,0905,Vanilla,702,Singapore,SGP,false,742161.637,14000.77
+2023,0905,Vanilla,724,Spain,ESP,true,33421.53,200.0
+2023,0905,Vanilla,757,Switzerland,CHE,false,18148.421,99.5
+2023,0905,Vanilla,764,Thailand,THA,false,35265.0,190.0
+2023,0905,Vanilla,784,United Arab Emirates,ARE,false,3172.165,621.49
+2023,0905,Vanilla,792,Türkiye,TUR,false,21700.0,361.0
+2023,0905,Vanilla,804,Ukraine,UKR,false,3435.0,47.0
+2023,0905,Vanilla,826,United Kingdom,GBR,false,33430.0,182.0
+2023,0905,Vanilla,842,USA,USA,false,9783551.458,114491.245
+2023,0905,Vanilla,860,Uzbekistan,UZB,false,1900.0,10.0
+2023,0906,Cinnamon,0,World,W00,false,99703821.348,23527402.8
+2023,0906,Cinnamon,12,Algeria,DZA,false,400650.0,75000.0
+2023,0906,Cinnamon,32,Argentina,ARG,false,11133.33,4000.0
+2023,0906,Cinnamon,36,Australia,AUS,false,1043217.285,224023.5
+2023,0906,Cinnamon,50,Bangladesh,BGD,false,2191.0,317.52
+2023,0906,Cinnamon,51,Armenia,ARM,false,13000.0,2000.0
+2023,0906,Cinnamon,56,Belgium,BEL,true,119265.24,24952.0
+2023,0906,Cinnamon,76,Brazil,BRA,false,3184384.03,831390.0
+2023,0906,Cinnamon,96,Brunei Darussalam,BRN,false,45.76,31.0
+2023,0906,Cinnamon,112,Belarus,BLR,false,64.0,20.0
+2023,0906,Cinnamon,124,Canada,CAN,false,929915.65,238550.0
+2023,0906,Cinnamon,152,Chile,CHL,false,14875.0,5000.0
+2023,0906,Cinnamon,156,China,CHN,false,1598316.855,361578.0
+2023,0906,Cinnamon,188,Costa Rica,CRI,false,41562.5,8000.0
+2023,0906,Cinnamon,191,Croatia,HRV,true,117795.0,60000.0
+2023,0906,Cinnamon,203,Czechia,CZE,true,39075.0,14500.0
+2023,0906,Cinnamon,204,Benin,BEN,false,9559.0,1738.0
+2023,0906,Cinnamon,208,Denmark,DNK,true,38300.0,12000.0
+2023,0906,Cinnamon,218,Ecuador,ECU,false,2760.0,600.0
+2023,0906,Cinnamon,233,Estonia,EST,true,752950.0,119500.0
+2023,0906,Cinnamon,246,Finland,FIN,true,260375.0,100000.0
+2023,0906,Cinnamon,251,France,FRA,true,3232326.466,729912.5
+2023,0906,Cinnamon,276,Germany,DEU,true,2277350.368,479035.0
+2023,0906,Cinnamon,300,Greece,GRC,true,572853.52,115590.0
+2023,0906,Cinnamon,344,"China, Hong Kong SAR",HKG,false,8994.56,2057.08
+2023,0906,Cinnamon,348,Hungary,HUN,true,10800.0,2400.0
+2023,0906,Cinnamon,364,Iran,IRN,false,328795.0,86500.0
+2023,0906,Cinnamon,376,Israel,ISR,false,290875.0,55000.0
+2023,0906,Cinnamon,380,Italy,ITA,true,250569.793,47550.0
+2023,0906,Cinnamon,392,Japan,JPN,false,63437.86,16041.48
+2023,0906,Cinnamon,398,Kazakhstan,KAZ,false,143925.0,51500.0
+2023,0906,Cinnamon,410,Rep. of Korea,KOR,false,13104.277,2079.4
+2023,0906,Cinnamon,414,Kuwait,KWT,false,67650.0,11000.0
+2023,0906,Cinnamon,422,Lebanon,LBN,false,38740.0,26000.0
+2023,0906,Cinnamon,428,Latvia,LVA,true,50650.0,14000.0
+2023,0906,Cinnamon,440,Lithuania,LTU,true,32687.5,12500.0
+2023,0906,Cinnamon,458,Malaysia,MYS,false,3770482.172,1036594.23
+2023,0906,Cinnamon,462,Maldives,MDV,false,89.76,8.0
+2023,0906,Cinnamon,480,Mauritius,MUS,false,24410.0,4600.0
+2023,0906,Cinnamon,484,Mexico,MEX,false,92480.0,17000.0
+2023,0906,Cinnamon,490,"Other Asia, nes",S19,false,20748.72,14066.41
+2023,0906,Cinnamon,504,Morocco,MAR,false,9988.0,997.92
+2023,0906,Cinnamon,528,Netherlands,NLD,true,5596010.162,1193812.2
+2023,0906,Cinnamon,554,New Zealand,NZL,false,20585.0,2300.0
+2023,0906,Cinnamon,566,Nigeria,NGA,false,9600.0,2000.0
+2023,0906,Cinnamon,579,Norway,NOR,false,238759.0,46583.0
+2023,0906,Cinnamon,586,Pakistan,PAK,false,44298.99,5892.03
+2023,0906,Cinnamon,591,Panama,PAN,false,115977.25,25000.0
+2023,0906,Cinnamon,600,Paraguay,PRY,false,49170.0,11000.0
+2023,0906,Cinnamon,608,Philippines,PHL,false,480276.5,73854.0
+2023,0906,Cinnamon,616,Poland,POL,true,672446.5,180375.0
+2023,0906,Cinnamon,620,Portugal,PRT,true,1286702.19,222500.0
+2023,0906,Cinnamon,626,Timor-Leste,TLS,false,462.035,90.0
+2023,0906,Cinnamon,634,Qatar,QAT,false,15000.0,2000.0
+2023,0906,Cinnamon,642,Romania,ROU,true,232533.02,71028.0
+2023,0906,Cinnamon,643,Russian Federation,RUS,false,1009051.115,287760.05
+2023,0906,Cinnamon,682,Saudi Arabia,SAU,false,152732.72,26216.07
+2023,0906,Cinnamon,699,India,IND,false,1750974.27,377162.0
+2023,0906,Cinnamon,702,Singapore,SGP,false,366721.664,72016.49
+2023,0906,Cinnamon,703,Slovakia,SVK,true,40683.84,4997.0
+2023,0906,Cinnamon,704,Viet Nam,VNM,false,5552333.38,1816489.0
+2023,0906,Cinnamon,710,South Africa,ZAF,false,9694.11,4000.0
+2023,0906,Cinnamon,724,Spain,ESP,true,99501.78,25019.0
+2023,0906,Cinnamon,740,Suriname,SUR,false,3410.0,900.0
+2023,0906,Cinnamon,752,Sweden,SWE,true,2062361.0,356030.0
+2023,0906,Cinnamon,757,Switzerland,CHE,false,9.951,3.0
+2023,0906,Cinnamon,764,Thailand,THA,false,3441606.631,657529.36
+2023,0906,Cinnamon,780,Trinidad and Tobago,TTO,false,10500.0,4500.0
+2023,0906,Cinnamon,784,United Arab Emirates,ARE,false,261898.6,71904.0
+2023,0906,Cinnamon,792,Türkiye,TUR,false,518509.63,111660.0
+2023,0906,Cinnamon,804,Ukraine,UKR,false,25350.0,5000.0
+2023,0906,Cinnamon,818,Egypt,EGY,false,900.0,200.0
+2023,0906,Cinnamon,826,United Kingdom,GBR,false,872308.084,168805.0
+2023,0906,Cinnamon,842,USA,USA,false,54795299.28,12870645.56
+2023,0906,Cinnamon,858,Uruguay,URY,false,18660.0,4500.0
+2023,0906,Cinnamon,862,Venezuela,VEN,false,69102.0,18000.0
+2023,0907,Cloves,0,World,W00,false,99605682.699,13934590.725
+2023,0907,Cloves,4,Afghanistan,AFG,false,36210.0,6000.0
+2023,0907,Cloves,12,Algeria,DZA,false,99300.0,12000.0
+2023,0907,Cloves,32,Argentina,ARG,false,49505.0,11950.0
+2023,0907,Cloves,36,Australia,AUS,false,477839.65,62400.0
+2023,0907,Cloves,48,Bahrain,BHR,false,252881.0,31590.0
+2023,0907,Cloves,50,Bangladesh,BGD,false,8266036.81,1236500.0
+2023,0907,Cloves,51,Armenia,ARM,false,1270.0,100.0
+2023,0907,Cloves,56,Belgium,BEL,true,78175.15,8000.0
+2023,0907,Cloves,76,Brazil,BRA,false,348130.2,61680.0
+2023,0907,Cloves,96,Brunei Darussalam,BRN,false,4160.0,510.0
+2023,0907,Cloves,100,Bulgaria,BGR,true,91000.0,10000.0
+2023,0907,Cloves,104,Myanmar,MMR,false,327377.5,49690.0
+2023,0907,Cloves,124,Canada,CAN,false,602213.7,103648.76
+2023,0907,Cloves,152,Chile,CHL,false,1371950.45,158300.0
+2023,0907,Cloves,156,China,CHN,false,8037464.875,1903077.4
+2023,0907,Cloves,170,Colombia,COL,false,484545.55,50000.0
+2023,0907,Cloves,178,Congo,COG,false,80.4,300.0
+2023,0907,Cloves,188,Costa Rica,CRI,false,39850.0,5000.0
+2023,0907,Cloves,191,Croatia,HRV,true,10600.0,2000.0
+2023,0907,Cloves,204,Benin,BEN,false,241732.0,32020.0
+2023,0907,Cloves,214,Dominican Rep.,DOM,false,1371962.5,145525.0
+2023,0907,Cloves,218,Ecuador,ECU,false,118745.43,12500.0
+2023,0907,Cloves,231,Ethiopia,ETH,false,166556.0,35090.0
+2023,0907,Cloves,233,Estonia,EST,true,115950.0,10000.0
+2023,0907,Cloves,251,France,FRA,true,2779514.235,169229.9
+2023,0907,Cloves,262,Djibouti,DJI,false,528548.75,59050.0
+2023,0907,Cloves,276,Germany,DEU,true,49326.212,17433.6
+2023,0907,Cloves,300,Greece,GRC,true,13800.09,1500.0
+2023,0907,Cloves,332,Haiti,HTI,false,1053776.8,113370.0
+2023,0907,Cloves,344,"China, Hong Kong SAR",HKG,false,35624.653,19530.64
+2023,0907,Cloves,364,Iran,IRN,false,1420029.08,237917.5
+2023,0907,Cloves,368,Iraq,IRQ,false,806599.72,166420.0
+2023,0907,Cloves,376,Israel,ISR,false,396565.39,82640.0
+2023,0907,Cloves,380,Italy,ITA,true,377837.271,45700.0
+2023,0907,Cloves,392,Japan,JPN,false,487699.87,71730.0
+2023,0907,Cloves,398,Kazakhstan,KAZ,false,149250.0,15000.0
+2023,0907,Cloves,400,Jordan,JOR,false,154749.25,75050.0
+2023,0907,Cloves,410,Rep. of Korea,KOR,false,283555.885,36237.0
+2023,0907,Cloves,414,Kuwait,KWT,false,697713.74,72190.0
+2023,0907,Cloves,422,Lebanon,LBN,false,175521.15,68265.0
+2023,0907,Cloves,434,Libya,LBY,false,288850.0,33000.0
+2023,0907,Cloves,440,Lithuania,LTU,true,14197.5,1500.0
+2023,0907,Cloves,458,Malaysia,MYS,false,1275834.188,176863.845
+2023,0907,Cloves,462,Maldives,MDV,false,8837.62,1932.0
+2023,0907,Cloves,480,Mauritius,MUS,false,47698.5,6270.0
+2023,0907,Cloves,484,Mexico,MEX,false,1053960.47,166100.0
+2023,0907,Cloves,490,"Other Asia, nes",S19,false,393451.154,84347.11
+2023,0907,Cloves,504,Morocco,MAR,false,394158.96,45200.0
+2023,0907,Cloves,524,Nepal,NPL,false,980272.425,148530.0
+2023,0907,Cloves,528,Netherlands,NLD,true,785189.704,173391.6
+2023,0907,Cloves,554,New Zealand,NZL,false,22175.0,2200.0
+2023,0907,Cloves,566,Nigeria,NGA,false,339894.0,63680.0
+2023,0907,Cloves,579,Norway,NOR,false,9400.0,1000.0
+2023,0907,Cloves,586,Pakistan,PAK,false,5758552.51,948536.37
+2023,0907,Cloves,604,Peru,PER,false,4403215.5,497825.0
+2023,0907,Cloves,608,Philippines,PHL,false,4490.0,550.0
+2023,0907,Cloves,616,Poland,POL,true,204740.0,29000.0
+2023,0907,Cloves,626,Timor-Leste,TLS,false,90.0,150.0
+2023,0907,Cloves,634,Qatar,QAT,false,258940.0,39200.0
+2023,0907,Cloves,642,Romania,ROU,true,98174.3,9500.0
+2023,0907,Cloves,643,Russian Federation,RUS,false,489673.447,65221.11
+2023,0907,Cloves,682,Saudi Arabia,SAU,false,14126831.82,1618300.0
+2023,0907,Cloves,686,Senegal,SEN,false,64840.0,12640.0
+2023,0907,Cloves,699,India,IND,false,10511249.58,1343071.8
+2023,0907,Cloves,702,Singapore,SGP,false,3312013.781,411217.46
+2023,0907,Cloves,703,Slovakia,SVK,true,59458.27,5000.0
+2023,0907,Cloves,704,Viet Nam,VNM,false,1468157.2,203130.0
+2023,0907,Cloves,705,Slovenia,SVN,true,30240.0,10500.0
+2023,0907,Cloves,710,South Africa,ZAF,false,54964.59,10100.0
+2023,0907,Cloves,724,Spain,ESP,true,264555.0,5960.0
+2023,0907,Cloves,729,Sudan,SDN,false,750860.0,96360.0
+2023,0907,Cloves,757,Switzerland,CHE,false,11.057,1.0
+2023,0907,Cloves,760,Syria,SYR,false,474530.22,207730.0
+2023,0907,Cloves,764,Thailand,THA,false,717263.06,98803.0
+2023,0907,Cloves,768,Togo,TGO,false,162859.0,44800.0
+2023,0907,Cloves,780,Trinidad and Tobago,TTO,false,12060.0,2010.0
+2023,0907,Cloves,784,United Arab Emirates,ARE,false,8940614.97,1077472.0
+2023,0907,Cloves,792,Türkiye,TUR,false,1348850.57,158090.0
+2023,0907,Cloves,804,Ukraine,UKR,false,4021.5,420.0
+2023,0907,Cloves,818,Egypt,EGY,false,379939.5,102920.0
+2023,0907,Cloves,826,United Kingdom,GBR,false,595798.942,71510.0
+2023,0907,Cloves,842,USA,USA,false,7459874.05,757913.63
+2023,0907,Cloves,858,Uruguay,URY,false,4900.0,500.0
+2023,0907,Cloves,862,Venezuela,VEN,false,26346.0,3000.0
+2023,0908,"Nutmeg, mace, cardamom",0,World,W00,false,239233814.219,44985597.553
+2023,0908,"Nutmeg, mace, cardamom",4,Afghanistan,AFG,false,43152.0,3970.0
+2023,0908,"Nutmeg, mace, cardamom",32,Argentina,ARG,false,1318652.27,245863.0
+2023,0908,"Nutmeg, mace, cardamom",36,Australia,AUS,false,358402.266,37422.66
+2023,0908,"Nutmeg, mace, cardamom",48,Bahrain,BHR,false,114538.2,23560.0
+2023,0908,"Nutmeg, mace, cardamom",50,Bangladesh,BGD,false,3698757.87,265030.0
+2023,0908,"Nutmeg, mace, cardamom",56,Belgium,BEL,true,2734128.42,217875.0
+2023,0908,"Nutmeg, mace, cardamom",76,Brazil,BRA,false,1475912.02,218600.0
+2023,0908,"Nutmeg, mace, cardamom",96,Brunei Darussalam,BRN,false,768.0,152.0
+2023,0908,"Nutmeg, mace, cardamom",104,Myanmar,MMR,false,390971.7,48831.0
+2023,0908,"Nutmeg, mace, cardamom",124,Canada,CAN,false,841951.56,118725.0
+2023,0908,"Nutmeg, mace, cardamom",156,China,CHN,false,108780514.096,31465414.06
+2023,0908,"Nutmeg, mace, cardamom",170,Colombia,COL,false,42550.0,5000.0
+2023,0908,"Nutmeg, mace, cardamom",180,Dem. Rep. of the Congo,COD,false,289384.381,68750.0
+2023,0908,"Nutmeg, mace, cardamom",191,Croatia,HRV,true,9000.0,2000.0
+2023,0908,"Nutmeg, mace, cardamom",204,Benin,BEN,false,20250.0,2250.0
+2023,0908,"Nutmeg, mace, cardamom",214,Dominican Rep.,DOM,false,191568.0,32000.0
+2023,0908,"Nutmeg, mace, cardamom",231,Ethiopia,ETH,false,81105.0,25800.0
+2023,0908,"Nutmeg, mace, cardamom",233,Estonia,EST,true,317550.0,26000.0
+2023,0908,"Nutmeg, mace, cardamom",251,France,FRA,true,1949865.486,149457.3
+2023,0908,"Nutmeg, mace, cardamom",262,Djibouti,DJI,false,193095.0,46150.0
+2023,0908,"Nutmeg, mace, cardamom",276,Germany,DEU,true,10626513.185,940809.0
+2023,0908,"Nutmeg, mace, cardamom",300,Greece,GRC,true,82179.8,9000.0
+2023,0908,"Nutmeg, mace, cardamom",332,Haiti,HTI,false,10114.0,1300.0
+2023,0908,"Nutmeg, mace, cardamom",344,"China, Hong Kong SAR",HKG,false,101661.902,31666.21
+2023,0908,"Nutmeg, mace, cardamom",348,Hungary,HUN,true,3718.75,425.0
+2023,0908,"Nutmeg, mace, cardamom",364,Iran,IRN,false,1198805.54,166113.0
+2023,0908,"Nutmeg, mace, cardamom",368,Iraq,IRQ,false,150107.8,37775.0
+2023,0908,"Nutmeg, mace, cardamom",376,Israel,ISR,false,204330.0,23200.0
+2023,0908,"Nutmeg, mace, cardamom",380,Italy,ITA,true,3672906.624,480511.0
+2023,0908,"Nutmeg, mace, cardamom",388,Jamaica,JAM,false,80010.0,13600.0
+2023,0908,"Nutmeg, mace, cardamom",392,Japan,JPN,false,7250472.36,497211.0
+2023,0908,"Nutmeg, mace, cardamom",398,Kazakhstan,KAZ,false,30300.0,8000.0
+2023,0908,"Nutmeg, mace, cardamom",400,Jordan,JOR,false,138000.0,25000.0
+2023,0908,"Nutmeg, mace, cardamom",410,Rep. of Korea,KOR,false,1264138.84,106634.0
+2023,0908,"Nutmeg, mace, cardamom",422,Lebanon,LBN,false,126215.0,24000.0
+2023,0908,"Nutmeg, mace, cardamom",428,Latvia,LVA,true,181285.64,51715.0
+2023,0908,"Nutmeg, mace, cardamom",458,Malaysia,MYS,false,778533.484,136015.145
+2023,0908,"Nutmeg, mace, cardamom",480,Mauritius,MUS,false,7805.35,313.2
+2023,0908,"Nutmeg, mace, cardamom",484,Mexico,MEX,false,118968.0,16100.0
+2023,0908,"Nutmeg, mace, cardamom",490,"Other Asia, nes",S19,false,558329.768,94911.33
+2023,0908,"Nutmeg, mace, cardamom",504,Morocco,MAR,false,1798918.16,130460.0
+2023,0908,"Nutmeg, mace, cardamom",524,Nepal,NPL,false,173973.298,15265.0
+2023,0908,"Nutmeg, mace, cardamom",528,Netherlands,NLD,true,13920504.025,1318958.0
+2023,0908,"Nutmeg, mace, cardamom",566,Nigeria,NGA,false,380089.366,81919.5
+2023,0908,"Nutmeg, mace, cardamom",586,Pakistan,PAK,false,3761494.73,584438.8
+2023,0908,"Nutmeg, mace, cardamom",600,Paraguay,PRY,false,12640.0,1600.0
+2023,0908,"Nutmeg, mace, cardamom",608,Philippines,PHL,false,130104.0,22125.0
+2023,0908,"Nutmeg, mace, cardamom",616,Poland,POL,true,294817.0,47000.0
+2023,0908,"Nutmeg, mace, cardamom",626,Timor-Leste,TLS,false,5186.52,2100.0
+2023,0908,"Nutmeg, mace, cardamom",634,Qatar,QAT,false,21814.498,4001.0
+2023,0908,"Nutmeg, mace, cardamom",643,Russian Federation,RUS,false,630733.027,104011.0
+2023,0908,"Nutmeg, mace, cardamom",682,Saudi Arabia,SAU,false,328440.6,35716.668
+2023,0908,"Nutmeg, mace, cardamom",686,Senegal,SEN,false,221695.05,25480.0
+2023,0908,"Nutmeg, mace, cardamom",699,India,IND,false,34908561.84,2435691.65
+2023,0908,"Nutmeg, mace, cardamom",702,Singapore,SGP,false,709827.71,76508.32
+2023,0908,"Nutmeg, mace, cardamom",703,Slovakia,SVK,true,181983.14,14000.0
+2023,0908,"Nutmeg, mace, cardamom",704,Viet Nam,VNM,false,15442670.761,2502314.47
+2023,0908,"Nutmeg, mace, cardamom",710,South Africa,ZAF,false,83866.3,11050.0
+2023,0908,"Nutmeg, mace, cardamom",724,Spain,ESP,true,1516711.23,141500.0
+2023,0908,"Nutmeg, mace, cardamom",729,Sudan,SDN,false,38298.49,9425.0
+2023,0908,"Nutmeg, mace, cardamom",760,Syria,SYR,false,205665.0,40000.0
+2023,0908,"Nutmeg, mace, cardamom",764,Thailand,THA,false,1792198.359,206600.7
+2023,0908,"Nutmeg, mace, cardamom",780,Trinidad and Tobago,TTO,false,7256.0,1814.0
+2023,0908,"Nutmeg, mace, cardamom",784,United Arab Emirates,ARE,false,527684.51,85705.0
+2023,0908,"Nutmeg, mace, cardamom",792,Türkiye,TUR,false,694701.84,80150.0
+2023,0908,"Nutmeg, mace, cardamom",807,North Macedonia,MKD,false,8827.65,1006.0
+2023,0908,"Nutmeg, mace, cardamom",818,Egypt,EGY,false,384388.0,51450.0
+2023,0908,"Nutmeg, mace, cardamom",826,United Kingdom,GBR,false,2582594.465,262362.0
+2023,0908,"Nutmeg, mace, cardamom",842,USA,USA,false,8949771.338,1012796.54
+2023,0908,"Nutmeg, mace, cardamom",858,Uruguay,URY,false,81885.0,13000.0
+2023,0910,"Ginger, turmeric, other spices",0,World,W00,false,41955222.367,50617597.859
+2023,0910,"Ginger, turmeric, other spices",32,Argentina,ARG,false,59673.0,25000.0
+2023,0910,"Ginger, turmeric, other spices",36,Australia,AUS,false,316472.292,44629.96
+2023,0910,"Ginger, turmeric, other spices",48,Bahrain,BHR,false,15849.002,11272.0
+2023,0910,"Ginger, turmeric, other spices",50,Bangladesh,BGD,false,15320342.45,16911928.0
+2023,0910,"Ginger, turmeric, other spices",56,Belgium,BEL,true,3228.51,750.0
+2023,0910,"Ginger, turmeric, other spices",76,Brazil,BRA,false,164082.79,197090.0
+2023,0910,"Ginger, turmeric, other spices",96,Brunei Darussalam,BRN,false,57457.23,25836.64
+2023,0910,"Ginger, turmeric, other spices",116,Cambodia,KHM,false,550.0,3.0
+2023,0910,"Ginger, turmeric, other spices",124,Canada,CAN,false,5116.27,1587.0
+2023,0910,"Ginger, turmeric, other spices",156,China,CHN,false,1091457.495,925489.501
+2023,0910,"Ginger, turmeric, other spices",162,Christmas Isds,CXR,false,16.448,20.0
+2023,0910,"Ginger, turmeric, other spices",204,Benin,BEN,false,6228.25,4980.25
+2023,0910,"Ginger, turmeric, other spices",251,France,FRA,true,36789.882,11878.7
+2023,0910,"Ginger, turmeric, other spices",276,Germany,DEU,true,623950.001,120481.0
+2023,0910,"Ginger, turmeric, other spices",300,Greece,GRC,true,11750.0,5000.0
+2023,0910,"Ginger, turmeric, other spices",344,"China, Hong Kong SAR",HKG,false,192620.037,141968.57
+2023,0910,"Ginger, turmeric, other spices",364,Iran,IRN,false,212697.33,180570.0
+2023,0910,"Ginger, turmeric, other spices",368,Iraq,IRQ,false,612679.28,1320820.0
+2023,0910,"Ginger, turmeric, other spices",376,Israel,ISR,false,70229.05,145000.0
+2023,0910,"Ginger, turmeric, other spices",380,Italy,ITA,true,528.0,80.0
+2023,0910,"Ginger, turmeric, other spices",392,Japan,JPN,false,800232.354,84588.991
+2023,0910,"Ginger, turmeric, other spices",400,Jordan,JOR,false,61281.25,59475.0
+2023,0910,"Ginger, turmeric, other spices",410,Rep. of Korea,KOR,false,220252.034,99561.9
+2023,0910,"Ginger, turmeric, other spices",417,Kyrgyzstan,KGZ,false,20800.0,1540.0
+2023,0910,"Ginger, turmeric, other spices",418,Lao People's Dem. Rep.,LAO,false,550.0,68.5
+2023,0910,"Ginger, turmeric, other spices",422,Lebanon,LBN,false,3444.25,2010.0
+2023,0910,"Ginger, turmeric, other spices",434,Libya,LBY,false,60750.0,13500.0
+2023,0910,"Ginger, turmeric, other spices",458,Malaysia,MYS,false,2892269.177,5747690.298
+2023,0910,"Ginger, turmeric, other spices",462,Maldives,MDV,false,23252.0,26112.0
+2023,0910,"Ginger, turmeric, other spices",480,Mauritius,MUS,false,1525.0,550.0
+2023,0910,"Ginger, turmeric, other spices",490,"Other Asia, nes",S19,false,1172991.404,1414702.61
+2023,0910,"Ginger, turmeric, other spices",504,Morocco,MAR,false,5265.27,4180.0
+2023,0910,"Ginger, turmeric, other spices",512,Oman,OMN,false,19015.0,20017.0
+2023,0910,"Ginger, turmeric, other spices",528,Netherlands,NLD,true,726707.668,231778.7
+2023,0910,"Ginger, turmeric, other spices",548,Vanuatu,VUT,false,8568.0,2406.0
+2023,0910,"Ginger, turmeric, other spices",554,New Zealand,NZL,false,1262.4,274.0
+2023,0910,"Ginger, turmeric, other spices",566,Nigeria,NGA,false,6760.0,5200.0
+2023,0910,"Ginger, turmeric, other spices",579,Norway,NOR,false,12202.17,714.24
+2023,0910,"Ginger, turmeric, other spices",586,Pakistan,PAK,false,7411391.09,13936289.5
+2023,0910,"Ginger, turmeric, other spices",598,Papua New Guinea,PNG,false,0.858,0.16
+2023,0910,"Ginger, turmeric, other spices",608,Philippines,PHL,false,7944.0,2000.0
+2023,0910,"Ginger, turmeric, other spices",616,Poland,POL,true,6595.8,1794.4
+2023,0910,"Ginger, turmeric, other spices",626,Timor-Leste,TLS,false,6486.307,9393.86
+2023,0910,"Ginger, turmeric, other spices",634,Qatar,QAT,false,10992.95,19320.0
+2023,0910,"Ginger, turmeric, other spices",642,Romania,ROU,true,7355.25,2085.0
+2023,0910,"Ginger, turmeric, other spices",643,Russian Federation,RUS,false,7049.002,3351.1
+2023,0910,"Ginger, turmeric, other spices",682,Saudi Arabia,SAU,false,131781.055,59729.164
+2023,0910,"Ginger, turmeric, other spices",688,Serbia,SRB,false,23361.7,2336.75
+2023,0910,"Ginger, turmeric, other spices",699,India,IND,false,6530913.773,6860273.19
+2023,0910,"Ginger, turmeric, other spices",702,Singapore,SGP,false,1250499.549,404086.23
+2023,0910,"Ginger, turmeric, other spices",704,Viet Nam,VNM,false,306601.185,396356.9
+2023,0910,"Ginger, turmeric, other spices",724,Spain,ESP,true,94440.0,81000.0
+2023,0910,"Ginger, turmeric, other spices",729,Sudan,SDN,false,44925.0,44000.0
+2023,0910,"Ginger, turmeric, other spices",740,Suriname,SUR,false,17969.19,927.67
+2023,0910,"Ginger, turmeric, other spices",757,Switzerland,CHE,false,46.438,8.0
+2023,0910,"Ginger, turmeric, other spices",760,Syria,SYR,false,3254.0,2000.0
+2023,0910,"Ginger, turmeric, other spices",764,Thailand,THA,false,218083.07,363279.545
+2023,0910,"Ginger, turmeric, other spices",784,United Arab Emirates,ARE,false,347209.3,318680.1
+2023,0910,"Ginger, turmeric, other spices",792,Türkiye,TUR,false,12691.17,3450.0
+2023,0910,"Ginger, turmeric, other spices",818,Egypt,EGY,false,204463.0,158010.0
+2023,0910,"Ginger, turmeric, other spices",826,United Kingdom,GBR,false,40469.036,12540.0
+2023,0910,"Ginger, turmeric, other spices",842,USA,USA,false,431854.35,147932.43
+2023,1801,Cocoa beans,0,World,W00,false,46916286.149,14451050.66
+2023,1801,Cocoa beans,56,Belgium,BEL,true,236500.74,59841.0
+2023,1801,Cocoa beans,144,Sri Lanka,LKA,false,5626.0,500.1
+2023,1801,Cocoa beans,156,China,CHN,false,15794.5,3010.0
+2023,1801,Cocoa beans,251,France,FRA,true,1221.0,348.0
+2023,1801,Cocoa beans,268,Georgia,GEO,false,5.0,0.9
+2023,1801,Cocoa beans,276,Germany,DEU,true,6306.223,1540.15
+2023,1801,Cocoa beans,380,Italy,ITA,true,1500.0,45.0
+2023,1801,Cocoa beans,392,Japan,JPN,false,201783.52,36780.55
+2023,1801,Cocoa beans,458,Malaysia,MYS,false,44427648.336,13748418.0
+2023,1801,Cocoa beans,528,Netherlands,NLD,true,352286.93,82076.5
+2023,1801,Cocoa beans,608,Philippines,PHL,false,888750.0,300000.0
+2023,1801,Cocoa beans,699,India,IND,false,372500.2,100000.5
+2023,1801,Cocoa beans,702,Singapore,SGP,false,18588.67,2142.1
+2023,1801,Cocoa beans,757,Switzerland,CHE,false,161.12,36.2
+2023,1801,Cocoa beans,842,USA,USA,false,387613.91,116311.66
+2024,090111,Coffee,0,World,W00,false,1623115237.99,312747351.424
+2024,090111,Coffee,8,Albania,ALB,false,98331.04,19220.0
+2024,090111,Coffee,12,Algeria,DZA,false,33578065.25,6817200.0
+2024,090111,Coffee,36,Australia,AUS,false,25626130.105,4491242.871
+2024,090111,Coffee,40,Austria,AUT,true,17544.0,2040.0
+2024,090111,Coffee,51,Armenia,ARM,false,7011106.13,1487400.0
+2024,090111,Coffee,56,Belgium,BEL,true,115714746.577,21298170.0
+2024,090111,Coffee,96,Brunei Darussalam,BRN,false,19842.3,2347.79
+2024,090111,Coffee,100,Bulgaria,BGR,true,1862450.0,429600.0
+2024,090111,Coffee,112,Belarus,BLR,false,19491.0,1920.0
+2024,090111,Coffee,116,Cambodia,KHM,false,203538.68,28782.4
+2024,090111,Coffee,124,Canada,CAN,false,29446178.76,3773690.5
+2024,090111,Coffee,132,Cabo Verde,CPV,false,89299.2,19200.0
+2024,090111,Coffee,156,China,CHN,false,48431179.414,8031327.939
+2024,090111,Coffee,178,Congo,COG,false,42025.0,2460.0
+2024,090111,Coffee,180,Dem. Rep. of the Congo,COD,false,9803.0,2205.0
+2024,090111,Coffee,203,Czechia,CZE,true,144305.675,13363.383
+2024,090111,Coffee,208,Denmark,DNK,true,892075.936,120200.0
+2024,090111,Coffee,233,Estonia,EST,true,166960.26,25368.0
+2024,090111,Coffee,242,Fiji,FJI,false,5621.97,688.28
+2024,090111,Coffee,246,Finland,FIN,true,3985.0,400.0
+2024,090111,Coffee,251,France,FRA,true,15927174.429,3073292.449
+2024,090111,Coffee,268,Georgia,GEO,false,38794760.688,8505600.0
+2024,090111,Coffee,276,Germany,DEU,true,88092646.325,16442171.139
+2024,090111,Coffee,300,Greece,GRC,true,7168386.296,1510800.0
+2024,090111,Coffee,344,"China, Hong Kong SAR",HKG,false,3980271.543,720501.946
+2024,090111,Coffee,364,Iran,IRN,false,6710554.667,1367020.0
+2024,090111,Coffee,368,Iraq,IRQ,false,27645.0,5700.0
+2024,090111,Coffee,372,Ireland,IRL,true,977483.0,135180.5
+2024,090111,Coffee,376,Israel,ISR,false,733766.0,134400.0
+2024,090111,Coffee,380,Italy,ITA,true,29958278.801,6549900.0
+2024,090111,Coffee,392,Japan,JPN,false,89020363.633,15258643.739
+2024,090111,Coffee,410,Rep. of Korea,KOR,false,12257126.39,1807196.04
+2024,090111,Coffee,414,Kuwait,KWT,false,91876.0,11003.0
+2024,090111,Coffee,422,Lebanon,LBN,false,546736.6,115210.5
+2024,090111,Coffee,428,Latvia,LVA,true,314784.0,34440.0
+2024,090111,Coffee,434,Libya,LBY,false,146890.0,19200.0
+2024,090111,Coffee,446,"China, Macao SAR",MAC,false,780826.4,151800.0
+2024,090111,Coffee,450,Madagascar,MDG,false,12631.6,7703.52
+2024,090111,Coffee,458,Malaysia,MYS,false,122017759.351,28633286.5
+2024,090111,Coffee,462,Maldives,MDV,false,3115.0,241.651
+2024,090111,Coffee,484,Mexico,MEX,false,684480.0,96000.0
+2024,090111,Coffee,490,"Other Asia, nes",S19,false,18875562.79,3331464.804
+2024,090111,Coffee,504,Morocco,MAR,false,32794687.79,6677800.0
+2024,090111,Coffee,512,Oman,OMN,false,4809.46,150.0
+2024,090111,Coffee,528,Netherlands,NLD,true,26567375.756,5016268.5
+2024,090111,Coffee,548,Vanuatu,VUT,false,5662.46,1334.46
+2024,090111,Coffee,554,New Zealand,NZL,false,1886308.134,250377.0
+2024,090111,Coffee,579,Norway,NOR,false,464806.94,57866.88
+2024,090111,Coffee,586,Pakistan,PAK,false,20400.0,4020.0
+2024,090111,Coffee,608,Philippines,PHL,false,47601078.628,10008869.001
+2024,090111,Coffee,616,Poland,POL,true,417168.76,77085.1
+2024,090111,Coffee,620,Portugal,PRT,true,3698416.93,787200.0
+2024,090111,Coffee,626,Timor-Leste,TLS,false,7.0,0.1
+2024,090111,Coffee,634,Qatar,QAT,false,38565.0,3012.166
+2024,090111,Coffee,642,Romania,ROU,true,1750170.8,403290.0
+2024,090111,Coffee,643,Russian Federation,RUS,false,104688125.706,21197406.217
+2024,090111,Coffee,682,Saudi Arabia,SAU,false,4098233.9,499971.38
+2024,090111,Coffee,699,India,IND,false,27029864.99,9826974.1
+2024,090111,Coffee,702,Singapore,SGP,false,20061578.476,4393107.716
+2024,090111,Coffee,704,Viet Nam,VNM,false,71124117.62,17140640.0
+2024,090111,Coffee,705,Slovenia,SVN,true,173426.4,37200.0
+2024,090111,Coffee,710,South Africa,ZAF,false,1500360.0,190800.0
+2024,090111,Coffee,724,Spain,ESP,true,37790551.322,7974440.0
+2024,090111,Coffee,752,Sweden,SWE,true,1501252.94,302407.45
+2024,090111,Coffee,757,Switzerland,CHE,false,20400.16,1870.5
+2024,090111,Coffee,764,Thailand,THA,false,39234683.463,8742462.19
+2024,090111,Coffee,784,United Arab Emirates,ARE,false,16982281.365,3211723.46
+2024,090111,Coffee,788,Tunisia,TUN,false,7049634.0,1447000.0
+2024,090111,Coffee,792,Türkiye,TUR,false,1119934.65,203706.9
+2024,090111,Coffee,807,North Macedonia,MKD,false,11.34,2.0
+2024,090111,Coffee,818,Egypt,EGY,false,142515513.19,31479150.002
+2024,090111,Coffee,826,United Kingdom,GBR,false,25060068.408,4029205.651
+2024,090111,Coffee,842,USA,USA,false,307409944.592,44304428.7
+2024,0904,Pepper,0,World,W00,false,313383054.899,55745486.809
+2024,0904,Pepper,32,Argentina,ARG,false,4937.91,3025.0
+2024,0904,Pepper,36,Australia,AUS,false,80728.393,13009.503
+2024,0904,Pepper,50,Bangladesh,BGD,false,280888.01,95036.386
+2024,0904,Pepper,56,Belgium,BEL,true,59002.69,8500.0
+2024,0904,Pepper,96,Brunei Darussalam,BRN,false,163.2,32.0
+2024,0904,Pepper,100,Bulgaria,BGR,true,150.0,20.0
+2024,0904,Pepper,116,Cambodia,KHM,false,13983.056,2439.117
+2024,0904,Pepper,124,Canada,CAN,false,326562.581,42575.7
+2024,0904,Pepper,156,China,CHN,false,38316289.636,8393415.066
+2024,0904,Pepper,208,Denmark,DNK,true,0.064,0.3
+2024,0904,Pepper,214,Dominican Rep.,DOM,false,116984.0,19347.032
+2024,0904,Pepper,231,Ethiopia,ETH,false,34608.0,11071.658
+2024,0904,Pepper,246,Finland,FIN,true,171250.0,25000.0
+2024,0904,Pepper,251,France,FRA,true,8317765.363,1417152.008
+2024,0904,Pepper,262,Djibouti,DJI,false,489428.5,84000.0
+2024,0904,Pepper,276,Germany,DEU,true,9689227.032,1417414.03
+2024,0904,Pepper,300,Greece,GRC,true,342400.0,55500.0
+2024,0904,Pepper,344,"China, Hong Kong SAR",HKG,false,1162306.015,163764.545
+2024,0904,Pepper,348,Hungary,HUN,true,53432.2,8965.6
+2024,0904,Pepper,368,Iraq,IRQ,false,2352.0,980.0
+2024,0904,Pepper,376,Israel,ISR,false,39280.0,6987.394
+2024,0904,Pepper,380,Italy,ITA,true,861282.84,125778.361
+2024,0904,Pepper,392,Japan,JPN,false,14276680.212,1887064.306
+2024,0904,Pepper,400,Jordan,JOR,false,170225.0,27500.0
+2024,0904,Pepper,410,Rep. of Korea,KOR,false,2585504.0,432584.0
+2024,0904,Pepper,414,Kuwait,KWT,false,2785.68,500.0
+2024,0904,Pepper,458,Malaysia,MYS,false,5662705.229,902183.809
+2024,0904,Pepper,480,Mauritius,MUS,false,8185.0,900.0
+2024,0904,Pepper,484,Mexico,MEX,false,291422.5,54589.175
+2024,0904,Pepper,490,"Other Asia, nes",S19,false,9427367.267,1397121.897
+2024,0904,Pepper,504,Morocco,MAR,false,67650.0,11160.573
+2024,0904,Pepper,524,Nepal,NPL,false,2332396.75,341048.071
+2024,0904,Pepper,528,Netherlands,NLD,true,8175103.403,1079888.806
+2024,0904,Pepper,566,Nigeria,NGA,false,274833.0,54000.0
+2024,0904,Pepper,586,Pakistan,PAK,false,1925852.18,680073.352
+2024,0904,Pepper,598,Papua New Guinea,PNG,false,236.84,31.0
+2024,0904,Pepper,608,Philippines,PHL,false,202502.0,30002.0
+2024,0904,Pepper,616,Poland,POL,true,685062.5,153225.0
+2024,0904,Pepper,626,Timor-Leste,TLS,false,38188.085,13268.044
+2024,0904,Pepper,634,Qatar,QAT,false,445.68,74.28
+2024,0904,Pepper,642,Romania,ROU,true,2.0,0.4
+2024,0904,Pepper,643,Russian Federation,RUS,false,1648042.955,300200.106
+2024,0904,Pepper,662,Saint Lucia,LCA,false,19050.0,3000.0
+2024,0904,Pepper,682,Saudi Arabia,SAU,false,990203.466,167867.74
+2024,0904,Pepper,699,India,IND,false,33282092.183,5949657.739
+2024,0904,Pepper,702,Singapore,SGP,false,13885207.31,2098897.962
+2024,0904,Pepper,704,Viet Nam,VNM,false,99215970.178,18014717.979
+2024,0904,Pepper,705,Slovenia,SVN,true,847800.0,168000.0
+2024,0904,Pepper,710,South Africa,ZAF,false,224100.0,29000.0
+2024,0904,Pepper,724,Spain,ESP,true,342609.0,44022.503
+2024,0904,Pepper,757,Switzerland,CHE,false,0.31,0.269
+2024,0904,Pepper,764,Thailand,THA,false,5455069.787,991405.0
+2024,0904,Pepper,784,United Arab Emirates,ARE,false,1307805.2,236070.644
+2024,0904,Pepper,792,Türkiye,TUR,false,336821.0,52000.0
+2024,0904,Pepper,818,Egypt,EGY,false,567848.78,107427.987
+2024,0904,Pepper,826,United Kingdom,GBR,false,1753305.51,250682.16
+2024,0904,Pepper,842,USA,USA,false,47016960.404,8373308.307
+2024,0905,Vanilla,0,World,W00,false,13158274.892,257485.564
+2024,0905,Vanilla,8,Albania,ALB,false,9284.253,95.0
+2024,0905,Vanilla,36,Australia,AUS,false,66241.04,2002.307
+2024,0905,Vanilla,40,Austria,AUT,true,208.641,2.0
+2024,0905,Vanilla,48,Bahrain,BHR,false,13332.49,137.201
+2024,0905,Vanilla,50,Bangladesh,BGD,false,6900.0,50.0
+2024,0905,Vanilla,56,Belgium,BEL,true,31538.74,989.0
+2024,0905,Vanilla,76,Brazil,BRA,false,4650.0,30.0
+2024,0905,Vanilla,100,Bulgaria,BGR,true,181.0,2.0
+2024,0905,Vanilla,116,Cambodia,KHM,false,60.0,20.0
+2024,0905,Vanilla,124,Canada,CAN,false,116534.0,2133.099
+2024,0905,Vanilla,156,China,CHN,false,352480.617,5063.934
+2024,0905,Vanilla,203,Czechia,CZE,true,6494.339,81.5
+2024,0905,Vanilla,208,Denmark,DNK,true,83468.0,681.074
+2024,0905,Vanilla,233,Estonia,EST,true,3245.0,29.999
+2024,0905,Vanilla,251,France,FRA,true,1012841.93,10038.85
+2024,0905,Vanilla,276,Germany,DEU,true,964093.567,13335.515
+2024,0905,Vanilla,300,Greece,GRC,true,1679.0,20.0
+2024,0905,Vanilla,344,"China, Hong Kong SAR",HKG,false,41848.591,406.76
+2024,0905,Vanilla,348,Hungary,HUN,true,26906.17,216.18
+2024,0905,Vanilla,372,Ireland,IRL,true,2440.0,20.0
+2024,0905,Vanilla,376,Israel,ISR,false,12464.0,92.0
+2024,0905,Vanilla,380,Italy,ITA,true,26533.92,293.68
+2024,0905,Vanilla,392,Japan,JPN,false,82752.8,663.2
+2024,0905,Vanilla,410,Rep. of Korea,KOR,false,215137.651,1715.187
+2024,0905,Vanilla,428,Latvia,LVA,true,56000.0,500.0
+2024,0905,Vanilla,458,Malaysia,MYS,false,26288.667,567.699
+2024,0905,Vanilla,490,"Other Asia, nes",S19,false,10925.0,100.0
+2024,0905,Vanilla,498,Rep. of Moldova,MDA,false,2560.0,32.0
+2024,0905,Vanilla,528,Netherlands,NLD,true,505568.505,11858.288
+2024,0905,Vanilla,554,New Zealand,NZL,false,6408.0,45.0
+2024,0905,Vanilla,579,Norway,NOR,false,1474.0,12.0
+2024,0905,Vanilla,604,Peru,PER,false,20200.0,400.0
+2024,0905,Vanilla,616,Poland,POL,true,158784.575,1994.92
+2024,0905,Vanilla,626,Timor-Leste,TLS,false,240.5,13.0
+2024,0905,Vanilla,642,Romania,ROU,true,900.0,20.0
+2024,0905,Vanilla,643,Russian Federation,RUS,false,78840.527,945.03
+2024,0905,Vanilla,682,Saudi Arabia,SAU,false,15720.1,516.678
+2024,0905,Vanilla,699,India,IND,false,1343.5,51.0
+2024,0905,Vanilla,702,Singapore,SGP,false,499784.083,14690.797
+2024,0905,Vanilla,703,Slovakia,SVK,true,6619.759,77.82
+2024,0905,Vanilla,704,Viet Nam,VNM,false,33350.003,310.123
+2024,0905,Vanilla,724,Spain,ESP,true,5250.0,25.0
+2024,0905,Vanilla,757,Switzerland,CHE,false,8032.0,61.0
+2024,0905,Vanilla,764,Thailand,THA,false,29300.0,190.001
+2024,0905,Vanilla,784,United Arab Emirates,ARE,false,45338.61,628.5
+2024,0905,Vanilla,792,Türkiye,TUR,false,655.0,12.556
+2024,0905,Vanilla,826,United Kingdom,GBR,false,23915.692,206.7
+2024,0905,Vanilla,842,USA,USA,false,8538935.622,186058.966
+2024,0905,Vanilla,887,Yemen,YEM,false,525.0,50.0
+2024,0906,Cinnamon,0,World,W00,false,112245336.432,28841916.819
+2024,0906,Cinnamon,32,Argentina,ARG,false,15359.26,7000.0
+2024,0906,Cinnamon,36,Australia,AUS,false,1269924.28,307633.153
+2024,0906,Cinnamon,50,Bangladesh,BGD,false,2191.0,317.52
+2024,0906,Cinnamon,56,Belgium,BEL,true,355742.0,98600.53
+2024,0906,Cinnamon,76,Brazil,BRA,false,1552006.2,484068.643
+2024,0906,Cinnamon,100,Bulgaria,BGR,true,34250.0,15000.0
+2024,0906,Cinnamon,104,Myanmar,MMR,false,11670.0,5850.0
+2024,0906,Cinnamon,112,Belarus,BLR,false,1813.0,700.0
+2024,0906,Cinnamon,116,Cambodia,KHM,false,3014.38,564.34
+2024,0906,Cinnamon,124,Canada,CAN,false,1992093.61,504356.452
+2024,0906,Cinnamon,152,Chile,CHL,false,23659.0,5997.92
+2024,0906,Cinnamon,156,China,CHN,false,3646812.752,906679.803
+2024,0906,Cinnamon,188,Costa Rica,CRI,false,6350.0,1000.0
+2024,0906,Cinnamon,191,Croatia,HRV,true,134922.5,65000.0
+2024,0906,Cinnamon,196,Cyprus,CYP,true,43475.16,17000.0
+2024,0906,Cinnamon,203,Czechia,CZE,true,79525.0,29000.0
+2024,0906,Cinnamon,208,Denmark,DNK,true,107887.12,36000.0
+2024,0906,Cinnamon,214,Dominican Rep.,DOM,false,34422.0,11000.0
+2024,0906,Cinnamon,218,Ecuador,ECU,false,185.5,22.68
+2024,0906,Cinnamon,233,Estonia,EST,true,798645.0,143000.0
+2024,0906,Cinnamon,246,Finland,FIN,true,225950.0,100000.0
+2024,0906,Cinnamon,251,France,FRA,true,2921701.3,753072.841
+2024,0906,Cinnamon,268,Georgia,GEO,false,14688.0,3000.0
+2024,0906,Cinnamon,276,Germany,DEU,true,2083107.65,536291.509
+2024,0906,Cinnamon,300,Greece,GRC,true,296658.97,73200.0
+2024,0906,Cinnamon,320,Guatemala,GTM,false,61219.605,8500.0
+2024,0906,Cinnamon,344,"China, Hong Kong SAR",HKG,false,23549.519,3409.953
+2024,0906,Cinnamon,348,Hungary,HUN,true,29150.0,6200.0
+2024,0906,Cinnamon,364,Iran,IRN,false,141050.0,78000.0
+2024,0906,Cinnamon,376,Israel,ISR,false,314218.0,68025.0
+2024,0906,Cinnamon,380,Italy,ITA,true,473042.552,91756.892
+2024,0906,Cinnamon,392,Japan,JPN,false,79745.48,24592.08
+2024,0906,Cinnamon,398,Kazakhstan,KAZ,false,51250.0,25000.0
+2024,0906,Cinnamon,410,Rep. of Korea,KOR,false,13645.0,2064.4
+2024,0906,Cinnamon,414,Kuwait,KWT,false,107708.0,18200.0
+2024,0906,Cinnamon,428,Latvia,LVA,true,41721.871,14000.0
+2024,0906,Cinnamon,440,Lithuania,LTU,true,30384.0,12000.0
+2024,0906,Cinnamon,458,Malaysia,MYS,false,2756811.274,1062213.033
+2024,0906,Cinnamon,462,Maldives,MDV,false,7000.24,1080.0
+2024,0906,Cinnamon,480,Mauritius,MUS,false,2980.0,400.0
+2024,0906,Cinnamon,484,Mexico,MEX,false,73270.0,17000.0
+2024,0906,Cinnamon,490,"Other Asia, nes",S19,false,57427.083,26711.062
+2024,0906,Cinnamon,504,Morocco,MAR,false,9988.0,997.92
+2024,0906,Cinnamon,528,Netherlands,NLD,true,6461865.761,1518388.524
+2024,0906,Cinnamon,554,New Zealand,NZL,false,42658.0,4706.16
+2024,0906,Cinnamon,566,Nigeria,NGA,false,25200.0,5927.4
+2024,0906,Cinnamon,579,Norway,NOR,false,232659.0,51000.0
+2024,0906,Cinnamon,591,Panama,PAN,false,84517.05,25000.0
+2024,0906,Cinnamon,600,Paraguay,PRY,false,71776.6,14000.0
+2024,0906,Cinnamon,608,Philippines,PHL,false,658913.5,98509.828
+2024,0906,Cinnamon,616,Poland,POL,true,992907.74,155240.0
+2024,0906,Cinnamon,620,Portugal,PRT,true,1135689.76,218875.0
+2024,0906,Cinnamon,626,Timor-Leste,TLS,false,1731.06,1635.84
+2024,0906,Cinnamon,642,Romania,ROU,true,9969.11,1700.2
+2024,0906,Cinnamon,643,Russian Federation,RUS,false,535517.011,111575.0
+2024,0906,Cinnamon,662,Saint Lucia,LCA,false,10000.0,2000.0
+2024,0906,Cinnamon,682,Saudi Arabia,SAU,false,28185.0,6657.5
+2024,0906,Cinnamon,699,India,IND,false,4239759.12,870269.4
+2024,0906,Cinnamon,702,Singapore,SGP,false,292610.111,55663.187
+2024,0906,Cinnamon,704,Viet Nam,VNM,false,5529657.73,2276480.3
+2024,0906,Cinnamon,705,Slovenia,SVN,true,51960.32,11995.0
+2024,0906,Cinnamon,710,South Africa,ZAF,false,12520.0,1814.4
+2024,0906,Cinnamon,724,Spain,ESP,true,160152.96,35875.792
+2024,0906,Cinnamon,740,Suriname,SUR,false,7855.0,2600.0
+2024,0906,Cinnamon,752,Sweden,SWE,true,1969934.23,391400.0
+2024,0906,Cinnamon,764,Thailand,THA,false,4513141.538,913735.837
+2024,0906,Cinnamon,784,United Arab Emirates,ARE,false,1786.75,1020.0
+2024,0906,Cinnamon,792,Türkiye,TUR,false,671960.0,107900.0
+2024,0906,Cinnamon,804,Ukraine,UKR,false,10450.0,2200.0
+2024,0906,Cinnamon,818,Egypt,EGY,false,113500.0,27000.0
+2024,0906,Cinnamon,826,United Kingdom,GBR,false,426951.72,66474.068
+2024,0906,Cinnamon,842,USA,USA,false,63941668.055,16274267.652
+2024,0906,Cinnamon,858,Uruguay,URY,false,28625.0,8500.0
+2024,0906,Cinnamon,862,Venezuela,VEN,false,51000.0,15000.0
+2024,0907,Cloves,0,World,W00,false,324938207.673,51983303.473
+2024,0907,Cloves,4,Afghanistan,AFG,false,169216.1,30498.033
+2024,0907,Cloves,12,Algeria,DZA,false,1704722.0,221680.0
+2024,0907,Cloves,32,Argentina,ARG,false,334914.751,51281.369
+2024,0907,Cloves,36,Australia,AUS,false,848482.006,120747.87
+2024,0907,Cloves,48,Bahrain,BHR,false,216932.0,32631.097
+2024,0907,Cloves,50,Bangladesh,BGD,false,14403208.84,2251917.082
+2024,0907,Cloves,56,Belgium,BEL,true,260643.67,30001.0
+2024,0907,Cloves,68,Bolivia (Plurinational State of),BOL,false,617002.61,70950.0
+2024,0907,Cloves,76,Brazil,BRA,false,449747.36,38005.0
+2024,0907,Cloves,100,Bulgaria,BGR,true,83250.0,10000.0
+2024,0907,Cloves,104,Myanmar,MMR,false,577855.0,73400.0
+2024,0907,Cloves,124,Canada,CAN,false,1047371.16,157366.882
+2024,0907,Cloves,144,Sri Lanka,LKA,false,14550.0,15000.0
+2024,0907,Cloves,152,Chile,CHL,false,1610893.11,208425.0
+2024,0907,Cloves,156,China,CHN,false,31605055.433,7900638.719
+2024,0907,Cloves,170,Colombia,COL,false,1309143.61,178480.916
+2024,0907,Cloves,188,Costa Rica,CRI,false,74450.0,9000.0
+2024,0907,Cloves,196,Cyprus,CYP,true,59705.0,7000.0
+2024,0907,Cloves,204,Benin,BEN,false,79350.0,11500.0
+2024,0907,Cloves,214,Dominican Rep.,DOM,false,2263062.35,294543.0
+2024,0907,Cloves,218,Ecuador,ECU,false,919707.82,105700.0
+2024,0907,Cloves,222,El Salvador,SLV,false,112347.22,12000.0
+2024,0907,Cloves,231,Ethiopia,ETH,false,362830.0,60228.342
+2024,0907,Cloves,232,Eritrea,ERI,false,191500.0,20680.0
+2024,0907,Cloves,233,Estonia,EST,true,124245.0,11000.0
+2024,0907,Cloves,251,France,FRA,true,3024587.599,203936.025
+2024,0907,Cloves,262,Djibouti,DJI,false,378050.0,50000.0
+2024,0907,Cloves,268,Georgia,GEO,false,218475.25,27750.0
+2024,0907,Cloves,276,Germany,DEU,true,858925.327,149402.0
+2024,0907,Cloves,288,Ghana,GHA,false,56513.81,10000.0
+2024,0907,Cloves,300,Greece,GRC,true,10348.5,1600.0
+2024,0907,Cloves,320,Guatemala,GTM,false,269352.0,36000.0
+2024,0907,Cloves,332,Haiti,HTI,false,2459782.0,306625.0
+2024,0907,Cloves,344,"China, Hong Kong SAR",HKG,false,87174.853,18984.49
+2024,0907,Cloves,348,Hungary,HUN,true,16160.0,4000.0
+2024,0907,Cloves,364,Iran,IRN,false,2670732.4,389220.0
+2024,0907,Cloves,368,Iraq,IRQ,false,2080612.765,413255.0
+2024,0907,Cloves,376,Israel,ISR,false,693737.16,129795.505
+2024,0907,Cloves,380,Italy,ITA,true,867853.71,116404.822
+2024,0907,Cloves,392,Japan,JPN,false,441821.69,66490.0
+2024,0907,Cloves,398,Kazakhstan,KAZ,false,292200.0,34000.0
+2024,0907,Cloves,400,Jordan,JOR,false,415279.64,116320.0
+2024,0907,Cloves,410,Rep. of Korea,KOR,false,456155.57,54554.408
+2024,0907,Cloves,414,Kuwait,KWT,false,966872.15,124180.0
+2024,0907,Cloves,422,Lebanon,LBN,false,100564.93,31515.0
+2024,0907,Cloves,428,Latvia,LVA,true,353260.0,51000.0
+2024,0907,Cloves,434,Libya,LBY,false,1169565.25,175650.0
+2024,0907,Cloves,440,Lithuania,LTU,true,16025.5,2000.0
+2024,0907,Cloves,458,Malaysia,MYS,false,3564085.518,561784.834
+2024,0907,Cloves,462,Maldives,MDV,false,20210.0,4995.0
+2024,0907,Cloves,478,Mauritania,MRT,false,91683.0,11170.0
+2024,0907,Cloves,480,Mauritius,MUS,false,117455.0,13150.0
+2024,0907,Cloves,484,Mexico,MEX,false,5343817.2,705735.66
+2024,0907,Cloves,490,"Other Asia, nes",S19,false,573447.39,146846.558
+2024,0907,Cloves,504,Morocco,MAR,false,2458839.06,322309.956
+2024,0907,Cloves,524,Nepal,NPL,false,2001104.01,327596.549
+2024,0907,Cloves,528,Netherlands,NLD,true,2033880.72,337734.26
+2024,0907,Cloves,554,New Zealand,NZL,false,33667.0,4000.0
+2024,0907,Cloves,566,Nigeria,NGA,false,4106982.435,591037.0
+2024,0907,Cloves,579,Norway,NOR,false,34138.0,4000.0
+2024,0907,Cloves,586,Pakistan,PAK,false,10505597.95,2000715.895
+2024,0907,Cloves,604,Peru,PER,false,7700635.25,938250.0
+2024,0907,Cloves,608,Philippines,PHL,false,7940.5,1005.0
+2024,0907,Cloves,616,Poland,POL,true,362503.5,54360.0
+2024,0907,Cloves,626,Timor-Leste,TLS,false,1223.828,304.0
+2024,0907,Cloves,634,Qatar,QAT,false,458730.132,58980.0
+2024,0907,Cloves,642,Romania,ROU,true,318562.11,35110.2
+2024,0907,Cloves,643,Russian Federation,RUS,false,2116292.758,298669.324
+2024,0907,Cloves,662,Saint Lucia,LCA,false,15600.0,2000.0
+2024,0907,Cloves,682,Saudi Arabia,SAU,false,25138084.32,3083384.0
+2024,0907,Cloves,686,Senegal,SEN,false,1111631.1,166358.0
+2024,0907,Cloves,699,India,IND,false,102234569.695,16295048.328
+2024,0907,Cloves,702,Singapore,SGP,false,12364810.303,1772216.474
+2024,0907,Cloves,704,Viet Nam,VNM,false,8108566.354,1698585.776
+2024,0907,Cloves,705,Slovenia,SVN,true,59085.12,11560.0
+2024,0907,Cloves,706,Somalia,SOM,false,91350.0,10500.0
+2024,0907,Cloves,710,South Africa,ZAF,false,168603.0,40250.0
+2024,0907,Cloves,724,Spain,ESP,true,597589.29,87940.081
+2024,0907,Cloves,729,Sudan,SDN,false,308928.0,44800.0
+2024,0907,Cloves,740,Suriname,SUR,false,4940.0,400.0
+2024,0907,Cloves,757,Switzerland,CHE,false,9099.31,1050.0
+2024,0907,Cloves,760,Syria,SYR,false,553515.41,219475.0
+2024,0907,Cloves,764,Thailand,THA,false,1492708.94,212243.439
+2024,0907,Cloves,768,Togo,TGO,false,402458.0,52030.0
+2024,0907,Cloves,780,Trinidad and Tobago,TTO,false,14800.0,2000.0
+2024,0907,Cloves,784,United Arab Emirates,ARE,false,30594950.723,4338251.071
+2024,0907,Cloves,788,Tunisia,TUN,false,245387.8,32580.0
+2024,0907,Cloves,792,Türkiye,TUR,false,4063604.53,594725.0
+2024,0907,Cloves,804,Ukraine,UKR,false,20715.0,1800.0
+2024,0907,Cloves,818,Egypt,EGY,false,4113136.47,910866.652
+2024,0907,Cloves,826,United Kingdom,GBR,false,794642.79,99867.831
+2024,0907,Cloves,842,USA,USA,false,12573771.003,1363061.025
+2024,0907,Cloves,858,Uruguay,URY,false,47280.01,5200.0
+2024,0907,Cloves,862,Venezuela,VEN,false,217300.0,29000.0
+2024,0907,Cloves,887,Yemen,YEM,false,396050.0,55000.0
+2024,0908,"Nutmeg, mace, cardamom",0,World,W00,false,220898129.287,35784686.404
+2024,0908,"Nutmeg, mace, cardamom",4,Afghanistan,AFG,false,31261.05,12306.967
+2024,0908,"Nutmeg, mace, cardamom",32,Argentina,ARG,false,1149578.331,200024.632
+2024,0908,"Nutmeg, mace, cardamom",36,Australia,AUS,false,235242.691,28014.253
+2024,0908,"Nutmeg, mace, cardamom",48,Bahrain,BHR,false,54070.5,9693.902
+2024,0908,"Nutmeg, mace, cardamom",50,Bangladesh,BGD,false,2688212.79,207614.831
+2024,0908,"Nutmeg, mace, cardamom",56,Belgium,BEL,true,1766561.46,162168.531
+2024,0908,"Nutmeg, mace, cardamom",76,Brazil,BRA,false,480345.7,56000.0
+2024,0908,"Nutmeg, mace, cardamom",100,Bulgaria,BGR,true,128400.0,18000.0
+2024,0908,"Nutmeg, mace, cardamom",104,Myanmar,MMR,false,61536.0,16980.0
+2024,0908,"Nutmeg, mace, cardamom",116,Cambodia,KHM,false,115.32,70.0
+2024,0908,"Nutmeg, mace, cardamom",124,Canada,CAN,false,1129233.02,164441.565
+2024,0908,"Nutmeg, mace, cardamom",152,Chile,CHL,false,74730.0,5300.0
+2024,0908,"Nutmeg, mace, cardamom",156,China,CHN,false,94560015.173,21980522.278
+2024,0908,"Nutmeg, mace, cardamom",170,Colombia,COL,false,44200.0,6519.084
+2024,0908,"Nutmeg, mace, cardamom",180,Dem. Rep. of the Congo,COD,false,287398.463,78000.0
+2024,0908,"Nutmeg, mace, cardamom",208,Denmark,DNK,true,374250.0,28500.0
+2024,0908,"Nutmeg, mace, cardamom",214,Dominican Rep.,DOM,false,450570.53,69277.968
+2024,0908,"Nutmeg, mace, cardamom",231,Ethiopia,ETH,false,21440.0,6700.0
+2024,0908,"Nutmeg, mace, cardamom",251,France,FRA,true,2292295.901,194315.914
+2024,0908,"Nutmeg, mace, cardamom",262,Djibouti,DJI,false,108950.0,27000.0
+2024,0908,"Nutmeg, mace, cardamom",268,Georgia,GEO,false,18039.0,3300.0
+2024,0908,"Nutmeg, mace, cardamom",276,Germany,DEU,true,13353519.423,1231572.793
+2024,0908,"Nutmeg, mace, cardamom",300,Greece,GRC,true,51782.5,6113.4
+2024,0908,"Nutmeg, mace, cardamom",332,Haiti,HTI,false,7800.0,1000.0
+2024,0908,"Nutmeg, mace, cardamom",344,"China, Hong Kong SAR",HKG,false,42775.382,3257.566
+2024,0908,"Nutmeg, mace, cardamom",348,Hungary,HUN,true,14036.25,1425.0
+2024,0908,"Nutmeg, mace, cardamom",364,Iran,IRN,false,83295.0,14800.0
+2024,0908,"Nutmeg, mace, cardamom",368,Iraq,IRQ,false,126694.5,31995.0
+2024,0908,"Nutmeg, mace, cardamom",376,Israel,ISR,false,133415.8,17802.1
+2024,0908,"Nutmeg, mace, cardamom",380,Italy,ITA,true,3414289.77,474126.786
+2024,0908,"Nutmeg, mace, cardamom",388,Jamaica,JAM,false,302142.0,54432.0
+2024,0908,"Nutmeg, mace, cardamom",392,Japan,JPN,false,7251682.7,545591.639
+2024,0908,"Nutmeg, mace, cardamom",398,Kazakhstan,KAZ,false,37500.0,10000.0
+2024,0908,"Nutmeg, mace, cardamom",400,Jordan,JOR,false,189000.0,30000.0
+2024,0908,"Nutmeg, mace, cardamom",410,Rep. of Korea,KOR,false,1004210.8,85960.0
+2024,0908,"Nutmeg, mace, cardamom",422,Lebanon,LBN,false,28500.0,5000.0
+2024,0908,"Nutmeg, mace, cardamom",428,Latvia,LVA,true,193958.832,40600.0
+2024,0908,"Nutmeg, mace, cardamom",458,Malaysia,MYS,false,816265.623,162736.244
+2024,0908,"Nutmeg, mace, cardamom",480,Mauritius,MUS,false,196.02,10.8
+2024,0908,"Nutmeg, mace, cardamom",484,Mexico,MEX,false,87450.0,14480.165
+2024,0908,"Nutmeg, mace, cardamom",490,"Other Asia, nes",S19,false,488389.388,77153.962
+2024,0908,"Nutmeg, mace, cardamom",504,Morocco,MAR,false,1501452.77,115339.471
+2024,0908,"Nutmeg, mace, cardamom",524,Nepal,NPL,false,227186.93,24655.381
+2024,0908,"Nutmeg, mace, cardamom",528,Netherlands,NLD,true,13735811.423,1276598.078
+2024,0908,"Nutmeg, mace, cardamom",554,New Zealand,NZL,false,2995.0,160.0
+2024,0908,"Nutmeg, mace, cardamom",566,Nigeria,NGA,false,479449.85,85846.162
+2024,0908,"Nutmeg, mace, cardamom",586,Pakistan,PAK,false,4242137.365,573667.754
+2024,0908,"Nutmeg, mace, cardamom",600,Paraguay,PRY,false,15400.0,2000.0
+2024,0908,"Nutmeg, mace, cardamom",604,Peru,PER,false,126985.0,14500.0
+2024,0908,"Nutmeg, mace, cardamom",608,Philippines,PHL,false,113773.5,20288.305
+2024,0908,"Nutmeg, mace, cardamom",616,Poland,POL,true,31200.0,5500.0
+2024,0908,"Nutmeg, mace, cardamom",626,Timor-Leste,TLS,false,4277.342,2039.881
+2024,0908,"Nutmeg, mace, cardamom",634,Qatar,QAT,false,33669.952,8025.5
+2024,0908,"Nutmeg, mace, cardamom",642,Romania,ROU,true,84800.35,17100.4
+2024,0908,"Nutmeg, mace, cardamom",643,Russian Federation,RUS,false,523203.573,97900.675
+2024,0908,"Nutmeg, mace, cardamom",662,Saint Lucia,LCA,false,22000.0,4000.0
+2024,0908,"Nutmeg, mace, cardamom",682,Saudi Arabia,SAU,false,7066.04,389.757
+2024,0908,"Nutmeg, mace, cardamom",699,India,IND,false,32750087.966,2669971.266
+2024,0908,"Nutmeg, mace, cardamom",702,Singapore,SGP,false,685601.188,94296.358
+2024,0908,"Nutmeg, mace, cardamom",704,Viet Nam,VNM,false,15819467.42,2702402.585
+2024,0908,"Nutmeg, mace, cardamom",705,Slovenia,SVN,true,19666.56,1000.0
+2024,0908,"Nutmeg, mace, cardamom",724,Spain,ESP,true,1563982.91,155831.827
+2024,0908,"Nutmeg, mace, cardamom",760,Syria,SYR,false,190909.55,37430.0
+2024,0908,"Nutmeg, mace, cardamom",764,Thailand,THA,false,2203365.95,276166.348
+2024,0908,"Nutmeg, mace, cardamom",784,United Arab Emirates,ARE,false,145343.23,25890.0
+2024,0908,"Nutmeg, mace, cardamom",792,Türkiye,TUR,false,239600.0,27500.0
+2024,0908,"Nutmeg, mace, cardamom",804,Ukraine,UKR,false,91600.0,10000.0
+2024,0908,"Nutmeg, mace, cardamom",818,Egypt,EGY,false,684240.73,81977.65
+2024,0908,"Nutmeg, mace, cardamom",826,United Kingdom,GBR,false,1298090.76,162953.95
+2024,0908,"Nutmeg, mace, cardamom",842,USA,USA,false,10424746.511,1200597.676
+2024,0908,"Nutmeg, mace, cardamom",858,Uruguay,URY,false,46667.5,7850.0
+2024,0910,"Ginger, turmeric, other spices",0,World,W00,false,19434782.569,17325291.245
+2024,0910,"Ginger, turmeric, other spices",8,Albania,ALB,false,1.0,0.3
+2024,0910,"Ginger, turmeric, other spices",32,Argentina,ARG,false,177696.0,72275.0
+2024,0910,"Ginger, turmeric, other spices",36,Australia,AUS,false,212555.317,36113.697
+2024,0910,"Ginger, turmeric, other spices",50,Bangladesh,BGD,false,4996636.96,4980430.0
+2024,0910,"Ginger, turmeric, other spices",56,Belgium,BEL,true,18388.258,1375.948
+2024,0910,"Ginger, turmeric, other spices",76,Brazil,BRA,false,259293.59,161070.0
+2024,0910,"Ginger, turmeric, other spices",96,Brunei Darussalam,BRN,false,46980.05,5393.612
+2024,0910,"Ginger, turmeric, other spices",116,Cambodia,KHM,false,3068.405,1179.875
+2024,0910,"Ginger, turmeric, other spices",124,Canada,CAN,false,21456.9,7213.48
+2024,0910,"Ginger, turmeric, other spices",144,Sri Lanka,LKA,false,552.78,37.2
+2024,0910,"Ginger, turmeric, other spices",156,China,CHN,false,210359.291,316767.539
+2024,0910,"Ginger, turmeric, other spices",162,Christmas Isds,CXR,false,12.2,20.0
+2024,0910,"Ginger, turmeric, other spices",203,Czechia,CZE,true,3900.0,100.0
+2024,0910,"Ginger, turmeric, other spices",208,Denmark,DNK,true,1.402,4.92
+2024,0910,"Ginger, turmeric, other spices",251,France,FRA,true,18949.924,8932.518
+2024,0910,"Ginger, turmeric, other spices",276,Germany,DEU,true,212271.877,42736.272
+2024,0910,"Ginger, turmeric, other spices",300,Greece,GRC,true,3400.0,2000.0
+2024,0910,"Ginger, turmeric, other spices",344,"China, Hong Kong SAR",HKG,false,125527.46,31678.515
+2024,0910,"Ginger, turmeric, other spices",364,Iran,IRN,false,195215.64,188455.0
+2024,0910,"Ginger, turmeric, other spices",368,Iraq,IRQ,false,164920.04,173420.533
+2024,0910,"Ginger, turmeric, other spices",376,Israel,ISR,false,13906.98,12500.0
+2024,0910,"Ginger, turmeric, other spices",380,Italy,ITA,true,63551.308,15045.339
+2024,0910,"Ginger, turmeric, other spices",392,Japan,JPN,false,930732.715,86258.418
+2024,0910,"Ginger, turmeric, other spices",400,Jordan,JOR,false,27000.0,23000.0
+2024,0910,"Ginger, turmeric, other spices",410,Rep. of Korea,KOR,false,237153.441,123815.615
+2024,0910,"Ginger, turmeric, other spices",414,Kuwait,KWT,false,60664.03,50685.0
+2024,0910,"Ginger, turmeric, other spices",422,Lebanon,LBN,false,150.0,15.0
+2024,0910,"Ginger, turmeric, other spices",428,Latvia,LVA,true,45600.0,17000.0
+2024,0910,"Ginger, turmeric, other spices",434,Libya,LBY,false,22064.0,22400.0
+2024,0910,"Ginger, turmeric, other spices",458,Malaysia,MYS,false,2372194.373,4777856.514
+2024,0910,"Ginger, turmeric, other spices",484,Mexico,MEX,false,61600.0,25000.0
+2024,0910,"Ginger, turmeric, other spices",490,"Other Asia, nes",S19,false,614317.304,445118.4
+2024,0910,"Ginger, turmeric, other spices",504,Morocco,MAR,false,4269.33,3000.0
+2024,0910,"Ginger, turmeric, other spices",512,Oman,OMN,false,15300.0,9000.0
+2024,0910,"Ginger, turmeric, other spices",528,Netherlands,NLD,true,249259.577,78806.651
+2024,0910,"Ginger, turmeric, other spices",554,New Zealand,NZL,false,912.466,93.5
+2024,0910,"Ginger, turmeric, other spices",586,Pakistan,PAK,false,428144.0,839142.0
+2024,0910,"Ginger, turmeric, other spices",608,Philippines,PHL,false,23774.66,2490.335
+2024,0910,"Ginger, turmeric, other spices",616,Poland,POL,true,11884.58,1378.3
+2024,0910,"Ginger, turmeric, other spices",626,Timor-Leste,TLS,false,3554.882,1273.229
+2024,0910,"Ginger, turmeric, other spices",634,Qatar,QAT,false,124.05,60.526
+2024,0910,"Ginger, turmeric, other spices",642,Romania,ROU,true,9407.4,3000.4
+2024,0910,"Ginger, turmeric, other spices",643,Russian Federation,RUS,false,47168.141,19080.83
+2024,0910,"Ginger, turmeric, other spices",682,Saudi Arabia,SAU,false,59911.998,45783.158
+2024,0910,"Ginger, turmeric, other spices",688,Serbia,SRB,false,34459.0,3456.35
+2024,0910,"Ginger, turmeric, other spices",699,India,IND,false,3035954.514,2934648.695
+2024,0910,"Ginger, turmeric, other spices",702,Singapore,SGP,false,1179350.349,308261.079
+2024,0910,"Ginger, turmeric, other spices",704,Viet Nam,VNM,false,570112.522,394919.973
+2024,0910,"Ginger, turmeric, other spices",724,Spain,ESP,true,235111.72,111897.797
+2024,0910,"Ginger, turmeric, other spices",740,Suriname,SUR,false,6351.95,427.0
+2024,0910,"Ginger, turmeric, other spices",760,Syria,SYR,false,3600.0,3000.0
+2024,0910,"Ginger, turmeric, other spices",764,Thailand,THA,false,79008.965,55200.0
+2024,0910,"Ginger, turmeric, other spices",784,United Arab Emirates,ARE,false,223033.59,126297.251
+2024,0910,"Ginger, turmeric, other spices",792,Türkiye,TUR,false,67316.25,63005.0
+2024,0910,"Ginger, turmeric, other spices",818,Egypt,EGY,false,179404.33,165220.361
+2024,0910,"Ginger, turmeric, other spices",826,United Kingdom,GBR,false,488896.54,130170.8
+2024,0910,"Ginger, turmeric, other spices",834,United Rep. of Tanzania,TZA,false,1500.0,3000.0
+2024,0910,"Ginger, turmeric, other spices",842,USA,USA,false,1356850.51,394779.315
+2024,1801,Cocoa beans,0,World,W00,false,80605077.193,13182176.338
+2024,1801,Cocoa beans,36,Australia,AUS,false,94.4,7.0
+2024,1801,Cocoa beans,251,France,FRA,true,750.172,67.984
+2024,1801,Cocoa beans,276,Germany,DEU,true,70119.774,9026.5
+2024,1801,Cocoa beans,392,Japan,JPN,false,114193.576,9428.923
+2024,1801,Cocoa beans,428,Latvia,LVA,true,14.8,3.5
+2024,1801,Cocoa beans,446,"China, Macao SAR",MAC,false,6.4,1.0
+2024,1801,Cocoa beans,458,Malaysia,MYS,false,79947163.064,13120349.1
+2024,1801,Cocoa beans,528,Netherlands,NLD,true,412464.675,39165.0
+2024,1801,Cocoa beans,616,Poland,POL,true,11.16,1.071
+2024,1801,Cocoa beans,682,Saudi Arabia,SAU,false,44.082,3.0
+2024,1801,Cocoa beans,702,Singapore,SGP,false,59685.45,4041.0
+2024,1801,Cocoa beans,757,Switzerland,CHE,false,100.5,8.0
+2024,1801,Cocoa beans,842,USA,USA,false,429.14,74.26
+2025,090111,Coffee,0,World,W00,false,2499987010.357,508614726.016
+2025,090111,Coffee,8,Albania,ALB,false,578285.3,115220.0
+2025,090111,Coffee,12,Algeria,DZA,false,171764775.183,38260200.0
+2025,090111,Coffee,36,Australia,AUS,false,15855701.542,2353098.15
+2025,090111,Coffee,48,Bahrain,BHR,false,16200.0,400.0
+2025,090111,Coffee,50,Bangladesh,BGD,false,8040.0,2000.0
+2025,090111,Coffee,51,Armenia,ARM,false,20127632.46,4315200.0
+2025,090111,Coffee,56,Belgium,BEL,true,302264620.09,61364290.0
+2025,090111,Coffee,96,Brunei Darussalam,BRN,false,23019.172,4309.0
+2025,090111,Coffee,100,Bulgaria,BGR,true,1744281.6,345600.0
+2025,090111,Coffee,116,Cambodia,KHM,false,213912.581,33728.15
+2025,090111,Coffee,124,Canada,CAN,false,35587911.916,4850428.0
+2025,090111,Coffee,132,Cabo Verde,CPV,false,73670.4,19200.0
+2025,090111,Coffee,156,China,CHN,false,94302302.367,14888969.55
+2025,090111,Coffee,203,Czechia,CZE,true,315230.677,25535.0
+2025,090111,Coffee,208,Denmark,DNK,true,1109317.678,140025.0
+2025,090111,Coffee,218,Ecuador,ECU,false,5361775.55,1236200.0
+2025,090111,Coffee,233,Estonia,EST,true,82770.0,18600.0
+2025,090111,Coffee,246,Finland,FIN,true,7960.0,800.0
+2025,090111,Coffee,251,France,FRA,true,26145856.85,4169000.0
+2025,090111,Coffee,268,Georgia,GEO,false,52694776.52,11549000.0
+2025,090111,Coffee,276,Germany,DEU,true,242946312.256,53671403.0
+2025,090111,Coffee,288,Ghana,GHA,false,3358.9,132.0
+2025,090111,Coffee,300,Greece,GRC,true,2673157.8,582950.0
+2025,090111,Coffee,344,"China, Hong Kong SAR",HKG,false,8346811.04,1722118.9
+2025,090111,Coffee,348,Hungary,HUN,true,60.0,9.0
+2025,090111,Coffee,364,Iran,IRN,false,14653251.995,3012860.0
+2025,090111,Coffee,372,Ireland,IRL,true,989880.0,134400.0
+2025,090111,Coffee,376,Israel,ISR,false,2704258.39,480000.0
+2025,090111,Coffee,380,Italy,ITA,true,57221097.052,12797041.0
+2025,090111,Coffee,392,Japan,JPN,false,61251828.891,9159380.72
+2025,090111,Coffee,398,Kazakhstan,KAZ,false,2858.3,603.5
+2025,090111,Coffee,400,Jordan,JOR,false,1777307.51,323100.0
+2025,090111,Coffee,410,Rep. of Korea,KOR,false,15810769.66,2533957.0
+2025,090111,Coffee,414,Kuwait,KWT,false,361435.0,48750.0
+2025,090111,Coffee,422,Lebanon,LBN,false,3511757.33,730800.0
+2025,090111,Coffee,428,Latvia,LVA,true,491358.72,46120.0
+2025,090111,Coffee,434,Libya,LBY,false,1096292.86,195400.0
+2025,090111,Coffee,442,Luxembourg,LUX,true,1180.0,58.0
+2025,090111,Coffee,446,"China, Macao SAR",MAC,false,2871853.28,556800.0
+2025,090111,Coffee,458,Malaysia,MYS,false,116413087.364,26580288.061
+2025,090111,Coffee,462,Maldives,MDV,false,11459.86,1201.45
+2025,090111,Coffee,484,Mexico,MEX,false,2287151.01,497100.0
+2025,090111,Coffee,490,"Other Asia, nes",S19,false,19509782.256,3362448.28
+2025,090111,Coffee,504,Morocco,MAR,false,40718091.844,8696263.7
+2025,090111,Coffee,508,Mozambique,MOZ,false,745.7,75.0
+2025,090111,Coffee,512,Oman,OMN,false,954369.51,165252.5
+2025,090111,Coffee,528,Netherlands,NLD,true,70504566.979,15352362.1
+2025,090111,Coffee,548,Vanuatu,VUT,false,18117.8,2774.4
+2025,090111,Coffee,554,New Zealand,NZL,false,2251151.683,294426.0
+2025,090111,Coffee,566,Nigeria,NGA,false,2307.87,486.0
+2025,090111,Coffee,579,Norway,NOR,false,847248.0,112800.0
+2025,090111,Coffee,586,Pakistan,PAK,false,158921.6,23020.0
+2025,090111,Coffee,608,Philippines,PHL,false,31668155.31,6431700.0
+2025,090111,Coffee,616,Poland,POL,true,2377373.45,489744.0
+2025,090111,Coffee,620,Portugal,PRT,true,8970143.48,1863400.0
+2025,090111,Coffee,626,Timor-Leste,TLS,false,59.22,21.0
+2025,090111,Coffee,634,Qatar,QAT,false,314700.39,32090.0
+2025,090111,Coffee,642,Romania,ROU,true,1596896.0,392000.0
+2025,090111,Coffee,643,Russian Federation,RUS,false,103061516.554,22012278.495
+2025,090111,Coffee,682,Saudi Arabia,SAU,false,4301459.269,347656.9
+2025,090111,Coffee,686,Senegal,SEN,false,423840.0,96000.0
+2025,090111,Coffee,699,India,IND,false,100925390.145,25277042.4
+2025,090111,Coffee,702,Singapore,SGP,false,21789230.03,4663172.12
+2025,090111,Coffee,703,Slovakia,SVK,true,26737.65,4160.0
+2025,090111,Coffee,704,Viet Nam,VNM,false,111594150.974,28836251.1
+2025,090111,Coffee,710,South Africa,ZAF,false,2034264.0,346800.0
+2025,090111,Coffee,724,Spain,ESP,true,31909664.8,6513400.0
+2025,090111,Coffee,729,Sudan,SDN,false,577485.98,134400.0
+2025,090111,Coffee,752,Sweden,SWE,true,540665.48,108000.0
+2025,090111,Coffee,757,Switzerland,CHE,false,7139.25,812.36
+2025,090111,Coffee,760,Syria,SYR,false,2886204.01,714600.0
+2025,090111,Coffee,764,Thailand,THA,false,35120831.56,7153925.93
+2025,090111,Coffee,784,United Arab Emirates,ARE,false,25545305.643,4467191.0
+2025,090111,Coffee,788,Tunisia,TUN,false,10688329.37,2434400.0
+2025,090111,Coffee,792,Türkiye,TUR,false,6929468.22,1447149.4
+2025,090111,Coffee,804,Ukraine,UKR,false,178875.0,19200.0
+2025,090111,Coffee,818,Egypt,EGY,false,188832338.574,41309832.5
+2025,090111,Coffee,826,United Kingdom,GBR,false,67005371.4,11583410.58
+2025,090111,Coffee,842,USA,USA,false,342011544.252,57159904.77
+2025,0904,Pepper,0,World,W00,false,248438295.678,35647983.172
+2025,0904,Pepper,4,Afghanistan,AFG,false,7000.0,2000.0
+2025,0904,Pepper,32,Argentina,ARG,false,29304.0,5000.0
+2025,0904,Pepper,36,Australia,AUS,false,92795.637,12117.06
+2025,0904,Pepper,50,Bangladesh,BGD,false,688354.912,131961.0
+2025,0904,Pepper,56,Belgium,BEL,true,23307.7,3000.0
+2025,0904,Pepper,90,Solomon Isds,SLB,false,400.65,29.88
+2025,0904,Pepper,116,Cambodia,KHM,false,16490.785,1747.64
+2025,0904,Pepper,124,Canada,CAN,false,68031.36,6487.52
+2025,0904,Pepper,156,China,CHN,false,27962149.002,4859214.0
+2025,0904,Pepper,170,Colombia,COL,false,620.5,50.0
+2025,0904,Pepper,204,Benin,BEN,false,35397.0,8370.0
+2025,0904,Pepper,214,Dominican Rep.,DOM,false,198239.0,25000.0
+2025,0904,Pepper,231,Ethiopia,ETH,false,20900.0,7200.0
+2025,0904,Pepper,251,France,FRA,true,12261529.615,1739733.4
+2025,0904,Pepper,262,Djibouti,DJI,false,769279.17,107900.0
+2025,0904,Pepper,276,Germany,DEU,true,5473475.974,570307.6
+2025,0904,Pepper,300,Greece,GRC,true,63731.0,19525.0
+2025,0904,Pepper,344,"China, Hong Kong SAR",HKG,false,1760468.462,198965.77
+2025,0904,Pepper,364,Iran,IRN,false,18547.86,3000.0
+2025,0904,Pepper,368,Iraq,IRQ,false,4059.0,1580.0
+2025,0904,Pepper,376,Israel,ISR,false,11850.0,1500.0
+2025,0904,Pepper,380,Italy,ITA,true,252138.29,21905.8
+2025,0904,Pepper,392,Japan,JPN,false,17097606.015,1748870.15
+2025,0904,Pepper,398,Kazakhstan,KAZ,false,4.8,0.2
+2025,0904,Pepper,400,Jordan,JOR,false,26297.5,3500.0
+2025,0904,Pepper,410,Rep. of Korea,KOR,false,10241334.407,1376324.6
+2025,0904,Pepper,458,Malaysia,MYS,false,8849922.0,1115878.35
+2025,0904,Pepper,480,Mauritius,MUS,false,8510.0,914.4
+2025,0904,Pepper,484,Mexico,MEX,false,451100.0,60000.0
+2025,0904,Pepper,490,"Other Asia, nes",S19,false,13235333.343,1472002.04
+2025,0904,Pepper,504,Morocco,MAR,false,69605.04,9752.25
+2025,0904,Pepper,512,Oman,OMN,false,345.2,76.0
+2025,0904,Pepper,524,Nepal,NPL,false,3257426.71,465560.0
+2025,0904,Pepper,528,Netherlands,NLD,true,7660636.27,847155.052
+2025,0904,Pepper,554,New Zealand,NZL,false,630.0,20.0
+2025,0904,Pepper,566,Nigeria,NGA,false,157645.13,24525.0
+2025,0904,Pepper,586,Pakistan,PAK,false,794119.22,232404.0
+2025,0904,Pepper,598,Papua New Guinea,PNG,false,8.738,3.0
+2025,0904,Pepper,608,Philippines,PHL,false,1108748.0,144049.0
+2025,0904,Pepper,616,Poland,POL,true,502890.0,72000.0
+2025,0904,Pepper,626,Timor-Leste,TLS,false,48211.89,19329.7
+2025,0904,Pepper,642,Romania,ROU,true,794.27,112.0
+2025,0904,Pepper,643,Russian Federation,RUS,false,1019675.0,150425.0
+2025,0904,Pepper,682,Saudi Arabia,SAU,false,181766.28,28166.2
+2025,0904,Pepper,699,India,IND,false,29281920.84,4652316.85
+2025,0904,Pepper,702,Singapore,SGP,false,14495938.835,1687187.0
+2025,0904,Pepper,703,Slovakia,SVK,true,2169.0,241.0
+2025,0904,Pepper,704,Viet Nam,VNM,false,40461740.314,7357573.1
+2025,0904,Pepper,705,Slovenia,SVN,true,207200.0,24000.0
+2025,0904,Pepper,710,South Africa,ZAF,false,875.0,105.0
+2025,0904,Pepper,724,Spain,ESP,true,547926.0,73500.0
+2025,0904,Pepper,752,Sweden,SWE,true,3725.0,85.0
+2025,0904,Pepper,757,Switzerland,CHE,false,2212.5,180.0
+2025,0904,Pepper,764,Thailand,THA,false,9320957.368,1181133.4
+2025,0904,Pepper,784,United Arab Emirates,ARE,false,535640.377,89193.88
+2025,0904,Pepper,792,Türkiye,TUR,false,161251.633,25000.23
+2025,0904,Pepper,818,Egypt,EGY,false,183528.0,54850.05
+2025,0904,Pepper,826,United Kingdom,GBR,false,1352779.24,153041.8
+2025,0904,Pepper,842,USA,USA,false,37409751.84,4851914.25
+2025,0905,Vanilla,0,World,W00,false,11616341.428,257777.487
+2025,0905,Vanilla,32,Argentina,ARG,false,1400.0,10.0
+2025,0905,Vanilla,36,Australia,AUS,false,144285.049,4122.3
+2025,0905,Vanilla,48,Bahrain,BHR,false,3965.03,43.0
+2025,0905,Vanilla,51,Armenia,ARM,false,1530.0,44.0
+2025,0905,Vanilla,56,Belgium,BEL,true,50936.48,1136.35
+2025,0905,Vanilla,116,Cambodia,KHM,false,4643.906,1126.97
+2025,0905,Vanilla,124,Canada,CAN,false,175924.747,3907.31
+2025,0905,Vanilla,152,Chile,CHL,false,3300.0,100.0
+2025,0905,Vanilla,156,China,CHN,false,289182.6,9796.82
+2025,0905,Vanilla,203,Czechia,CZE,true,16461.311,232.0
+2025,0905,Vanilla,208,Denmark,DNK,true,19166.0,140.0
+2025,0905,Vanilla,233,Estonia,EST,true,5772.5,50.05
+2025,0905,Vanilla,251,France,FRA,true,625591.992,6407.38
+2025,0905,Vanilla,276,Germany,DEU,true,521910.477,9086.82
+2025,0905,Vanilla,300,Greece,GRC,true,2500.0,30.0
+2025,0905,Vanilla,344,"China, Hong Kong SAR",HKG,false,55103.286,680.765
+2025,0905,Vanilla,348,Hungary,HUN,true,9051.25,70.25
+2025,0905,Vanilla,372,Ireland,IRL,true,1174.55,10.0
+2025,0905,Vanilla,376,Israel,ISR,false,9400.0,66.13
+2025,0905,Vanilla,380,Italy,ITA,true,113173.21,1396.48
+2025,0905,Vanilla,392,Japan,JPN,false,85295.39,1313.86
+2025,0905,Vanilla,400,Jordan,JOR,false,14914.5,202.0
+2025,0905,Vanilla,410,Rep. of Korea,KOR,false,180022.79,1645.3
+2025,0905,Vanilla,428,Latvia,LVA,true,56000.0,505.0
+2025,0905,Vanilla,446,"China, Macao SAR",MAC,false,260.78,19.586
+2025,0905,Vanilla,458,Malaysia,MYS,false,16883.9,145.16
+2025,0905,Vanilla,484,Mexico,MEX,false,95500.0,1250.0
+2025,0905,Vanilla,490,"Other Asia, nes",S19,false,8252.5,247.8
+2025,0905,Vanilla,528,Netherlands,NLD,true,330345.653,5846.488
+2025,0905,Vanilla,554,New Zealand,NZL,false,32525.0,474.5
+2025,0905,Vanilla,604,Peru,PER,false,16068.0,400.0
+2025,0905,Vanilla,608,Philippines,PHL,false,160.0,1.0
+2025,0905,Vanilla,616,Poland,POL,true,186476.42,2983.0
+2025,0905,Vanilla,620,Portugal,PRT,true,405.0,10.0
+2025,0905,Vanilla,634,Qatar,QAT,false,4625.0,25.0
+2025,0905,Vanilla,642,Romania,ROU,true,900.43,21.0
+2025,0905,Vanilla,643,Russian Federation,RUS,false,88574.819,1052.73
+2025,0905,Vanilla,682,Saudi Arabia,SAU,false,16517.165,2246.094
+2025,0905,Vanilla,699,India,IND,false,5980.0,100.0
+2025,0905,Vanilla,702,Singapore,SGP,false,54815.495,1106.249
+2025,0905,Vanilla,703,Slovakia,SVK,true,15306.1,313.65
+2025,0905,Vanilla,704,Viet Nam,VNM,false,24613.8,215.0
+2025,0905,Vanilla,757,Switzerland,CHE,false,14119.773,118.5
+2025,0905,Vanilla,764,Thailand,THA,false,10905.0,123.0
+2025,0905,Vanilla,784,United Arab Emirates,ARE,false,22933.51,155.025
+2025,0905,Vanilla,792,Türkiye,TUR,false,6835.444,85.1
+2025,0905,Vanilla,826,United Kingdom,GBR,false,16407.75,230.0
+2025,0905,Vanilla,842,USA,USA,false,8254924.82,198475.82
+2025,0905,Vanilla,860,Uzbekistan,UZB,false,1300.0,10.0
+2025,0906,Cinnamon,0,World,W00,false,97189064.647,25863154.306
+2025,0906,Cinnamon,32,Argentina,ARG,false,98165.01,43200.0
+2025,0906,Cinnamon,36,Australia,AUS,false,1678514.408,400683.8
+2025,0906,Cinnamon,50,Bangladesh,BGD,false,2186.926,1500.0
+2025,0906,Cinnamon,56,Belgium,BEL,true,684389.067,173716.0
+2025,0906,Cinnamon,76,Brazil,BRA,false,938912.43,329270.0
+2025,0906,Cinnamon,100,Bulgaria,BGR,true,24000.0,15000.0
+2025,0906,Cinnamon,116,Cambodia,KHM,false,1517.65,380.0
+2025,0906,Cinnamon,124,Canada,CAN,false,1780148.81,413738.6
+2025,0906,Cinnamon,152,Chile,CHL,false,21750.0,6134.0
+2025,0906,Cinnamon,156,China,CHN,false,68160.95,11704.0
+2025,0906,Cinnamon,188,Costa Rica,CRI,false,4180.0,1000.0
+2025,0906,Cinnamon,191,Croatia,HRV,true,49252.0,25000.0
+2025,0906,Cinnamon,196,Cyprus,CYP,true,46211.09,18000.0
+2025,0906,Cinnamon,203,Czechia,CZE,true,91300.0,34500.0
+2025,0906,Cinnamon,208,Denmark,DNK,true,70806.04,24000.0
+2025,0906,Cinnamon,214,Dominican Rep.,DOM,false,5319.0,2000.0
+2025,0906,Cinnamon,218,Ecuador,ECU,false,393.0,45.36
+2025,0906,Cinnamon,233,Estonia,EST,true,704455.0,119500.0
+2025,0906,Cinnamon,246,Finland,FIN,true,279750.0,125000.0
+2025,0906,Cinnamon,251,France,FRA,true,2399083.29,632531.0
+2025,0906,Cinnamon,276,Germany,DEU,true,1097782.726,305764.6
+2025,0906,Cinnamon,300,Greece,GRC,true,325895.76,88231.4
+2025,0906,Cinnamon,344,"China, Hong Kong SAR",HKG,false,12236.963,1404.58
+2025,0906,Cinnamon,348,Hungary,HUN,true,3000.0,600.0
+2025,0906,Cinnamon,364,Iran,IRN,false,556871.98,96820.0
+2025,0906,Cinnamon,376,Israel,ISR,false,428182.88,88025.0
+2025,0906,Cinnamon,380,Italy,ITA,true,476408.79,114128.5
+2025,0906,Cinnamon,392,Japan,JPN,false,149940.12,46491.7
+2025,0906,Cinnamon,398,Kazakhstan,KAZ,false,50708.1,26000.281
+2025,0906,Cinnamon,414,Kuwait,KWT,false,61336.75,11000.0
+2025,0906,Cinnamon,428,Latvia,LVA,true,41450.0,11000.0
+2025,0906,Cinnamon,458,Malaysia,MYS,false,2694802.139,1051594.0
+2025,0906,Cinnamon,462,Maldives,MDV,false,144.875,25.0
+2025,0906,Cinnamon,480,Mauritius,MUS,false,24864.0,6200.0
+2025,0906,Cinnamon,484,Mexico,MEX,false,7918.4,1814.4
+2025,0906,Cinnamon,490,"Other Asia, nes",S19,false,37322.307,14419.76
+2025,0906,Cinnamon,504,Morocco,MAR,false,5240.7,2000.0
+2025,0906,Cinnamon,524,Nepal,NPL,false,1842.0,272.16
+2025,0906,Cinnamon,528,Netherlands,NLD,true,11768920.23,2720842.0
+2025,0906,Cinnamon,554,New Zealand,NZL,false,17219.0,1844.32
+2025,0906,Cinnamon,566,Nigeria,NGA,false,7370.0,6000.0
+2025,0906,Cinnamon,579,Norway,NOR,false,192001.0,43000.0
+2025,0906,Cinnamon,591,Panama,PAN,false,103944.25,25000.0
+2025,0906,Cinnamon,600,Paraguay,PRY,false,29750.0,7000.0
+2025,0906,Cinnamon,608,Philippines,PHL,false,433180.5,65756.0
+2025,0906,Cinnamon,616,Poland,POL,true,1178950.23,342395.0
+2025,0906,Cinnamon,620,Portugal,PRT,true,1312022.0,254200.0
+2025,0906,Cinnamon,626,Timor-Leste,TLS,false,2841.417,665.3
+2025,0906,Cinnamon,634,Qatar,QAT,false,7350.0,1000.0
+2025,0906,Cinnamon,642,Romania,ROU,true,26835.61,17010.0
+2025,0906,Cinnamon,643,Russian Federation,RUS,false,508436.696,148306.255
+2025,0906,Cinnamon,682,Saudi Arabia,SAU,false,147651.0,21422.499
+2025,0906,Cinnamon,688,Serbia,SRB,false,25975.0,12000.0
+2025,0906,Cinnamon,699,India,IND,false,4737318.3,990570.0
+2025,0906,Cinnamon,702,Singapore,SGP,false,173087.587,34959.791
+2025,0906,Cinnamon,703,Slovakia,SVK,true,243.25,69.5
+2025,0906,Cinnamon,704,Viet Nam,VNM,false,7694159.11,3456906.6
+2025,0906,Cinnamon,705,Slovenia,SVN,true,172738.31,41003.0
+2025,0906,Cinnamon,710,South Africa,ZAF,false,14891.5,2133.64
+2025,0906,Cinnamon,724,Spain,ESP,true,211211.17,51506.5
+2025,0906,Cinnamon,740,Suriname,SUR,false,7072.5,4400.0
+2025,0906,Cinnamon,752,Sweden,SWE,true,1356440.75,271100.0
+2025,0906,Cinnamon,757,Switzerland,CHE,false,329.0,50.0
+2025,0906,Cinnamon,764,Thailand,THA,false,3524595.6,796915.6
+2025,0906,Cinnamon,792,Türkiye,TUR,false,529523.287,79660.2
+2025,0906,Cinnamon,826,United Kingdom,GBR,false,605161.12,92726.8
+2025,0906,Cinnamon,842,USA,USA,false,47472330.07,12131757.16
+2025,0906,Cinnamon,887,Yemen,YEM,false,3073.0,260.0
+2025,0907,Cloves,0,World,W00,false,221102755.653,39421925.97
+2025,0907,Cloves,4,Afghanistan,AFG,false,201106.03,26550.0
+2025,0907,Cloves,12,Algeria,DZA,false,559527.5,74200.0
+2025,0907,Cloves,24,Angola,AGO,false,51476.0,6800.0
+2025,0907,Cloves,32,Argentina,ARG,false,291562.27,57200.0
+2025,0907,Cloves,36,Australia,AUS,false,538898.09,81960.0
+2025,0907,Cloves,48,Bahrain,BHR,false,85120.0,11200.0
+2025,0907,Cloves,50,Bangladesh,BGD,false,9803419.08,1493580.0
+2025,0907,Cloves,56,Belgium,BEL,true,409348.639,44390.0
+2025,0907,Cloves,76,Brazil,BRA,false,178913.0,21300.0
+2025,0907,Cloves,100,Bulgaria,BGR,true,96800.0,11000.0
+2025,0907,Cloves,104,Myanmar,MMR,false,667600.0,114550.0
+2025,0907,Cloves,116,Cambodia,KHM,false,1610.8,150.0
+2025,0907,Cloves,120,Cameroon,CMR,false,9000.0,9000.0
+2025,0907,Cloves,124,Canada,CAN,false,648602.26,100835.0
+2025,0907,Cloves,152,Chile,CHL,false,1296773.75,178645.0
+2025,0907,Cloves,156,China,CHN,false,27910515.843,7912485.25
+2025,0907,Cloves,170,Colombia,COL,false,313055.66,66625.0
+2025,0907,Cloves,188,Costa Rica,CRI,false,79670.0,10000.0
+2025,0907,Cloves,196,Cyprus,CYP,true,38355.28,4500.0
+2025,0907,Cloves,204,Benin,BEN,false,609964.0,97400.0
+2025,0907,Cloves,214,Dominican Rep.,DOM,false,2367054.93,319082.0
+2025,0907,Cloves,218,Ecuador,ECU,false,72000.0,10000.0
+2025,0907,Cloves,231,Ethiopia,ETH,false,299292.0,61089.0
+2025,0907,Cloves,233,Estonia,EST,true,191500.0,20000.0
+2025,0907,Cloves,251,France,FRA,true,2564017.57,221765.0
+2025,0907,Cloves,262,Djibouti,DJI,false,718928.0,100000.0
+2025,0907,Cloves,268,Georgia,GEO,false,168068.57,24190.0
+2025,0907,Cloves,276,Germany,DEU,true,426531.5,82804.9
+2025,0907,Cloves,288,Ghana,GHA,false,45.75,50.0
+2025,0907,Cloves,300,Greece,GRC,true,107632.0,13500.0
+2025,0907,Cloves,324,Guinea,GIN,false,85260.0,11700.0
+2025,0907,Cloves,332,Haiti,HTI,false,1914645.53,253379.0
+2025,0907,Cloves,344,"China, Hong Kong SAR",HKG,false,51804.863,5647.94
+2025,0907,Cloves,348,Hungary,HUN,true,18900.0,4500.0
+2025,0907,Cloves,364,Iran,IRN,false,1934351.644,313140.0
+2025,0907,Cloves,368,Iraq,IRQ,false,1974762.98,574125.0
+2025,0907,Cloves,376,Israel,ISR,false,855737.82,146525.0
+2025,0907,Cloves,380,Italy,ITA,true,376554.214,51553.6
+2025,0907,Cloves,392,Japan,JPN,false,354351.03,60400.8
+2025,0907,Cloves,398,Kazakhstan,KAZ,false,159600.0,19000.0
+2025,0907,Cloves,400,Jordan,JOR,false,857120.02,377570.0
+2025,0907,Cloves,410,Rep. of Korea,KOR,false,347244.112,42142.0
+2025,0907,Cloves,414,Kuwait,KWT,false,836758.87,113920.0
+2025,0907,Cloves,422,Lebanon,LBN,false,46800.0,6000.0
+2025,0907,Cloves,428,Latvia,LVA,true,178125.0,25000.0
+2025,0907,Cloves,434,Libya,LBY,false,357912.0,66310.0
+2025,0907,Cloves,458,Malaysia,MYS,false,1301087.255,248208.67
+2025,0907,Cloves,462,Maldives,MDV,false,18855.875,4125.0
+2025,0907,Cloves,478,Mauritania,MRT,false,32719.0,4470.0
+2025,0907,Cloves,480,Mauritius,MUS,false,52556.0,7000.0
+2025,0907,Cloves,484,Mexico,MEX,false,2659823.56,398145.0
+2025,0907,Cloves,490,"Other Asia, nes",S19,false,432883.8,107827.05
+2025,0907,Cloves,504,Morocco,MAR,false,2683530.55,392935.0
+2025,0907,Cloves,524,Nepal,NPL,false,601545.2,117122.0
+2025,0907,Cloves,528,Netherlands,NLD,true,706185.321,258506.4
+2025,0907,Cloves,554,New Zealand,NZL,false,78180.0,8800.0
+2025,0907,Cloves,566,Nigeria,NGA,false,8031212.054,1198465.0
+2025,0907,Cloves,579,Norway,NOR,false,17802.0,2000.0
+2025,0907,Cloves,586,Pakistan,PAK,false,11510575.79,2067800.5
+2025,0907,Cloves,604,Peru,PER,false,3802155.35,504785.0
+2025,0907,Cloves,608,Philippines,PHL,false,297875.89,43010.0
+2025,0907,Cloves,616,Poland,POL,true,478699.69,90970.0
+2025,0907,Cloves,620,Portugal,PRT,true,552.5,50.0
+2025,0907,Cloves,626,Timor-Leste,TLS,false,2036.78,270.6
+2025,0907,Cloves,634,Qatar,QAT,false,85813.0,10700.0
+2025,0907,Cloves,642,Romania,ROU,true,173618.02,20504.0
+2025,0907,Cloves,643,Russian Federation,RUS,false,1421310.0,197795.0
+2025,0907,Cloves,682,Saudi Arabia,SAU,false,17607175.76,2423210.0
+2025,0907,Cloves,686,Senegal,SEN,false,1401028.61,200040.0
+2025,0907,Cloves,699,India,IND,false,57685261.578,10293705.25
+2025,0907,Cloves,702,Singapore,SGP,false,3723866.011,603235.46
+2025,0907,Cloves,704,Viet Nam,VNM,false,4548022.195,1004508.22
+2025,0907,Cloves,705,Slovenia,SVN,true,112980.29,16300.0
+2025,0907,Cloves,710,South Africa,ZAF,false,537310.88,98130.0
+2025,0907,Cloves,724,Spain,ESP,true,503215.0,65540.0
+2025,0907,Cloves,740,Suriname,SUR,false,2470.0,200.0
+2025,0907,Cloves,757,Switzerland,CHE,false,1068.85,170.0
+2025,0907,Cloves,760,Syria,SYR,false,142725.0,31500.0
+2025,0907,Cloves,764,Thailand,THA,false,875916.36,125584.0
+2025,0907,Cloves,768,Togo,TGO,false,1020300.0,141750.0
+2025,0907,Cloves,784,United Arab Emirates,ARE,false,21825194.63,3182580.0
+2025,0907,Cloves,792,Türkiye,TUR,false,3301075.1,599920.0
+2025,0907,Cloves,804,Ukraine,UKR,false,127685.5,20925.0
+2025,0907,Cloves,818,Egypt,EGY,false,3295401.07,627950.0
+2025,0907,Cloves,826,United Kingdom,GBR,false,698716.87,91400.4
+2025,0907,Cloves,842,USA,USA,false,8235185.57,964523.93
+2025,0907,Cloves,858,Uruguay,URY,false,12822.14,1500.0
+2025,0908,"Nutmeg, mace, cardamom",0,World,W00,false,266770245.66,41342313.366
+2025,0908,"Nutmeg, mace, cardamom",4,Afghanistan,AFG,false,25810.0,4450.0
+2025,0908,"Nutmeg, mace, cardamom",24,Angola,AGO,false,45990.0,6300.0
+2025,0908,"Nutmeg, mace, cardamom",32,Argentina,ARG,false,1638485.72,308050.0
+2025,0908,"Nutmeg, mace, cardamom",36,Australia,AUS,false,675067.351,80555.32
+2025,0908,"Nutmeg, mace, cardamom",48,Bahrain,BHR,false,41090.0,6700.0
+2025,0908,"Nutmeg, mace, cardamom",50,Bangladesh,BGD,false,4763048.062,334480.0
+2025,0908,"Nutmeg, mace, cardamom",56,Belgium,BEL,true,1579663.49,138411.5
+2025,0908,"Nutmeg, mace, cardamom",76,Brazil,BRA,false,1649578.28,230025.0
+2025,0908,"Nutmeg, mace, cardamom",104,Myanmar,MMR,false,272970.0,55000.0
+2025,0908,"Nutmeg, mace, cardamom",116,Cambodia,KHM,false,290.3,35.0
+2025,0908,"Nutmeg, mace, cardamom",124,Canada,CAN,false,1079873.6,119701.88
+2025,0908,"Nutmeg, mace, cardamom",152,Chile,CHL,false,78650.0,15000.0
+2025,0908,"Nutmeg, mace, cardamom",156,China,CHN,false,111915304.255,23891480.5
+2025,0908,"Nutmeg, mace, cardamom",170,Colombia,COL,false,127222.76,18000.0
+2025,0908,"Nutmeg, mace, cardamom",180,Dem. Rep. of the Congo,COD,false,189926.208,44750.0
+2025,0908,"Nutmeg, mace, cardamom",208,Denmark,DNK,true,386875.0,32500.0
+2025,0908,"Nutmeg, mace, cardamom",214,Dominican Rep.,DOM,false,521287.0,78350.0
+2025,0908,"Nutmeg, mace, cardamom",218,Ecuador,ECU,false,11025.0,1500.0
+2025,0908,"Nutmeg, mace, cardamom",231,Ethiopia,ETH,false,70500.0,23000.0
+2025,0908,"Nutmeg, mace, cardamom",251,France,FRA,true,1664955.41,147764.4
+2025,0908,"Nutmeg, mace, cardamom",262,Djibouti,DJI,false,118800.0,31000.0
+2025,0908,"Nutmeg, mace, cardamom",276,Germany,DEU,true,8134507.67,824703.5
+2025,0908,"Nutmeg, mace, cardamom",300,Greece,GRC,true,54045.21,6400.0
+2025,0908,"Nutmeg, mace, cardamom",332,Haiti,HTI,false,14700.0,2000.0
+2025,0908,"Nutmeg, mace, cardamom",344,"China, Hong Kong SAR",HKG,false,37219.05,2833.2
+2025,0908,"Nutmeg, mace, cardamom",348,Hungary,HUN,true,1.0,0.3
+2025,0908,"Nutmeg, mace, cardamom",364,Iran,IRN,false,671559.62,123085.0
+2025,0908,"Nutmeg, mace, cardamom",368,Iraq,IRQ,false,429509.33,130478.0
+2025,0908,"Nutmeg, mace, cardamom",376,Israel,ISR,false,79928.45,8825.0
+2025,0908,"Nutmeg, mace, cardamom",380,Italy,ITA,true,3951172.184,561250.0
+2025,0908,"Nutmeg, mace, cardamom",388,Jamaica,JAM,false,62698.8,13608.0
+2025,0908,"Nutmeg, mace, cardamom",392,Japan,JPN,false,7741726.187,576115.8
+2025,0908,"Nutmeg, mace, cardamom",398,Kazakhstan,KAZ,false,22500.0,6000.0
+2025,0908,"Nutmeg, mace, cardamom",400,Jordan,JOR,false,194084.14,40670.0
+2025,0908,"Nutmeg, mace, cardamom",410,Rep. of Korea,KOR,false,1379482.366,117770.5
+2025,0908,"Nutmeg, mace, cardamom",422,Lebanon,LBN,false,27000.0,4000.0
+2025,0908,"Nutmeg, mace, cardamom",428,Latvia,LVA,true,30965.247,14850.0
+2025,0908,"Nutmeg, mace, cardamom",458,Malaysia,MYS,false,972335.712,301950.5
+2025,0908,"Nutmeg, mace, cardamom",480,Mauritius,MUS,false,205.2,21.6
+2025,0908,"Nutmeg, mace, cardamom",484,Mexico,MEX,false,84525.0,10500.0
+2025,0908,"Nutmeg, mace, cardamom",490,"Other Asia, nes",S19,false,255818.4,37097.6
+2025,0908,"Nutmeg, mace, cardamom",504,Morocco,MAR,false,1941652.03,146265.0
+2025,0908,"Nutmeg, mace, cardamom",524,Nepal,NPL,false,334435.4,35225.0
+2025,0908,"Nutmeg, mace, cardamom",528,Netherlands,NLD,true,13367030.909,1352162.4
+2025,0908,"Nutmeg, mace, cardamom",566,Nigeria,NGA,false,634637.436,111771.0
+2025,0908,"Nutmeg, mace, cardamom",586,Pakistan,PAK,false,6480896.06,905820.0
+2025,0908,"Nutmeg, mace, cardamom",600,Paraguay,PRY,false,14600.0,2000.0
+2025,0908,"Nutmeg, mace, cardamom",604,Peru,PER,false,301285.0,39000.0
+2025,0908,"Nutmeg, mace, cardamom",608,Philippines,PHL,false,191435.5,29925.0
+2025,0908,"Nutmeg, mace, cardamom",616,Poland,POL,true,19850.0,5000.0
+2025,0908,"Nutmeg, mace, cardamom",626,Timor-Leste,TLS,false,3519.507,1904.0
+2025,0908,"Nutmeg, mace, cardamom",642,Romania,ROU,true,46322.01,5011.996
+2025,0908,"Nutmeg, mace, cardamom",643,Russian Federation,RUS,false,400188.21,81955.78
+2025,0908,"Nutmeg, mace, cardamom",682,Saudi Arabia,SAU,false,185755.0,25100.0
+2025,0908,"Nutmeg, mace, cardamom",686,Senegal,SEN,false,747411.05,101000.0
+2025,0908,"Nutmeg, mace, cardamom",699,India,IND,false,44387626.294,3282007.05
+2025,0908,"Nutmeg, mace, cardamom",702,Singapore,SGP,false,634741.076,82892.12
+2025,0908,"Nutmeg, mace, cardamom",704,Viet Nam,VNM,false,21779216.652,3613097.6
+2025,0908,"Nutmeg, mace, cardamom",705,Slovenia,SVN,true,338663.68,36000.0
+2025,0908,"Nutmeg, mace, cardamom",710,South Africa,ZAF,false,102499.0,19590.0
+2025,0908,"Nutmeg, mace, cardamom",724,Spain,ESP,true,1750508.93,184150.0
+2025,0908,"Nutmeg, mace, cardamom",757,Switzerland,CHE,false,206.5,20.0
+2025,0908,"Nutmeg, mace, cardamom",760,Syria,SYR,false,134545.0,37875.0
+2025,0908,"Nutmeg, mace, cardamom",764,Thailand,THA,false,2473830.129,278182.0
+2025,0908,"Nutmeg, mace, cardamom",784,United Arab Emirates,ARE,false,4444824.59,631208.0
+2025,0908,"Nutmeg, mace, cardamom",792,Türkiye,TUR,false,874706.083,152250.47
+2025,0908,"Nutmeg, mace, cardamom",804,Ukraine,UKR,false,106950.0,13500.0
+2025,0908,"Nutmeg, mace, cardamom",818,Egypt,EGY,false,2986138.26,442740.0
+2025,0908,"Nutmeg, mace, cardamom",826,United Kingdom,GBR,false,1555293.63,206469.48
+2025,0908,"Nutmeg, mace, cardamom",842,USA,USA,false,9361905.74,1133488.87
+2025,0908,"Nutmeg, mace, cardamom",858,Uruguay,URY,false,55925.98,9500.0
+2025,0908,"Nutmeg, mace, cardamom",887,Yemen,YEM,false,113250.0,27990.0
+2025,0910,"Ginger, turmeric, other spices",0,World,W00,false,17159522.424,12512987.015
+2025,0910,"Ginger, turmeric, other spices",32,Argentina,ARG,false,147720.69,52800.0
+2025,0910,"Ginger, turmeric, other spices",36,Australia,AUS,false,253934.015,41105.24
+2025,0910,"Ginger, turmeric, other spices",40,Austria,AUT,true,1.0,0.5
+2025,0910,"Ginger, turmeric, other spices",48,Bahrain,BHR,false,53.37,42.5
+2025,0910,"Ginger, turmeric, other spices",56,Belgium,BEL,true,51178.864,9966.4
+2025,0910,"Ginger, turmeric, other spices",76,Brazil,BRA,false,219749.82,120060.0
+2025,0910,"Ginger, turmeric, other spices",96,Brunei Darussalam,BRN,false,28709.13,2287.48
+2025,0910,"Ginger, turmeric, other spices",116,Cambodia,KHM,false,4912.76,2105.0
+2025,0910,"Ginger, turmeric, other spices",124,Canada,CAN,false,18492.35,6002.01
+2025,0910,"Ginger, turmeric, other spices",156,China,CHN,false,79402.1,199309.0
+2025,0910,"Ginger, turmeric, other spices",170,Colombia,COL,false,2.0,0.2
+2025,0910,"Ginger, turmeric, other spices",203,Czechia,CZE,true,3900.0,100.0
+2025,0910,"Ginger, turmeric, other spices",251,France,FRA,true,198175.898,40915.63
+2025,0910,"Ginger, turmeric, other spices",276,Germany,DEU,true,756663.185,124614.2
+2025,0910,"Ginger, turmeric, other spices",344,"China, Hong Kong SAR",HKG,false,110989.358,39783.79
+2025,0910,"Ginger, turmeric, other spices",364,Iran,IRN,false,217979.01,223970.0
+2025,0910,"Ginger, turmeric, other spices",368,Iraq,IRQ,false,62065.35,66770.0
+2025,0910,"Ginger, turmeric, other spices",380,Italy,ITA,true,396.0,60.0
+2025,0910,"Ginger, turmeric, other spices",392,Japan,JPN,false,775710.179,69392.52
+2025,0910,"Ginger, turmeric, other spices",400,Jordan,JOR,false,8380.0,8000.0
+2025,0910,"Ginger, turmeric, other spices",410,Rep. of Korea,KOR,false,190980.415,67034.3
+2025,0910,"Ginger, turmeric, other spices",414,Kuwait,KWT,false,201.5,310.0
+2025,0910,"Ginger, turmeric, other spices",458,Malaysia,MYS,false,2505348.195,4830119.846
+2025,0910,"Ginger, turmeric, other spices",462,Maldives,MDV,false,187.2,1.668
+2025,0910,"Ginger, turmeric, other spices",480,Mauritius,MUS,false,3280.0,400.0
+2025,0910,"Ginger, turmeric, other spices",484,Mexico,MEX,false,60000.0,25000.0
+2025,0910,"Ginger, turmeric, other spices",490,"Other Asia, nes",S19,false,1069288.51,792033.98
+2025,0910,"Ginger, turmeric, other spices",528,Netherlands,NLD,true,490785.003,111136.435
+2025,0910,"Ginger, turmeric, other spices",554,New Zealand,NZL,false,993.557,56.57
+2025,0910,"Ginger, turmeric, other spices",586,Pakistan,PAK,false,11655.0,15000.0
+2025,0910,"Ginger, turmeric, other spices",598,Papua New Guinea,PNG,false,222.04,45.0
+2025,0910,"Ginger, turmeric, other spices",608,Philippines,PHL,false,22860.47,3860.049
+2025,0910,"Ginger, turmeric, other spices",616,Poland,POL,true,61507.167,23437.7
+2025,0910,"Ginger, turmeric, other spices",626,Timor-Leste,TLS,false,3516.767,1420.1
+2025,0910,"Ginger, turmeric, other spices",634,Qatar,QAT,false,3376.95,915.5
+2025,0910,"Ginger, turmeric, other spices",642,Romania,ROU,true,20624.11,4105.1
+2025,0910,"Ginger, turmeric, other spices",643,Russian Federation,RUS,false,26104.896,5343.44
+2025,0910,"Ginger, turmeric, other spices",682,Saudi Arabia,SAU,false,24077.59,11042.06
+2025,0910,"Ginger, turmeric, other spices",688,Serbia,SRB,false,39287.4,3658.85
+2025,0910,"Ginger, turmeric, other spices",699,India,IND,false,5108456.32,3659644.0
+2025,0910,"Ginger, turmeric, other spices",702,Singapore,SGP,false,832075.064,248919.08
+2025,0910,"Ginger, turmeric, other spices",704,Viet Nam,VNM,false,414478.557,234588.3
+2025,0910,"Ginger, turmeric, other spices",724,Spain,ESP,true,40992.0,12000.9
+2025,0910,"Ginger, turmeric, other spices",740,Suriname,SUR,false,3182.57,212.0
+2025,0910,"Ginger, turmeric, other spices",757,Switzerland,CHE,false,536.5,110.0
+2025,0910,"Ginger, turmeric, other spices",764,Thailand,THA,false,331166.375,369367.2
+2025,0910,"Ginger, turmeric, other spices",784,United Arab Emirates,ARE,false,51009.403,48074.75
+2025,0910,"Ginger, turmeric, other spices",792,Türkiye,TUR,false,8932.0,560.0
+2025,0910,"Ginger, turmeric, other spices",818,Egypt,EGY,false,359857.9,383730.0
+2025,0910,"Ginger, turmeric, other spices",826,United Kingdom,GBR,false,431314.152,112992.0
+2025,0910,"Ginger, turmeric, other spices",834,United Rep. of Tanzania,TZA,false,50.0,50.0
+2025,0910,"Ginger, turmeric, other spices",842,USA,USA,false,2104759.734,540533.717
+2025,1801,Cocoa beans,0,World,W00,false,71124496.309,
+2025,1801,Cocoa beans,36,Australia,AUS,false,871.574,60.63
+2025,1801,Cocoa beans,40,Austria,AUT,true,3362.92,82.0
+2025,1801,Cocoa beans,50,Bangladesh,BGD,false,34.93,5.0
+2025,1801,Cocoa beans,56,Belgium,BEL,true,15088.1,792.0
+2025,1801,Cocoa beans,156,China,CHN,false,2.0,1.0
+2025,1801,Cocoa beans,208,Denmark,DNK,true,23.75,2.0
+2025,1801,Cocoa beans,251,France,FRA,true,1790.0,183.4
+2025,1801,Cocoa beans,276,Germany,DEU,true,39816.23,3066.81
+2025,1801,Cocoa beans,380,Italy,ITA,true,2370.732,168.5
+2025,1801,Cocoa beans,392,Japan,JPN,false,226509.083,15997.02
+2025,1801,Cocoa beans,458,Malaysia,MYS,false,70042451.23,8516638.0
+2025,1801,Cocoa beans,528,Netherlands,NLD,true,676180.09,57186.0
+2025,1801,Cocoa beans,682,Saudi Arabia,SAU,false,3300.0,300.0
+2025,1801,Cocoa beans,699,India,IND,false,15.25,5.0
+2025,1801,Cocoa beans,702,Singapore,SGP,false,50141.55,3780.3
+2025,1801,Cocoa beans,704,Viet Nam,VNM,false,2090.0,200.0
+2025,1801,Cocoa beans,757,Switzerland,CHE,false,21.9,7.3
+2025,1801,Cocoa beans,784,United Arab Emirates,ARE,false,57275.0,4500.0
+2025,1801,Cocoa beans,826,United Kingdom,GBR,false,0.0,
+2025,1801,Cocoa beans,842,USA,USA,false,3151.97,439.5

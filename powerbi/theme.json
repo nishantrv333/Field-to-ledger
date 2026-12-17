@@ -1,0 +1,35 @@
+{
+  "name": "Field to Ledger",
+  "dataColors": [
+    "#D08A2E",
+    "#2F8F68",
+    "#5B8FD6",
+    "#B9A48A",
+    "#E8795F",
+    "#4A574F"
+  ],
+  "background": "#050F09",
+  "foreground": "#F4F8F5",
+  "secondaryBackground": "#0C1910",
+  "tableAccent": "#DF9B44",
+  "good": "#2F8F68",
+  "neutral": "#DF9B44",
+  "bad": "#E8795F",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#F4F8F5"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#F2CF97"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#9CA89F"
+    }
+  }
+}

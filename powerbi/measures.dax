@@ -1,0 +1,106 @@
+// Field to Ledger: measures for Power BI
+// Load data/clean/*.csv first and set the relationships in powerbi/README.md.
+
+// ---------- Marketplace ----------
+Auction Value = SUM ( lots[total_usd] )
+
+Pounds = SUM ( lots[weight_lb] )
+
+Lots Sold = DISTINCTCOUNT ( lots[lot_id] )
+
+// Money divided by weight. Never average the price column.
+Average Price per lb = DIVIDE ( [Auction Value], [Pounds] )
+
+Top Price per lb = MAX ( lots[price_usd_lb] )
+
+Buyers = DISTINCTCOUNT ( purchases[buyer_id] )
+
+Estimated Spend = SUM ( purchases[est_spend_usd] )
+
+// Buyers in the selected year who bought the same origin in an earlier year.
+// Use it with one country and one year selected.
+Returning Buyers =
+VAR ThisYear = MAX ( lots[year] )
+VAR BuyersNow = VALUES ( purchases[buyer_id] )
+VAR BuyersBefore =
+    CALCULATETABLE (
+        VALUES ( purchases[buyer_id] ),
+        FILTER ( ALL ( lots[year] ), lots[year] < ThisYear )
+    )
+RETURN
+    COUNTROWS ( INTERSECT ( BuyersNow, BuyersBefore ) ) + 0
+
+Returning Buyer Share = DIVIDE ( [Returning Buyers], [Buyers] )
+
+// Past Indonesian buyers, not in the 2026 sale, still buying other origins
+Buyers to Call =
+VAR PastBuyers =
+    CALCULATETABLE (
+        VALUES ( purchases[buyer_id] ),
+        ALL ( lots ), lots[country] = "Indonesia", lots[year] < 2026
+    )
+VAR DecemberBuyers =
+    CALCULATETABLE (
+        VALUES ( purchases[buyer_id] ),
+        ALL ( lots ), lots[country] = "Indonesia", lots[year] = 2026
+    )
+VAR ActiveElsewhere =
+    CALCULATETABLE (
+        VALUES ( purchases[buyer_id] ),
+        ALL ( lots ), lots[country] <> "Indonesia", lots[year] >= 2025
+    )
+RETURN
+    COUNTROWS ( INTERSECT ( EXCEPT ( PastBuyers, DecemberBuyers ), ActiveElsewhere ) ) + 0
+
+// ---------- Price estimate ----------
+// Needs two what-if parameters: 'Cup Score' (87 to 92) and 'Lot lb' (33 to 1500)
+Estimated Price per lb =
+VAR Score = SELECTEDVALUE ( 'Cup Score'[Cup Score], 88.5 )
+VAR Pounds_ = SELECTEDVALUE ( 'Lot lb'[Lot lb], 330 )
+RETURN
+    EXP (
+        -19.208119 + 0.281982 * Score
+            + IF ( Score >= 90, 0.152520, 0 )
+            - 0.398123 * LN ( Pounds_ )
+    )
+
+// ---------- Exports ----------
+// The file holds a "World" row per crop and year, so leave it out of sums
+Export Value = CALCULATE ( SUM ( exports[fob_usd] ), KEEPFILTERS ( exports[partner] <> "World" ) )
+
+EU Export Share =
+DIVIDE ( CALCULATE ( [Export Value], KEEPFILTERS ( exports[is_eu] = TRUE () ) ), [Export Value] )
+
+Largest Destination Share =
+DIVIDE ( MAXX ( VALUES ( exports[partner] ), [Export Value] ), [Export Value] )
+
+Export Price per kg =
+DIVIDE ( [Export Value], CALCULATE ( SUM ( exports[net_kg] ), KEEPFILTERS ( exports[partner] <> "World" ) ) )
+
+// ---------- Sensors ----------
+Sensor Readings = SUM ( soil_hourly[readings] )
+
+Readings Held Back =
+CALCULATE (
+    [Sensor Readings],
+    KEEPFILTERS ( soil_hourly[moisture] < 2 ),
+    KEEPFILTERS ( soil_hourly[conductivity] <= 0 )
+)
+
+Reading Pass Rate = 1 - DIVIDE ( [Readings Held Back], [Sensor Readings] )
+
+// ---------- Settlement ----------
+Real Payments =
+CALCULATE ( COUNTROWS ( transfer_types ), KEEPFILTERS ( transfer_types[transfer_type] = "Payment" ) ) + 0
+
+Real Payment Value =
+CALCULATE ( SUM ( transfer_types[usd] ), KEEPFILTERS ( transfer_types[transfer_type] = "Payment" ) ) + 0
+
+Bot Share =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( transfer_types ), KEEPFILTERS ( transfer_types[transfer_type] = "Bot network" ) ),
+    COUNTROWS ( transfer_types )
+)
+
+Scam Transfers =
+CALCULATE ( COUNTROWS ( transfer_types ), KEEPFILTERS ( transfer_types[transfer_type] = "Copycat scam" ) ) + 0

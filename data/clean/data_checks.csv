@@ -1,0 +1,23 @@
+check_name,result,detail
+Every saved auction page gives lots,REVIEWED,"56 of 58 pages. No results table on the site for: indonesia-2024, taiwan-2023"
+Brazil 2026 auction total matches the organiser's figure,PASS,"$305,066 from 45 lots, announced $305,066 from 45"
+Peru 2026 auction total matches the organiser's figure,PASS,"$885,762 from 34 lots, announced $885,762 from 34"
+Indonesia 2026 auction total matches the organiser's figure,PASS,"$291,323 from 28 lots, announced $291,504 from 28"
+Indonesia 2021 auction total matches the organiser's figure,PASS,"$360,343 from 26 lots, announced $360,343 from 26"
+No duplicate lots,PASS,0 duplicates
+Every Indonesian lot has a province,PASS,0 main-auction lots without one
+Scores and prices are in range,PASS,"scores 85.13 to 93.62, lowest price $4.0/lb"
+Weight x price equals the published total,PASS,"33 lots (Ethiopia 2022, Mexico 2023) had a weight that did not fit its price and total, so it was recomputed"
+Buyer spend adds up to auction value,PASS,"$23,268,911 both ways"
+Buyer names merged,PASS,"1,275 spellings became 843 companies"
+Buyer home country known,REVIEWED,"known for 61% of spend; the rest is left blank, not guessed"
+Export destinations add up to the world total,PASS,largest gap 0.0000% across 8 crops and 5 years
+Export weights reported,REVIEWED,"4 of 2,367 rows have no weight, so their price per kg is left blank"
+Sensor files are identical to the published originals,PASS,SHA-256 checksums match for all 5 files
+No duplicate sensor readings,PASS,"0 duplicates in 47,894 soil readings"
+Soil readings are physically possible,REVIEWED,"8,025 of 47,894 readings are impossible, nearly all on line 1 from 29 September. Excluded from the moisture comparison"
+Sensor network counts agree,PASS,"9,880 stations in both the summary and the map data"
+No duplicate blockchain transfers,PASS,"7,544 transfers, 0 duplicates"
+No holes in the 30 days of transfers,PASS,"longest quiet spell 7.2 hours. Three windows hit the explorer's 1,000-row limit and were refilled"
+Rupiah token holds its peg,PASS,1 IDRX = 0.9997 rupiah at the market rate
+Token balances fit inside the supply on Base,REVIEWED,"top 50 balances add to 2.3x the explorer's supply figure, so holder concentration is not reported"
