@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field to Ledger</title>
+<meta name="description" content="Trade, farm sensor and on-chain data in one interactive view. Real public data on Indonesian coffee, exports, soil sensors and rupiah stablecoin payments.">
+<meta property="og:title" content="Field to Ledger"><meta property="og:description" content="Trade, farm sensor and on-chain data in one interactive view.">
+<meta property="og:image" content="https://nishantrv333.github.io/field-to-ledger/img/preview.png"><meta property="og:type" content="website">
+<meta name="theme-color" content="#040d08">
+<style>
+@font-face{font-family:Geist;src:url(data:font/woff2;base64,{{GEIST}}) format("woff2");font-weight:100 900;font-display:block}
+@font-face{font-family:"Geist Mono";src:url(data:font/woff2;base64,{{MONO}}) format("woff2");font-weight:100 900;font-display:block}
+:root{color-scheme:dark;--bg:#040d08;--card:#050f09;--raise:#0c1910;--line:#1b2820;--line2:#2b3b31;--ink:#f4f8f5;--mute:#9ca89f;--green:#86c695;--amber:#df9b44;--cream:#f2cf97;--tint:#2a190a;--m1:#d08a2e;--m2:#2f8f68;--m3:#5b8fd6;--off:#4a574f;--land:#13261a}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg)}
+body{font:400 16px/1.5 Geist,system-ui,sans-serif;color:var(--ink);background:var(--bg);min-height:100dvh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+[hidden]{display:none!important}
+a{color:inherit}
+
+header{position:sticky;top:0;z-index:20;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:14px 32px;background:rgba(4,13,8,.82);backdrop-filter:blur(14px)}
+.mark{display:flex;align-items:center;gap:10px;font-weight:600;font-size:18px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.mark svg{width:26px;height:26px}
+nav{display:flex;gap:2px;padding:4px;border:1px solid var(--line2);border-radius:999px;background:var(--raise)}
+nav a{padding:8px 17px;border-radius:999px;text-decoration:none;color:var(--mute);font-size:14.5px;white-space:nowrap;transition:color .15s,background .15s}
+nav a:hover{color:var(--ink)}
+nav a[aria-current]{color:var(--ink);background:#1b3124}
+header>.btn{justify-self:end}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid var(--amber);background:var(--amber);color:#341e0c;font-weight:600;font-size:15px;white-space:nowrap;text-decoration:none;transition:background .15s,border-color .15s}
+.btn:hover{background:#eaae60;border-color:#eaae60}
+.btn.ghost{background:transparent;border-color:var(--line2);color:var(--ink);font-weight:500}
+.btn.ghost:hover{border-color:var(--amber)}
+.btn.round{padding:0;width:44px}
+.btn svg{width:17px;height:17px;flex:none}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{min-height:38px;padding:0 15px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--mute);font-size:14px;white-space:nowrap;transition:.15s}
+.chip:hover{color:var(--ink);border-color:var(--off)}
+.chip[aria-pressed=true]{background:var(--tint);border-color:#7a4f1e;color:var(--cream)}
+.chip i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;background:var(--c)}
+.chip[aria-pressed=false] i{opacity:.35}
+.seg{align-self:start;justify-self:start;display:inline-flex;padding:4px;border:1px solid var(--line2);border-radius:999px;background:var(--raise)}
+.seg button{min-height:38px;padding:0 17px;border:0;border-radius:999px;background:none;color:var(--mute);font-size:14.5px;font-weight:500}
+.seg button[aria-pressed=true]{background:var(--amber);color:#341e0c;font-weight:600}
+
+main{flex:1;width:100%;max-width:1440px;margin:auto;padding:14px 32px 24px;display:flex}
+.view{scroll-margin-top:120px;flex:1;display:grid;grid-template-columns:minmax(330px,400px) minmax(0,1fr);gap:36px;min-width:0}
+.side{display:flex;flex-direction:column;gap:20px;justify-content:center;min-width:0}
+.eyebrow{color:var(--green);font-size:13.5px;font-weight:500;letter-spacing:.05em;text-transform:uppercase}
+h1{font-size:clamp(34px,3.5vw,50px);line-height:1.07;letter-spacing:-.032em;font-weight:700;text-wrap:balance;margin-top:8px}
+h1 em{font-style:normal;position:relative;display:inline-block;white-space:nowrap;background:linear-gradient(90deg,#f2c27c,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.09em}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:4px;background:var(--amber)}
+.sub{color:var(--mute);font-size:17px;margin-top:14px;max-width:38ch}
+.stage{position:relative;min-height:560px;border:1px solid var(--line);border-radius:18px;background:radial-gradient(90% 70% at 60% 45%,#0a1a10,var(--card) 75%);overflow:hidden}
+.stage>svg,.stage>canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#tr-key{top:auto;bottom:128px;flex-direction:column}
+.big{position:absolute;right:22px;top:14px;text-align:right;pointer-events:none;color:var(--mute);font-size:14px}.big b{display:block;font:600 38px/1.1 "Geist Mono",monospace;letter-spacing:-.05em;color:var(--ink)}
+.note{position:absolute;left:18px;bottom:13px;color:var(--mute);font-size:13px;pointer-events:none}
+.key{position:absolute;left:18px;top:15px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13.5px;color:var(--mute);pointer-events:none}
+.key i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:7px;background:var(--c)}
+
+label.sl{display:block}
+.sl>span{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:var(--mute)}
+.sl output{color:var(--ink);font-weight:600;font-family:"Geist Mono",monospace;font-size:15.5px}
+input[type=range]{width:100%;height:36px;margin:0;background:none;appearance:none;-webkit-appearance:none;cursor:pointer;--p:50%}
+input[type=range]::-webkit-slider-runnable-track{height:5px;border-radius:9px;background:linear-gradient(90deg,var(--amber) var(--p),var(--line2) var(--p))}
+input[type=range]::-moz-range-track{height:5px;border-radius:9px;background:linear-gradient(90deg,var(--amber) var(--p),var(--line2) var(--p))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-9.5px;border-radius:50%;background:var(--amber);border:5px solid #341e0c;box-shadow:0 0 0 1px var(--amber),0 0 18px rgba(223,155,68,.5)}
+input[type=range]::-moz-range-thumb{width:15px;height:15px;border-radius:50%;background:var(--amber);border:5px solid #341e0c;box-shadow:0 0 0 1px var(--amber),0 0 18px rgba(223,155,68,.5)}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:10px}
+.stat{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:13px 15px}
+.stat b{display:block;font:600 25px/1.15 "Geist Mono",monospace;letter-spacing:-.04em;color:var(--ink);white-space:nowrap}
+.stat span{display:block;color:var(--mute);font-size:13.5px;line-height:1.35;margin-top:5px}
+.stat.hot{border-color:#7a4f1e;background:#180f06}.stat.hot b{color:var(--cream)}
+
+.trail{position:relative;display:grid;gap:12px}
+.trail::before{content:"";position:absolute;left:39px;top:24px;bottom:24px;width:2px;background:repeating-linear-gradient(var(--amber) 0 8px,transparent 8px 17px);animation:run 1.1s linear infinite;background-size:100% 17px}
+@keyframes run{to{background-position:0 17px}}
+.hop{position:relative;display:grid;grid-template-columns:44px 1fr;gap:15px;align-items:center;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:13px 17px}
+.hop .ic{width:44px;height:44px;border-radius:13px;background:#0f2b1c;color:var(--green);display:grid;place-items:center}
+.hop svg{width:21px;height:21px}
+.hop b{font:600 22px/1.2 "Geist Mono",monospace;letter-spacing:-.04em}
+.hop p{color:var(--mute);font-size:14px;line-height:1.38}
+
+.tops{display:grid;gap:9px;list-style:none;padding:0;font-size:14.5px}
+.tops li{display:grid;grid-template-columns:104px 1fr 62px;gap:12px;align-items:center}
+.tops li>span:first-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tops u{display:block;height:8px;border-radius:8px;background:var(--m2);min-width:3px;transition:width .5s}
+.tops li.eu u{background:var(--m1)}
+.tops b{font:500 14px "Geist Mono",monospace;text-align:right}
+
+.who{border:1px solid #7a4f1e;border-radius:16px;background:#180f06;padding:15px 18px}
+.who h2{font-size:18px;letter-spacing:-.01em;font-weight:600}
+.who p{color:#c5b299;font-size:14.5px;margin-top:3px}
+.quiz{display:grid;gap:11px}
+.quiz div{display:grid;grid-template-columns:82px 1fr auto;gap:10px;align-items:baseline;font-size:15px;color:var(--mute)}
+.quiz b{font:600 20px "Geist Mono",monospace;letter-spacing:-.04em;color:var(--ink)}
+
+#plan{grid-template-columns:minmax(300px,360px) minmax(0,1fr)}
+.todo{display:grid;gap:10px;align-content:center;list-style:none;padding:0}
+.todo li{display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:18px;align-items:center;border:1px solid var(--line);border-radius:16px;background:var(--card);padding:11px 18px}
+.todo .ic{width:44px;height:44px;border-radius:13px;background:#0f2b1c;color:var(--green);display:grid;place-items:center}
+.todo svg{width:21px;height:21px}
+.todo h2{font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.3}
+.todo p{color:var(--mute);font-size:14.5px;line-height:1.4}
+.todo b{font:600 23px "Geist Mono",monospace;letter-spacing:-.04em;color:var(--cream);text-align:right;white-space:nowrap}
+
+footer{padding:12px 32px 18px;max-width:1440px;width:100%;margin:auto;display:flex;flex-wrap:wrap;gap:4px 22px;color:var(--mute);font-size:13.5px}
+footer a{text-underline-offset:3px}
+#tip{position:fixed;z-index:50;pointer-events:none;max-width:250px;padding:9px 13px;border-radius:12px;background:#12231a;border:1px solid var(--line2);font-size:13.5px;line-height:1.4;box-shadow:0 8px 28px rgba(0,0,0,.5);opacity:0;transition:opacity .12s}
+#tip b{display:block;color:var(--ink)}#tip{color:var(--mute)}
+dialog{margin:auto;width:min(680px,calc(100vw - 32px));max-height:86dvh;border:1px solid var(--line2);border-radius:20px;background:var(--card);color:var(--ink);padding:28px 30px}
+dialog::backdrop{background:rgba(2,7,4,.75);backdrop-filter:blur(5px)}
+dialog h2{font-size:25px;letter-spacing:-.02em}
+dialog .x{float:right}
+dialog dl{display:grid;grid-template-columns:auto 1fr;gap:9px 22px;margin:20px 0;font-size:14.5px}
+dialog dt{font-weight:600}dialog dd{color:var(--mute)}
+dialog p{color:var(--mute);font-size:14.5px;margin-top:10px}
+
+svg text{font-family:Geist,sans-serif;fill:var(--mute);font-size:13px}
+svg text.hi{fill:var(--ink);font-weight:600}
+svg text.num{font-family:"Geist Mono",monospace;font-weight:600;fill:var(--ink)}
+.dot{cursor:pointer;transition:fill .2s,opacity .2s}
+.flow{fill:none;stroke-dasharray:7 8;animation:flow 1.1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-15}}
+.ping{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}
+@keyframes ping{from{transform:scale(1);opacity:.9}to{transform:scale(4.2);opacity:0}}
+
+@media(max-width:1100px){nav a{padding:8px 12px}.view{gap:24px;grid-template-columns:minmax(300px,350px) minmax(0,1fr)}header{padding:14px 20px}main{padding:10px 20px 20px}}
+@media(max-width:900px){
+ header{grid-template-columns:1fr auto;padding:10px 16px;backdrop-filter:none;background:var(--bg)}header .btn{min-height:40px}
+ nav{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));overflow-x:auto;scrollbar-width:none;z-index:30;box-shadow:0 8px 30px rgba(0,0,0,.7)}nav::-webkit-scrollbar{display:none}
+ nav a{flex:none;padding:10px 15px}
+ main{padding:6px 16px 14px}
+ .view,#plan{grid-template-columns:minmax(0,1fr);gap:15px;align-content:start}
+ .side{display:contents}.side>*{order:2}.view>.side>:first-child{order:0}.stage{order:1;min-height:0;height:min(98vw,430px)}.todo{order:3}
+ h1{font-size:33px}.sub{font-size:15.500px;margin-top:8px}#tr-key{bottom:92px;font-size:12.500px;gap:3px}
+ .hop{padding:10px 14px}.trail{gap:10px}
+ footer{padding:8px 16px calc(84px + env(safe-area-inset-bottom))}
+ .todo li{grid-template-columns:44px minmax(0,1fr) auto;gap:4px 14px;padding:14px 15px}.todo li>div:nth-child(2){grid-column:2/-1}.todo li>div:nth-child(3){grid-column:2;text-align:left!important}.todo b{font-size:20px;text-align:left}.todo .btn{min-height:40px;align-self:end}
+ dialog{padding:22px 20px}dialog dl{grid-template-columns:1fr;gap:2px}dialog dd{margin-bottom:10px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <a class="mark" href="#trace"><svg viewBox="0 0 26 26" fill="none" aria-hidden="true"><path d="M5 20.5C5 12 10 5.5 21 5.5 21 15 14.500 20.500 5 20.500Z" stroke="#df9b44" stroke-width="2" stroke-linejoin="round"/><circle cx="5" cy="20.500" r="2.600" fill="#df9b44"/><circle cx="12.300" cy="13.500" r="2.200" fill="#86c695"/></svg>Field to Ledger</a>
+ <nav aria-label="Views"><a href="#trace">Trace</a><a href="#buyers">Buyers</a><a href="#price">Price</a><a href="#exports">Exports</a><a href="#sensors">Sensors</a><a href="#chain">On-chain</a><a href="#plan">Plan</a></nav>
+ <button class="btn" id="open-src">Sources</button>
+</header>
+
+<main>
+<section class="view" id="trace">
+ <div class="side">
+  <div><p class="eyebrow">Trade + sensors + on-chain</p><h1>24 winning farms. No live <em>sensor nearby.</em></h1><p class="sub">Pick a coffee lot. Follow it through three data sources.</p></div>
+  <div class="row"><button class="btn ghost round" id="tr-prev" aria-label="Previous lot"></button><button class="btn" id="tr-play"></button><button class="btn ghost round" id="tr-next" aria-label="Next lot"></button></div>
+  <div class="trail" aria-live="polite">
+   <div class="hop"><span class="ic" data-i="tag"></span><div><b id="h-price"></b><p id="h-price-t"></p></div></div>
+   <div class="hop"><span class="ic" data-i="radio"></span><div><b id="h-km"></b><p>to the nearest live weather station</p></div></div>
+   <div class="hop"><span class="ic" data-i="link"></span><div><b id="h-pay"></b><p id="h-pay-t"></p></div></div>
+  </div>
+ </div>
+ <div class="stage" id="st-trace"><div class="key" id="tr-key"><span><i style="--c:var(--m2)"></i>Winning farm</span><span><i style="--c:var(--amber)"></i>Live station</span></div></div>
+</section>
+
+<section class="view" id="buyers" hidden>
+ <div class="side">
+  <div><p class="eyebrow">Trade data</p><h1 id="b-title">28 past buyers now <em>buy elsewhere.</em></h1><p class="sub">How many can you call this month?</p></div>
+  <label class="sl"><span>Calls, biggest spender first<output id="o-calls"></output></span><input type="range" id="s-calls" min="1" max="28" value="8"></label>
+  <div class="stats"><div class="stat hot"><b id="b-reach"></b><span>spend since 2025 within reach</span></div><div class="stat"><b id="b-share"></b><span>of what all 28 spent</span></div></div>
+  <div class="who" aria-live="polite"><h2 id="w-name"></h2><p id="w-text"></p></div>
+  <div class="seg"><button id="b-past" aria-pressed="true">Past buyers</button><button id="b-new" aria-pressed="false">New prospects</button></div>
+ </div>
+ <div class="stage" id="st-buyers"><p class="note">Bigger bubble, bigger spend. Tap one.</p></div>
+</section>
+
+<section class="view" id="price" hidden>
+ <div class="side">
+  <div><p class="eyebrow">Trade data</p><h1 id="p-title"></h1></div>
+  <div class="seg"><button id="p-lab" aria-pressed="true">Price a lot</button><button id="p-game" aria-pressed="false">Beat the model</button></div>
+  <div id="lab" class="side" style="gap:15px">
+   <label class="sl"><span>Cup score<output id="o-score"></output></span><input type="range" id="s-score" min="87" max="92" step=".25" value="89.5"></label>
+   <label class="sl"><span>Lot size<output id="o-lb"></output></span><input type="range" id="s-lb" min="70" max="460" step="10" value="330"></label>
+   <div class="stats"><div class="stat hot"><b id="p-lb"></b><span>a pound</span></div><div class="stat"><b id="p-lot"></b><span>for the lot</span></div></div>
+   <button class="chip" id="p-split" aria-pressed="false" style="align-self:start">Sell one 15 kg box apart</button>
+   <p class="sub" id="p-text" style="margin:0;font-size:15px" aria-live="polite"></p>
+  </div>
+  <div id="game" class="side" style="gap:15px" hidden>
+   <div class="who"><h2 id="g-name"></h2><p id="g-text"></p></div>
+   <label class="sl"><span>Your guess, a pound<output id="o-guess"></output></span><input type="range" id="s-guess" min="0" max="100" value="40"></label>
+   <button class="btn" id="g-go" style="align-self:start"></button>
+   <div class="quiz" id="g-out" aria-live="polite"></div>
+  </div>
+ </div>
+ <div class="stage" id="st-price"><canvas></canvas></div>
+</section>
+
+<section class="view" id="exports" hidden>
+ <div class="side">
+  <div><p class="eyebrow">Trade data</p><h1 id="x-title" aria-live="polite"></h1></div>
+  <div class="row" id="x-crops"></div>
+  <button class="btn" id="x-play" style="align-self:start"></button>
+  <ul class="tops" id="x-top"></ul>
+  <div class="stats"><div class="stat"><b id="x-total"></b><span id="x-when"></span></div><div class="stat hot"><b id="x-eu"></b><span>goes to the EU</span></div></div>
+  <p class="sub" id="x-rule" style="margin:0;font-size:15px"></p>
+ </div>
+ <div class="stage" id="st-exports"><div class="key"><span><i style="--c:var(--m1)"></i>EU</span><span><i style="--c:var(--m2)"></i>Rest of the world</span></div></div>
+</section>
+
+<section class="view" id="sensors" hidden>
+ <div class="side">
+  <div><p class="eyebrow">Sensor data</p><h1 id="s-title"></h1></div>
+  <div class="seg"><button id="s-fault" aria-pressed="true">Catch the fault</button><button id="s-cover" aria-pressed="false">Place stations</button></div>
+  <div id="fault" class="side" style="gap:15px">
+   <label class="sl"><span>Alarm if moisture is under<output id="o-th"></output></span><input type="range" id="s-th" min="1" max="22" value="2"></label>
+   <label class="sl"><span>for at least<output id="o-hr"></output></span><input type="range" id="s-hr" min="1" max="24" value="1"></label>
+   <div class="stats"><div class="stat hot"><b id="f-time"></b><span>to catch the fault</span></div><div class="stat"><b id="f-false"></b><span>false alarms</span></div></div>
+   <p class="sub" id="f-text" style="margin:0;font-size:15px" aria-live="polite"></p>
+   <div class="row"><button class="btn" id="f-play"></button><button class="btn ghost" id="f-best">Best setting</button></div>
+  </div>
+  <div id="cover" class="side" style="gap:17px" hidden>
+   <p class="sub" style="margin:0">Tap the map to add a station. Each covers 25 km.</p>
+   <div class="stats"><div class="stat hot"><b id="c-farms"></b><span>farms covered</span></div><div class="stat"><b id="c-value"></b><span>of lot value covered</span></div></div>
+   <div class="row"><button class="btn" id="c-best">Best 3 spots</button><button class="btn ghost" id="c-clear">Clear</button></div>
+  </div>
+ </div>
+ <div class="stage" id="st-sensors"></div>
+</section>
+
+<section class="view" id="chain" hidden>
+ <div class="side">
+  <div><p class="eyebrow">On-chain data</p><h1>Half of all activity is <em>one bot.</em></h1><p class="sub">IDRX is a rupiah stablecoin. One wallet makes half its transfers, through 151 others.</p></div>
+  <button class="btn" id="n-strip" style="align-self:start"></button>
+  <div class="row" id="n-kinds"></div>
+  <label class="sl"><span>Lot to pay for<output id="o-pay"></output></span><input type="range" id="s-pay" min="0" max="100" value="64"></label>
+  <div class="stats"><div class="stat hot"><b id="n-big"></b><span>payments this large in a month</span></div><div class="stat"><b id="n-share"></b><span>of a month of payments</span></div></div>
+ </div>
+ <div class="stage" id="st-chain"><canvas></canvas><div class="big"><b id="n-left"></b><span id="n-what"></span></div></div>
+</section>
+
+<section class="view" id="plan" hidden>
+ <div class="side">
+  <div><p class="eyebrow">From data to action</p><h1>Your <em>action plan.</em></h1><p class="sub">Built from the choices you made on each screen.</p></div>
+  <div class="row"><button class="btn" id="copy">Copy the plan</button></div>
+ </div>
+ <ol class="todo" id="todo"></ol>
+</section>
+</main>
+
+<footer><span>Nishant Vatnal, 17 December 2026</span><a href="https://www.linkedin.com/in/nishant-vatnal">LinkedIn</a><a href="https://github.com/nishantrv333/field-to-ledger">Code</a><span>Real public data. Not linked to any company shown.</span></footer>
+<div id="tip" role="status"></div>
+
+<dialog id="src" aria-labelledby="src-h">
+ <form method="dialog"><button class="btn ghost round x" aria-label="Close"></button></form>
+ <h2 id="src-h">Sources and limits</h2>
+ <dl id="src-list"></dl>
+ <p id="src-checks"></p>
+ <p>Auction coffee is the top of the market. Companies that share a lot are given equal parts, so spend is an estimate. The soil sensors are on a farm in Italy. The bot is found by its pattern: one wallet funds 151 others with about $40 each, they make small trades for a few days, and most send the money back. Farm places are district centres. A live station means one on WeatherXM, so other networks are not counted. A real payment leaves out bots, trading, scams, dust and money passed straight on. Some may still be one person moving their own money.</p>
+</dialog>
+
+<script>
+const D=/*DATA*/;
+</script>
+<script>
+/* ---------- helpers ---------- */
+const $=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const num=x=>Math.round(x).toLocaleString('en-US');
+const usd=x=>x>=1e6?'$'+(x/1e6).toFixed(2)+'M':x>=1e4?'$'+Math.round(x/1e3)+'K':'$'+num(x);
+const perLb=x=>'$'+(x<100?x.toFixed(2):Math.round(x));
+const pct=x=>Math.round(x*100)+'%';
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const C={m1:css('--m1'),m2:css('--m2'),m3:css('--m3'),amber:css('--amber'),cream:css('--cream'),off:css('--off'),ink:css('--ink'),mute:css('--mute'),line:css('--line'),land:css('--land')};
+const ICON={tag:'M12.600 2.600A2 2 0 0 0 11.200 2H4a2 2 0 0 0-2 2v7.200a2 2 0 0 0 .6 1.400l8.700 8.700a2.400 2.400 0 0 0 3.400 0l6.600-6.600a2.400 2.400 0 0 0 0-3.400zM7.500 7.500h.01',radio:'M16.200 7.800a6 6 0 0 1 0 8.400M19.100 4.900a10 10 0 0 1 0 14.200M4.900 19.100a10 10 0 0 1 0-14.200M7.800 16.200a6 6 0 0 1 0-8.400M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4',link:'M10 13a5 5 0 0 0 7.500.5l3-3a5 5 0 0 0-7-7l-1.700 1.700M14 11a5 5 0 0 0-7.500-.5l-3 3a5 5 0 0 0 7 7l1.700-1.700',phone:'M22 16.900v3a2 2 0 0 1-2.200 2 19.800 19.800 0 0 1-8.600-3 19.500 19.500 0 0 1-6-6 19.800 19.800 0 0 1-3-8.700A2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8.100 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.900.6 2.800.7a2 2 0 0 1 1.700 2z',globe:'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20',bell:'M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.300 21a2 2 0 0 0 3.400 0',shield:'M20 13c0 5-3.500 7.500-7.700 9a1 1 0 0 1-.7 0C7.500 20.500 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.500-1.200 6.200-2.700a1.200 1.200 0 0 1 1.500 0C14.500 3.800 17 5 19 5a1 1 0 0 1 1 1zM12 8v4M12 16h.01',left:'m15 18-6-6 6-6',right:'m9 18 6-6-6-6',play:'M7 4.500v15l12-7.500z',stop:'M8 5v14M16 5v14',x:'M18 6 6 18M6 6l12 12'};
+const icon=n=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ICON[n]}"/></svg>`;
+document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=icon(e.dataset.i));
+const S=(p,t,a={},txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p.append(e);return e};
+const press=(b,on)=>b.setAttribute('aria-pressed',on);
+const fill=s=>s.style.setProperty('--p',(s.value-s.min)/(s.max-s.min)*100+'%');
+const slide=(id,fn)=>{const s=$(id);s.addEventListener('input',()=>{fill(s);fn(+s.value)});fill(s);return s};
+const setS=(id,v)=>{const s=$(id);s.value=v;fill(s)};
+const tip=$('tip');
+function say(e,html){tip.innerHTML=html;tip.style.opacity=1;const r=tip.getBoundingClientRect(),x=Math.min(e.clientX+16,innerWidth-r.width-10),y=e.clientY+18+r.height>innerHeight?e.clientY-r.height-14:e.clientY+18;tip.style.left=Math.max(8,x)+'px';tip.style.top=y+'px'}
+const hush=()=>tip.style.opacity=0;
+const hover=(e,f)=>{e.addEventListener('pointermove',v=>say(v,f()));e.addEventListener('pointerleave',hush)};
+const tap=(e,name,f)=>{e.setAttribute('role','button');e.setAttribute('tabindex',0);e.setAttribute('aria-label',name);e.addEventListener('click',f);e.addEventListener('keydown',v=>{if(v.key==='Enter'||v.key===' '){v.preventDefault();f()}})};
+function tween(ms,step,end){if(calm){step(1);end&&end();return()=>{}}let t0,live=true;const go=t=>{if(!live)return;t0??=t;const p=Math.min(1,(t-t0)/ms);step(p);p<1?requestAnimationFrame(go):end&&end()};requestAnimationFrame(go);return()=>live=false}
+const ease=p=>1-(1-p)**3;
+// redraw(w,h) gets a fresh svg each time the stage changes size
+function stage(id,draw){const box=$(id);const go=()=>{const w=box.clientWidth,h=box.clientHeight;if(!w||!h)return;box.querySelector(':scope>svg')?.remove();const s=S(box,'svg',{viewBox:`0 0 ${w} ${h}`});box.prepend(s);draw(s,w,h)};new ResizeObserver(go).observe(box);return go}
+const M=D.model,est=(s,w)=>Math.exp(M.level+M.b_score*s+(s>=90?M.b_o90:0)+M.b_size*Math.log(w));
+const spread=(nodes,n=140,W=1e9,H=1e9)=>{for(let i=0;i<n;i++)for(const a of nodes){if(a.still){a.x=a.hx;a.y=a.hy}const g=i<n*.7?.035:.006;a.x=Math.max(a.r+6,Math.min(W-a.r-6,a.x+(a.hx-a.x)*g));a.y=Math.max(a.r+30,Math.min(H-a.r-8,a.y+(a.hy-a.y)*g));for(const b of nodes){if(a===b)continue;const dx=a.x-b.x||.01,dy=a.y-b.y||.01,d=Math.hypot(dx,dy),m=a.r+b.r+2.500;if(d<m){const k=(m-d)/d/2;a.x+=dx*k;a.y+=dy*k;b.x-=dx*k;b.y-=dy*k}}}};
+const state={calls:8,score:89.5,lb:330,split:false,crop:'Coffee',year:2025,th:2,hr:1,spots:[],pay:4797};
+
+/* ---------- the map of farms, shared by Trace and Sensors ---------- */
+const farms=[...D.trace.reduce((m,r)=>{const f=m.get(r.farm)||{...r,lots:[],value:0};f.lots.push(r);f.value+=r.total;return m.set(r.farm,f)},new Map).values()];
+const ST=D.trace.find(r=>r.slat<0);
+const allValue=farms.reduce((a,f)=>a+f.value,0);
+function farmMap(s,w,h){
+ const B=[95,22,950,690],k=Math.min(w/(B[2]-B[0]),h/(B[3]-B[1])),ox=w/2-k*(B[0]+B[2])/2,oy=h/2-k*(B[1]+B[3])/2;
+ const px=(lat,lon)=>[ox+k*(lon-D.indo.west)*D.indo.k,oy+k*(D.indo.north-lat)*D.indo.k];
+ const back=(x,y)=>[D.indo.north-(y-oy)/k/D.indo.k,D.indo.west+(x-ox)/k/D.indo.k];
+ const g=S(s,'g',{transform:`translate(${ox} ${oy}) scale(${k})`});
+ S(g,'path',{d:D.indo.near,fill:'#0a160f'});S(g,'path',{d:D.indo.land,fill:C.land,stroke:'#254632','stroke-width':.8/k});
+ const z=Math.max(.62,Math.min(1,k)),nodes=farms.map(f=>{const[x,y]=px(f.lat,f.lon);return{f,x,y,hx:x,hy:y,r:(3.500+Math.sqrt(f.value/1000)*1.150)*z}});
+ const[qx,qy]=px(ST.slat,ST.slon);spread([...nodes,{x:qx,y:qy,hx:qx,hy:qy,r:13,still:true}],140,w,h);return{px,back,nodes,k,kmpx:k*D.indo.k/111.2}}
+
+/* ---------- 1. trace ---------- */
+let lot=0,tour=null;
+const drawTrace=stage('st-trace',(s,w,h)=>{
+ const strip=w<600?70:104,r=D.trace[lot],m=farmMap(s,w,h-strip-8),[sx,sy]=m.px(ST.slat,ST.slon);
+ const me=m.nodes.find(n=>n.f.farm===r.farm),[ex,ey]=m.px(r.slat,r.slon);
+ S(s,'path',{d:`M${me.x} ${me.y}L${ex} ${ey}`,class:'flow',stroke:C.amber,'stroke-width':2});
+ S(s,'circle',{cx:sx,cy:sy,r:5,fill:C.amber,class:'ping'});S(s,'circle',{cx:sx,cy:sy,r:5,fill:C.amber});
+ S(s,'text',{x:sx+12,y:sy+22,class:'hi'},w<600?'1 live station':'Only live station in Indonesia');
+ for(const n of m.nodes){const on=n===me,c=S(s,'circle',{cx:n.x,cy:n.y,r:n.r,fill:on?C.cream:C.m2,stroke:on?C.amber:'#040d08','stroke-width':on?5:1.500,class:'dot'});
+  tap(c,`${n.f.farm}, ${n.f.place}`,()=>pick(D.trace.indexOf(n.f.lots[0])));hover(c,()=>`<b>${n.f.farm}</b>${n.f.place}<br>${usd(n.f.value)} sold`)}
+ const pad=18,bw=(w-pad*2)/D.trace.length,top=Math.sqrt(269),y0=h-12;
+ D.trace.forEach((q,i)=>{const bh=Math.max(6,Math.sqrt(q.price)/top*(strip-26)),x=pad+i*bw;
+  S(s,'rect',{x:x+1.500,y:y0-bh,width:Math.max(2,bw-3),height:bh,rx:3,fill:i===lot?C.amber:'#24503a'});
+  const t=S(s,'rect',{x,y:y0-strip+10,width:bw,height:strip-6,fill:'transparent',class:'dot'});tap(t,`Lot ${q.lot}, ${perLb(q.price)} a pound`,()=>pick(i));hover(t,()=>`<b>Lot ${q.lot}</b>${perLb(q.price)} a pound`)});
+});
+function pick(i,keep){if(!keep)stopTour();lot=(i+D.trace.length)%D.trace.length;const r=D.trace[lot],d=r.price/r.est-1;
+ $('h-price').textContent=`${perLb(r.price)} a pound`;
+ $('h-price-t').textContent=`Lot ${r.lot}, ${r.place}. ${Math.abs(d)<.05?'In line with the estimate':`${pct(Math.abs(d))} ${d>0?'above':'below'} the estimate`}.`;
+ $('h-km').textContent=`${num(r.km)} km`;
+ $('h-pay').textContent=`${r.pays} of ${D.pays}`;
+ $('h-pay-t').textContent=`real token payments last month were as big as this $${num(r.total)} lot`;
+ drawTrace()}
+const tourBtn=on=>$('tr-play').innerHTML=icon(on?'stop':'play')+(on?'Stop':'Play the tour');
+function stopTour(){clearInterval(tour);tour=null;tourBtn(false)}
+$('tr-prev').innerHTML=icon('left');$('tr-next').innerHTML=icon('right');
+$('tr-prev').onclick=()=>pick(lot-1);$('tr-next').onclick=()=>pick(lot+1);
+$('tr-play').onclick=()=>{if(tour)return stopTour();tourBtn(true);pick(lot+1,true);tour=setInterval(()=>pick(lot+1,true),1900)};
+
+/* ---------- 2. buyers ---------- */
+const GROUP=[['Came back','m2'],['Buy elsewhere','m1'],['Not seen since 2025','off'],['Never bought Indonesian','m3']];
+let fresh=false,chosen=null;
+const lapsed=D.past.filter(b=>b[2]===1),lapsedAll=lapsed.reduce((a,b)=>a+b[3],0);
+const newAll=D.fresh.reduce((a,b)=>a+b[3],0);
+const drawBuyers=stage('st-buyers',(s,w,h)=>{
+ const list=fresh?D.fresh:D.past,tall=w<h*1.050,groups=fresh?[3]:[1,0,2];
+ const total=list.reduce((a,b)=>a+(b[3]||0),0),k=Math.sqrt(w*h*(fresh?.36:tall?.2:.27)/Math.PI/total),R=b=>b[2]===2?Math.max(5,Math.min(w,h)*.0125):Math.max(5,k*Math.sqrt(b[3]));
+ const at=fresh?{3:[.5,.53]}:tall?{1:[.5,.31],0:[.27,.8],2:[.79,.82]}:{1:[.335,.53],0:[.735,.36],2:[.735,.82]};
+ const nodes=[];
+ groups.forEach(g=>{const rows=list.filter(b=>b[2]===g);rows.forEach((b,i)=>{const t=i*2.400,q=Math.sqrt(i)*9,hx=at[g][0]*w,hy=at[g][1]*h;nodes.push({b,i,hx,hy,x:hx+Math.cos(t)*q,y:hy+Math.sin(t)*q,r:R(b)})})});
+ spread(nodes,190,w,h);
+ nodes.forEach(n=>{const b=n.b,hot=(b[2]===1||b[2]===3)&&n.i<state.calls,c=b[2]===0?C.m2:b[2]===2?C.off:b[2]===3?C.m3:C.m1,on=chosen===b;
+  const e=S(s,'circle',{cx:n.x,cy:n.y,r:n.r,fill:b[2]===1||b[2]===3?(hot?c:b[2]===3?'#0a1420':'#1a1408'):c,stroke:on?C.ink:hot?'none':c,'stroke-width':on?3:1,'stroke-opacity':on?1:.55,opacity:b[2]===2?.7:1,class:'dot'});
+  tap(e,b[0],()=>{chosen=b;who(b);drawBuyers()});hover(e,()=>`<b>${b[0]}</b>${b[3]?usd(b[3])+' since 2025':'Last bought in '+b[4]}`);
+  const full=b[0].replace(/ \(.*/,''),words=full.split(' ');for(const t of[full,words.slice(0,2).join(' '),words[0]]){const fs=Math.min(16,n.r*3.050/Math.max(3,t.length));if(n.r<24||fs<11.500||/^(30|Coffee|The|La|Cafe|New|Black|Pure|Wolf|Idle|30 Wet|1895 by|Coffee Me|Two Hands|Rec)$/.test(t)&&t!==full)continue;
+   S(s,'text',{x:n.x,y:n.y+fs*.34,'text-anchor':'middle','pointer-events':'none',style:`font-size:${fs}px;font-weight:600;fill:${hot?'#1c0f03':b[2]===0?'#fff':C.mute}`},t);break}});
+ groups.forEach(g=>{const q=nodes.filter(n=>n.b[2]===g),y=Math.min(...q.map(n=>n.y-n.r))-13;const lx=tall&&g===0?w*.17:Math.max(90,Math.min(w-88,at[g][0]*w));S(s,'text',{x:lx,y:tall&&g===0?h*.67:Math.max(22,y),'text-anchor':'middle',class:'hi'},`${GROUP[g][0]}: ${q.length}`)});
+});
+function who(b){$('w-name').textContent=b[0];
+ $('w-text').textContent=[b[1],b[4]&&`last bought Indonesian coffee in ${b[4]}`,b[3]&&`${usd(b[3])} on ${b[8]} lots since 2025`,b[6]&&`usually ${perLb(b[6])} a pound`].filter(Boolean).join('. ').replace(/\. (last|usually)/g,(m,x)=>'. '+x[0].toUpperCase()+x.slice(1))+'.'}
+function calls(n){state.calls=n;const l=fresh?D.fresh:lapsed,sum=l.slice(0,n).reduce((a,b)=>a+b[3],0);
+ $('o-calls').textContent=n;$('b-reach').textContent=usd(sum);$('b-share').textContent=pct(sum/(fresh?newAll:lapsedAll));drawBuyers()}
+slide('s-calls',calls);
+for(const[id,v]of[['b-past',false],['b-new',true]])$(id).onclick=()=>{fresh=v;press($('b-past'),!v);press($('b-new'),v);$('s-calls').max=v?D.fresh.length:28;if(!v&&state.calls>28)state.calls=28;setS('s-calls',state.calls);
+ document.querySelector('#b-share+span').textContent=`of what all ${v?D.fresh.length:28} spent`;$('b-title').innerHTML=v?`${D.fresh.length} active buyers have never <em>tried Indonesia.</em>`:'28 past buyers now <em>buy elsewhere.</em>';chosen=(v?D.fresh:lapsed)[0];who(chosen);calls(state.calls)};
+
+/* ---------- 3. price ---------- */
+let game=false,round=0,guess=null,wins=[0,0];
+const order=[6,0,13,21,3,9,24,2,17,5,11,20,1,15,8,26,4,12,23,7,18,27,10,16,25,14,19,22];
+const g2p=v=>Math.round(12*Math.pow(300/12,v/100));
+const box$=$('st-price'),cv=box$.querySelector('canvas');
+function drawPrice(){
+ const w=box$.clientWidth,h=box$.clientHeight;if(!w)return;const r=devicePixelRatio||1;cv.width=w*r;cv.height=h*r;const c=cv.getContext('2d');c.scale(r,r);
+ const L=52,T=24,Bm=58,x=s=>L+(w-L-24)*(s-86.800)/(93.400-86.800),y=p=>h-Bm-(h-Bm-T)*Math.log(p/4.500)/Math.log(420/4.500);
+ c.font='13px Geist';c.fillStyle=C.mute;c.strokeStyle=C.line;c.lineWidth=1;
+ for(const p of[5,10,25,50,100,250]){c.beginPath();c.moveTo(L,y(p)+.5);c.lineTo(w-18,y(p)+.5);c.stroke();c.textAlign='right';c.fillText('$'+p,L-10,y(p)+4)}
+ c.textAlign='center';for(let s=87;s<=93;s++)c.fillText(s,x(s),h-Bm+22);c.fillText('Cup score',(L+w)/2,h-14);
+ const q=D.trace[order[round%28]],s0=game?q.score:state.score,w0=game?q.lb:state.lb,[S_,P,W,I]=D.lots,near=[];
+ for(let i=0;i<P.length;i++){const s=S_[i]/100,a=Math.abs(s-s0)<.35&&W[i]/w0<1.600&&W[i]/w0>.62;if(a)near.push(P[i]);c.globalAlpha=a?.95:.5;c.fillStyle=a?'#4fb487':'#3c5a49';c.beginPath();c.arc(x(s),y(P[i]),a?3.800:2.600,0,7);c.fill()}
+ c.globalAlpha=1;near.sort((a,b)=>a-b);
+ const tags=[];const mark=(p,col,t)=>{c.strokeStyle=col;c.setLineDash([6,6]);c.beginPath();c.moveTo(L,y(p));c.lineTo(x(s0),y(p));c.stroke();c.setLineDash([]);c.beginPath();c.arc(x(s0),y(p),8,0,7);c.fillStyle=col;c.fill();c.lineWidth=3;c.strokeStyle='#040d08';c.stroke();c.lineWidth=1;
+  c.font='600 14px Geist';const tw=c.measureText(t).width+18,fx=x(s0)+tw+26>w?x(s0)-tw-18:x(s0)+18,fy0=y(p)-13;let fy=fy0;while(tags.some(u=>Math.abs(u-fy)<29))fy+=fy0<tags[0]?-29:29;tags.push(fy);c.fillStyle='#0c1910';c.beginPath();c.roundRect(fx,fy,tw,26,9);c.fill();c.strokeStyle=col;c.stroke();c.fillStyle=C.ink;c.textAlign='left';c.fillText(t,fx+9,fy+18)};
+ if(!game){const p=est(s0,w0);c.fillStyle='rgba(223,155,68,.22)';c.strokeStyle='#7a4f1e';c.beginPath();c.roundRect(x(s0)-13,y(p*M.band_high),26,y(p*M.band_low)-y(p*M.band_high),13);c.fill();c.stroke();mark(p,C.amber,perLb(p))}
+ else{if(guess!=null){mark(q.price,C.cream,'Sold '+perLb(q.price));mark(q.est,C.m3,'Model '+perLb(q.est));mark(guess,C.amber,'You $'+guess)}else mark(g2p($('s-guess').value),C.amber,'You $'+g2p($('s-guess').value))}
+ return near}
+new ResizeObserver(drawPrice).observe(box$);
+function lab(){const{score:s,lb:w}=state,p=est(s,w),whole=p*w,two=est(s,w-33)*(w-33)+est(s,33)*33;
+ $('o-score').textContent=s.toFixed(2);$('o-lb').textContent=`${w} lb`;$('p-lb').textContent=perLb(p);$('p-lot').textContent='$'+num(state.split?two:whole);
+ const near=drawPrice()||[];
+ $('p-text').textContent=state.split?`The small box adds about ${usd(two-whole)}. It happened three times in 2026, and the small box won each time.`:`Eight in ten lots like this sell between ${perLb(p*M.band_low)} and ${perLb(p*M.band_high)}.`}
+slide('s-score',v=>{state.score=v;lab()});slide('s-lb',v=>{state.lb=v;lab()});
+$('p-split').onclick=e=>{state.split=!state.split;press(e.target,state.split);lab()};
+function ask(){const q=D.trace[order[round%28]];guess=null;$('g-name').textContent=`${q.score} points, ${q.lb} lb`;$('g-text').textContent=`${q.place}. ${q.process.replace(/\s*[–-]\s*/g,', ')}.`;$('o-guess').textContent='$'+g2p($('s-guess').value);$('g-go').textContent='Lock in my guess';$('s-guess').disabled=false;$('g-out').innerHTML='';drawPrice()}
+$('g-go').onclick=()=>{const q=D.trace[order[round%28]];if(guess!=null){round++;return ask()}
+ guess=g2p($('s-guess').value);const off=v=>Math.abs(v/q.price-1),a=off(guess),b=off(q.est);wins[a<b?0:1]++;$('s-guess').disabled=true;
+ $('g-out').innerHTML=`<div>Sold for<b>${perLb(q.price)}</b><span></span></div><div>You<b>$${guess}</b><span>${pct(a)} off</span></div><div>Model<b>${perLb(q.est)}</b><span>${pct(b)} off</span></div><div>Score<b>${wins[0]} : ${wins[1]}</b><span>you : model</span></div>`;
+ $('g-go').textContent='Next lot';drawPrice()};
+slide('s-guess',v=>{$('o-guess').textContent='$'+g2p(v);drawPrice()});
+function priceMode(v){game=v;press($('p-lab'),!v);press($('p-game'),v);$('lab').hidden=v;$('game').hidden=!v;$('p-title').innerHTML=v?'Can you <em>beat the model?</em>':'What is this lot <em>worth?</em>';v?ask():lab()}
+$('p-lab').onclick=()=>priceMode(false);$('p-game').onclick=()=>priceMode(true);
+
+/* ---------- 4. exports ---------- */
+const CROP={'Cloves':'Clove','Cocoa beans':'Cocoa'},crop1=c=>CROP[c]||c.split(',')[0];
+let shown=null,killX=()=>{},playX=null,land=null;
+const flows=(c,y)=>D.trade[c][y];
+const drawExports=stage('st-exports',(s,w,h)=>{
+ const strip=w<600?84:132,mh=h-strip,k=Math.min(w/955,mh/440),ox=w/2-k*517,oy=mh/2-k*212,g=S(s,'g',{transform:`translate(${ox} ${oy}) scale(${k})`});
+ for(const i in D.world)S(g,'path',{d:D.world[i],fill:i==='IDN'?'#3a2a10':C.land,stroke:'#07120b','stroke-width':.7/k});
+ const f=shown||flows(state.crop,state.year),max=Math.max(...Object.values(D.trade[state.crop]).flatMap(y=>Object.entries(y).filter(e=>e[0]!=='_').map(e=>e[1]))),[ax,ay]=D.centre.IDN.map((v,i)=>v*k+(i?oy:ox));
+ const top=Object.entries(f).filter(e=>e[0]!=='_').sort((a,b)=>b[1]-a[1]),R=v=>Math.max(1.500,Math.sqrt(v/max)*Math.min(34,w*.036));
+ top.slice(0,14).reverse().forEach(([i,v])=>{const[cx,cy]=D.centre[i],x=cx*k+ox,y=cy*k+oy,d=Math.hypot(x-ax,y-ay);S(s,'path',{d:`M${ax} ${ay}Q${(ax+x)/2} ${Math.min(ay,y)-d*.22} ${x} ${y}`,class:'flow',stroke:D.eu.includes(i)?C.m1:'#4fb487','stroke-width':Math.max(1,R(v)/5),opacity:.75})});
+ const boxes=[];
+ top.slice().reverse().forEach(([i,v])=>{const[cx,cy]=D.centre[i],e=S(s,'circle',{cx:cx*k+ox,cy:cy*k+oy,r:R(v),fill:D.eu.includes(i)?C.m1:C.m2,'fill-opacity':.85,stroke:'#040d08','stroke-width':1.200,class:'dot'});
+  hover(e,()=>{const t=Object.keys(D.trade[state.crop]).map(y=>`${y}: $${(D.trade[state.crop][y][i]||0).toFixed(1)}M`).join('<br>');return`<b>${D.names[i]}</b>${t}`})});
+ S(s,'circle',{cx:ax,cy:ay,r:6,fill:C.amber,class:'ping'});S(s,'circle',{cx:ax,cy:ay,r:6,fill:C.amber});
+ const label=(t,x,y,r)=>{const tw=t.length*7.300;for(const[lx,ly,an]of[[x+r+6,y+5,'start'],[x-r-6,y+5,'end'],[x,y-r-7,'middle'],[x,y+r+17,'middle']]){const x0=an==='start'?lx:an==='end'?lx-tw:lx-tw/2,b=[x0,ly-12,x0+tw,ly+4];if(b[0]<4||b[2]>w-4||b[3]>mh||b[1]<34||boxes.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]))continue;boxes.push(b);S(s,'text',{x:lx,y:ly,'text-anchor':an,class:'hi','pointer-events':'none',style:'paint-order:stroke;stroke:#050f09;stroke-width:4px'},t);return}};
+ label('Indonesia',ax,ay,8);top.slice(0,w<600?4:9).forEach(([i,v])=>{const[cx,cy]=D.centre[i];label(D.names[i],cx*k+ox,cy*k+oy,R(v))});
+ const ys=Object.keys(D.trade[state.crop]),tot=ys.map(y=>D.trade[state.crop][y]._),hi=Math.max(...tot),bw=(w-36)/ys.length;
+ ys.forEach((yr,i)=>{const f=D.trade[state.crop][yr],eu=Object.entries(f).reduce((t,e)=>t+(D.eu.includes(e[0])?e[1]:0),0),H=(strip-56)*f._/hi,E=H*eu/f._,x=18+i*bw,b=h-28,on=+yr===state.year;
+  S(s,'rect',{x:x+4,y:b-H,width:bw-8,height:H,rx:5,fill:C.m2,opacity:on?1:.35});S(s,'rect',{x:x+4,y:b-E,width:bw-8,height:E,rx:Math.min(5,E/2),fill:C.m1,opacity:on?1:.35});
+  S(s,'text',{x:x+bw/2,y:b-H-8,'text-anchor':'middle',class:on?'num':''},f._>=1000?'$'+(f._/1000).toFixed(1)+'B':'$'+Math.round(f._)+'M');S(s,'text',{x:x+bw/2,y:h-9,'text-anchor':'middle',class:on?'hi':''},yr);
+  const t=S(s,'rect',{x,y:h-strip,width:bw,height:strip,fill:'transparent',class:'dot'});tap(t,`Show ${yr}`,()=>{stopX();goExports(state.crop,+yr)})});
+});
+function exportsText(){const c=state.crop,y=state.year,f=flows(c,y),a=flows(c,2021)._,top=Object.entries(f).filter(e=>e[0]!=='_').sort((p,q)=>q[1]-p[1]),eu=top.filter(e=>D.eu.includes(e[0])).reduce((t,e)=>t+e[1],0)/f._;
+ const one=top[0][1]/f._,g=flows(c,2025)._/a-1,name=crop1(c);
+ $('x-title').innerHTML=one>=.6?`${pct(one)} of ${name.toLowerCase()} goes to <em>${D.names[top[0][0]]}.</em>`:`${name} exports <em>${g>=0?'up':'down'} ${pct(Math.abs(g))}</em> in four years.`;
+ $('x-total').textContent=f._>=1000?'$'+(f._/1000).toFixed(2)+'B':'$'+f._.toFixed(f._<100?1:0)+'M';$('x-eu').textContent=pct(eu);$('x-when').textContent='exported in '+y;
+ $('x-top').innerHTML=top.slice(0,5).map(([i,v])=>`<li class="${D.eu.includes(i)?'eu':''}"><span>${D.names[i]}</span><u style="width:${v/top[0][1]*100}%"></u><b>$${v>=100?Math.round(v):v.toFixed(1)}M</b></li>`).join('');
+ $('x-rule').innerHTML=/Coffee|Cocoa/.test(c)?'From 30 December, large EU importers must prove this crop was not grown on cleared forest. <a href="https://www.ecf-coffee.org/european-union-deforestation-regulation-eudr/">The rule</a>':c.includes(',')?`This customs group also holds ${c.split(', ').slice(1).join(' and ')}.`:''}
+function goExports(c,y){const from=shown||flows(state.crop,state.year),to=flows(c,y);state.crop=c;state.year=y;exportsText();document.querySelectorAll('#x-crops button').forEach(b=>press(b,b.value===c));killX();
+ const keys=new Set([...Object.keys(from),...Object.keys(to)]);killX=tween(520,p=>{const e=ease(p);shown=p===1?null:Object.fromEntries([...keys].map(i=>[i,(from[i]||0)*(1-e)+(to[i]||0)*e]).filter(q=>q[1]>.03));drawExports()})}
+D.crops.forEach(c=>{const b=document.createElement('button');b.className='chip';b.value=c;b.textContent=crop1(c);b.onclick=()=>goExports(c,state.year);$('x-crops').append(b)});
+const stopX=()=>{clearInterval(playX);playX=null;$('x-play').innerHTML=icon('play')+'Play 2021 to 2025'};
+$('x-play').onclick=()=>{if(playX)return stopX();$('x-play').innerHTML=icon('stop')+'Stop';goExports(state.crop,2021);playX=setInterval(()=>{if(state.year>=2025)return stopX();goExports(state.crop,state.year+1)},1300)};
+
+/* ---------- 5. sensors ---------- */
+let cover=false,head=1,killF=()=>{};
+const Z=D.soil,N=Z.lines[0].length;
+function alarms(th,hr){let hit=null,wrong=[];Z.lines.forEach((l,q)=>{let run=0,gap=0,on=false;l.forEach((v,i)=>{if(v<0){if(++gap>3){run=0;on=false}return}gap=0;if(v/10<th)run++;else{run=0;on=false}if(run>=hr&&!on){on=true;q===0&&i>=Z.fault?hit??=i:wrong.push([q,i])}})});return{hit,wrong}}
+const day=i=>new Date((Z.h0+i)*36e5);
+const COL=['m1','m2','m3'];
+const bestSpots=n=>{const spots=[];for(let j=0;j<n;j++){let b=null;for(let la=-9;la<6;la+=.1)for(let lo=95;lo<116;lo+=.1){const q=gain([la,lo],spots);if(!b||q>b[2]+1e-9)b=[la,lo,q]}spots.push(b.slice(0,2))}return spots};
+const km=(a,b,c,d)=>{const r=Math.PI/180;return 12742*Math.asin(Math.sqrt(Math.sin((c-a)*r/2)**2+Math.cos(a*r)*Math.cos(c*r)*Math.sin((d-b)*r/2)**2))};
+const inside=(f,s)=>km(f.lat,f.lon,s[0],s[1])<=25;
+function gain(s,old){let n=0,d=0;for(const f of farms)if(!old.some(o=>inside(f,o))&&Math.abs(f.lat-s[0])<.3&&Math.abs(f.lon-s[1])<.3&&inside(f,s)){n++;d+=km(f.lat,f.lon,s[0],s[1])}return n-d/1e4}
+const drawSensors=stage('st-sensors',(s,w,h)=>{
+ if(cover){const m=farmMap(s,w,h);s.style.cursor='crosshair';
+  const bg=S(s,'rect',{width:w,height:h,fill:'transparent'});s.insertBefore(bg,s.querySelector('circle'));
+  state.spots.forEach(p=>{const mine=m.nodes.filter(n=>inside(n.f,p));let[x,y]=m.px(...p),R=Math.max(9,25*m.kmpx);
+   if(mine.length){x=mine.reduce((t,n)=>t+n.x,0)/mine.length;y=mine.reduce((t,n)=>t+n.y,0)/mine.length;R=Math.max(...mine.map(n=>Math.hypot(n.x-x,n.y-y)+n.r))+9}
+   S(s,'circle',{cx:x,cy:y,r:R,fill:C.amber,'fill-opacity':.16,stroke:C.amber,'stroke-width':2});S(s,'circle',{cx:x,cy:y,r:4,fill:C.amber,class:'ping'})});
+  m.nodes.forEach(n=>{const on=state.spots.some(p=>inside(n.f,p)),e=S(s,'circle',{cx:n.x,cy:n.y,r:n.r,fill:on?C.cream:C.m2,stroke:'#040d08','stroke-width':1.500,'pointer-events':'none'})});
+  s.addEventListener('click',e=>{const r=s.getBoundingClientRect(),[la,lo]=m.back(e.clientX-r.left,e.clientY-r.top);let b=[la,lo,0];for(let i=-9;i<=9;i++)for(let j=-9;j<=9;j++){const q=[la+i/10,lo+j/10],v=gain(q,state.spots);if(v>b[2])b=[...q,v]}
+   if(state.spots.length>=5)state.spots.shift();state.spots.push(b.slice(0,2));spots()});
+  S(s,'text',{x:18,y:h-16},w<600?'Taps snap to the best spot nearby.':'Rings show the farms a station covers. Taps snap to the best spot nearby.');return}
+ const L=46,Rr=18,T=48,Bm=40,x=i=>L+(w-L-Rr)*i/(N-1),y=v=>h-Bm-(h-Bm-T)*v/58,end=Math.round(head*(N-1));
+ for(const v of[0,20,40]){S(s,'path',{d:`M${L} ${y(v)+.5}H${w-Rr}`,stroke:C.line});S(s,'text',{x:L-9,y:y(v)+4,'text-anchor':'end'},v+'%')}
+ for(const[mo,t]of[[6,'Jul'],[7,'Aug'],[8,'Sep'],[9,'Oct']]){const i=Date.UTC(2023,mo,1)/36e5-Z.h0;S(s,'text',{x:x(i),y:h-14,'text-anchor':'middle'},t)}
+ if(end>Z.fault){S(s,'rect',{x:x(Z.fault),y:T,width:x(end)-x(Z.fault),height:h-Bm-T,fill:'#c8553d',opacity:.16});if(end-Z.fault>200)S(s,'text',{x:x(Z.fault)+(w<600?-6:10),y:T+20,class:'hi','text-anchor':w<600?'end':'start'},'Sensor fails')}
+ Z.lines.forEach((l,q)=>{let d='',pen=false,gap=0;const step=w<600?6:3;for(let i=0;i<=end;i+=step){const v=l[i];if(v<0){if(++gap*step>6)pen=false;continue}gap=0;d+=(pen?'L':'M')+x(i).toFixed(1)+' '+y(v/10).toFixed(1);pen=true}if(d)S(s,'path',{d,fill:'none',stroke:C[COL[q]],'stroke-width':q?1.500:2.200,opacity:q?.75:1,'stroke-linejoin':'round'})});
+ const a=alarms(state.th,state.hr);
+ S(s,'path',{d:`M${L} ${y(state.th)}H${w-Rr}`,stroke:C.amber,'stroke-dasharray':'6 6','stroke-width':1.500});
+ a.wrong.filter(f=>f[1]<=end).forEach(f=>{const e=S(s,'circle',{cx:x(f[1]),cy:y(Z.lines[f[0]][f[1]]/10),r:5,fill:'#050f09',stroke:'#e8795f','stroke-width':2});hover(e,()=>`<b>False alarm</b>Line ${f[0]+1}, ${day(f[1]).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'})}`)});
+ if(a.hit!=null&&a.hit<=end){S(s,'path',{d:`M${x(a.hit)} ${T}V${h-Bm}`,stroke:C.amber,'stroke-width':2.500});S(s,'circle',{cx:x(a.hit),cy:T,r:6,fill:C.amber})}
+ let kx=L;[['Line 1','m1'],['Line 2','m2'],['Line 3','m3']].forEach(([t,c])=>{S(s,'circle',{cx:kx+5,cy:22,r:5,fill:C[c]});S(s,'text',{x:kx+16,y:27},t);kx+=74});S(s,'circle',{cx:kx+5,cy:22,r:4.500,fill:'none',stroke:'#e8795f','stroke-width':2});S(s,'text',{x:kx+16,y:27},'False alarm');
+ if(w>=700)S(s,'text',{x:w-Rr,y:27,'text-anchor':'end'},'Soil moisture on one farm, 2023');
+ const t=S(s,'rect',{x:L,y:T,width:w-L-Rr,height:h-Bm-T,fill:'transparent'});s.insertBefore(t,s.querySelector('circle'));
+ hover(t,()=>'');t.addEventListener('pointermove',e=>{const i=Math.max(0,Math.min(end,Math.round((e.clientX-s.getBoundingClientRect().left-L)/(w-L-Rr)*(N-1))));say(e,`<b>${day(i).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'})}</b>`+Z.lines.map((l,q)=>l[i]<0?'':`Line ${q+1}: ${(l[i]/10).toFixed(1)}%<br>`).join(''))});
+});
+const hoursText=n=>n===1?'1 hour':n+' hours';
+function rule(){const a=alarms(state.th,state.hr),late=a.hit==null?null:a.hit-Z.fault+1;
+ $('o-th').textContent=state.th+'%';$('o-hr').textContent=hoursText(state.hr);$('f-time').textContent=late==null?'Never':late+(late===1?' hour':' hours');$('f-false').textContent=a.wrong.length;
+ $('f-text').textContent=late==null?'This rule misses the fault.':a.wrong.length?'Too jumpy. Wait a little longer, or lower the limit.':late>6?'No false alarms, but slow.':'Fast, and no false alarms.';drawSensors()}
+slide('s-th',v=>{state.th=v;state.tuned=true;rule()});slide('s-hr',v=>{state.hr=v;state.tuned=true;rule()});
+$('f-best').onclick=()=>{state.th=5;state.hr=2;setS('s-th',5);setS('s-hr',2);rule()};
+const playF=()=>$('f-play').innerHTML=icon('play')+'Replay the season';playF();
+$('f-play').onclick=()=>{killF();head=0;killF=tween(5200,p=>{head=p;drawSensors()},playF)};
+function spots(){const on=farms.filter(f=>state.spots.some(p=>inside(f,p)));$('c-farms').textContent=`${on.length} of ${farms.length}`;$('c-value').textContent=pct(on.reduce((a,f)=>a+f.value,0)/allValue);drawSensors()}
+$('c-best').onclick=()=>{state.spots=bestSpots(3);spots()};$('c-clear').onclick=()=>{state.spots=[];spots()};
+function sensorMode(v){cover=v;press($('s-fault'),!v);press($('s-cover'),v);$('fault').hidden=v;$('cover').hidden=!v;$('s-title').innerHTML=v?'Three stations can cover <em>21 of 24 farms.</em>':'Online for 19 days. Wrong <em>the whole time.</em>';v?spots():rule()}
+$('s-fault').onclick=()=>sensorMode(false);$('s-cover').onclick=()=>sensorMode(true);
+
+/* ---------- 6. on-chain ---------- */
+const T={t:[],v:D.chain.v,k:D.chain.k};D.chain.t.reduce((a,d)=>(T.t.push(a+d),a+d),0);
+C.red='#e8795f';C.sand='#b9a48a';
+const KC=['amber','m3','m2','sand','red','off'],KN=['Real payments','Bot','Trading','Issued or redeemed','Copycat scams','Dust and repeats'],seen=[1,1,1,1,1,1],count=[0,0,0,0,0,0];for(const k of T.k)count[k]++;
+const bx=$('st-chain'),cc=bx.querySelector('canvas'),span=T.t.at(-1);
+let killN=()=>{};
+function drawChain(){const w=bx.clientWidth,h=bx.clientHeight;if(!w)return;const r=devicePixelRatio||1;cc.width=w*r;cc.height=h*r;const c=cc.getContext('2d');c.scale(r,r);
+ const L=58,Bm=42,Tt=74,x=t=>L+8+(w-L-30)*t/span,y=v=>h-Bm-26-(h-Bm-26-Tt)*(v+3)/7.650;
+ c.font='13px Geist';c.fillStyle=C.mute;c.strokeStyle=C.line;
+ for(const[v,t]of[[-2,'1¢'],[0,'$1'],[1,'$10'],[2,'$100'],[3,'$1K'],[4,'$10K']]){c.beginPath();c.moveTo(L,y(v)+.5);c.lineTo(w-18,y(v)+.5);c.stroke();c.textAlign='right';c.fillText(t,L-10,y(v)+4)}
+ c.textAlign='center';[[0,'17 Nov'],[14,'1 Dec'],[29,'16 Dec']].forEach(([d,t])=>c.fillText(t,Math.min(w-40,Math.max(L+20,x(d*1440))),h-12));
+ const line=Math.log10(state.pay);
+ for(const k of[5,4,2,1,3,0]){if(seen[k]<.02)continue;const f=C[KC[k]];for(let i=0;i<T.v.length;i++){if(+T.k[i]!==k)continue;const v=T.v[i]/100,big=k===0&&v>=line;c.globalAlpha=seen[k]*(k?.45:big?1:.9);c.fillStyle=big?C.cream:f;c.beginPath();c.arc(x(T.t[i]),v<=-2.990?h-Bm-8+(i%7-3)*1.600:y(v),big?6.500:k?2.200:4,0,7);c.fill()}}
+ c.globalAlpha=1;c.strokeStyle=C.amber;c.setLineDash([7,6]);c.beginPath();c.moveTo(L,y(line));c.lineTo(w-18,y(line));c.stroke();c.setLineDash([]);
+ c.font='600 14px Geist';const t=usd(state.pay)+' lot',tw=c.measureText(t).width+18;c.fillStyle='#180f06';c.beginPath();c.roundRect(L+6,y(line)-30,tw,25,9);c.fill();c.strokeStyle='#7a4f1e';c.stroke();c.fillStyle=C.cream;c.textAlign='left';c.fillText(t,L+15,y(line)-13)}
+new ResizeObserver(drawChain).observe(bx);
+KN.forEach((n,k)=>{const b=document.createElement('button');b.className='chip';b.innerHTML=`<i style="--c:${C[KC[k]]}"></i>${n} ${num(count[k])}`;b.onclick=()=>show(k,b.getAttribute('aria-pressed')!=='true');$('n-kinds').append(b);press(b,true)});
+const kb=[...$('n-kinds').children],isOn=b=>b.getAttribute('aria-pressed')==='true';
+const STEPS=[['Remove the bot',[1]],['Remove trading',[2,3]],['Remove scams and dust',[4,5]]];
+const nextStep=()=>STEPS.find(s=>s[1].some(k=>isOn(kb[k])));
+let leftNow=T.v.length;
+function fade(to){const from=[...seen],a=leftNow,b=to.reduce((t,v,k)=>t+v*count[k],0);killN();killN=tween(650,p=>{to.forEach((v,k)=>seen[k]=from[k]+(v-from[k])*p);leftNow=a+(b-a)*ease(p);$('n-left').textContent=num(leftNow);drawChain()});
+ to.forEach((v,k)=>press(kb[k],!!v));const s=nextStep();$('n-strip').textContent=s?s[0]:'Show everything';$('n-what').textContent=to[0]&&!to.slice(1).some(Boolean)?'real payments':b===T.v.length?'transfers':'left'}
+const now=()=>kb.map(b=>+isOn(b));
+const show=(k,on)=>fade(now().map((v,i)=>i===k?+on:v));
+$('n-strip').onclick=()=>{const s=nextStep();fade(s?now().map((v,i)=>s[1].includes(i)?0:v):[1,1,1,1,1,1])};
+const p2v=v=>{const x=50*Math.pow(600,v/100);return x<1000?Math.round(x/10)*10:Math.round(x/100)*100};
+function pay(v){state.pay=v;$('o-pay').textContent='$'+num(v);let n=0;for(let i=0;i<T.v.length;i++)if(T.k[i]==='0'&&T.v[i]/100>=Math.log10(v)-.005)n++;state.big=n;$('n-big').textContent=num(n);const s=v/D.paid;$('n-share').textContent=s<.01?'<1%':pct(s);drawChain()}
+slide('s-pay',v=>pay(p2v(v)));
+
+/* ---------- 7. plan ---------- */
+function plan(){const sum=lapsed.slice(0,Math.min(28,state.calls)).reduce((a,b)=>a+b[3],0),n=Math.min(28,state.calls),p=est(state.score,state.lb),extra=est(state.score,state.lb-33)*(state.lb-33)+est(state.score,33)*33-p*state.lb,[th,hr]=state.tuned?[state.th,state.hr]:[5,2],a=alarms(th,hr),late=a.hit==null?null:a.hit-Z.fault+1;
+ const sp=state.spots.length?state.spots:bestSpots(3),on=farms.filter(f=>sp.some(q=>inside(f,q))).length,f=flows(state.crop,2025),eu=Object.entries(f).filter(e=>D.eu.includes(e[0])).sort((x,y)=>y[1]-x[1]),share=eu.reduce((t,e)=>t+e[1],0)/f._;
+ return[['phone','buyers',`Call ${n===1?'the biggest past buyer':`the top ${n} past buyers`}`,`${lapsed.slice(0,3).map(b=>b[0].replace(/ Coffee.*| Inc/,'')).join(', ')} first`,usd(sum),'spend in reach'],
+  ['tag','price','Sell one 15 kg box apart',`On a ${state.lb} lb lot at ${state.score} points, worth ${usd(p*state.lb)}`,'+'+usd(extra),'a lot'],
+  ['globe','exports',`Send proof of origin with ${crop1(state.crop).toLowerCase()}`,`Start with ${eu.slice(0,2).map(e=>D.names[e[0]]).join(' and ')}`,pct(share),'goes to the EU'],
+  ['radio','sensors',`Put up ${sp.length} weather station${sp.length>1?'s':''}`,'None of the farms has one within 25 km today',`${on} of ${farms.length}`,'farms covered'],
+  ['bell','sensors','Switch on the sensor alarm',`Under ${th}% for ${hoursText(hr)}, with ${a.wrong.length} false alarm${a.wrong.length===1?'':'s'}`,late==null?'Missed':late+' h','to catch a fault'],
+  ['link','chain',`Pay farmers in tokens, up to ${'$'+num(Math.min(1000,state.pay))}`,'Whole lots need more tokens in circulation first',num(T.v.reduce((c,v,i)=>c+(T.k[i]==='0'&&v/100<Math.log10(Math.min(1000,state.pay))),0)),'real payments a month'],
+  ['shield','chain','Show full wallet addresses in the app',`Copycat addresses hit ${D.scams.wallets_targeted} wallets this month`,num(D.scams.transfers),'scam transfers']]}
+function showPlan(){$('todo').innerHTML=plan().map(([i,v,t,s,b,u])=>`<li><span class="ic">${icon(i)}</span><div><h2>${t}</h2><p>${s}</p></div><div style="text-align:right"><b>${b}</b><p>${u}</p></div><a class="btn ghost" href="#${v}" aria-label="Open: ${t}">Open</a></li>`).join('')}
+$('copy').onclick=async()=>{const t=plan().map((r,i)=>`${i+1}. ${r[2]}. ${r[3]}. ${r[4]} ${r[5]}.`).join('\n');try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied'}catch{$('copy').textContent='Copy is blocked here'}setTimeout(()=>$('copy').textContent='Copy the plan',1800)};
+
+/* ---------- start ---------- */
+$('src-list').innerHTML=D.sources.map(s=>`<dt><a href="${s.u}">${s.n}</a></dt><dd>${s.w}</dd>`).join('');
+$('src-checks').textContent=`${D.checks.n} data checks run on every build: ${D.checks.ok} pass, ${D.checks.n-D.checks.ok} found gaps in the source that are handled and noted in the code.`;
+document.querySelector('dialog .x').innerHTML=icon('x');$('open-src').onclick=()=>$('src').showModal();$('src').addEventListener('click',e=>{if(e.target===$('src'))$('src').close()});
+const views=[...document.querySelectorAll('.view')];
+function route(){const id=location.hash.slice(1),v=views.find(x=>x.id===id)||views[0];hush();if(v.id!=='trace')stopTour();if(v.id!=='exports')stopX();views.forEach(x=>x.hidden=x!==v);
+ document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+v.id;on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(on){const n=a.parentNode;n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2}});
+ if(v.id==='plan')showPlan();scrollTo(0,0)}
+addEventListener('hashchange',route);
+tourBtn(false);stopX();pick(0);chosen=lapsed[0];who(chosen);calls(8);priceMode(false);exportsText();goExports('Coffee',2025);sensorMode(false);pay(4800);setS('s-pay',71);fade([1,1,1,1,1,1]);
+route();document.fonts.ready.then(()=>{drawPrice();drawChain()});
+</script>
+</body>
+</html>
